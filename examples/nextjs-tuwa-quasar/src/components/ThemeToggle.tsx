@@ -3,7 +3,7 @@
 import { MoonIcon, SunIcon } from '@tuwaio/sdk/nova-icons/24/outline';
 import { useSyncExternalStore } from 'react';
 
-import { THEME_STORAGE_KEY } from '@/configs/theme';
+import { saveTheme } from '@/configs/theme';
 
 // The theme is the `dark` class on <html>, set before the first paint by `themeScript` in the root layout
 function subscribe(onChange: () => void) {
@@ -14,14 +14,14 @@ function subscribe(onChange: () => void) {
 
 const isDarkTheme = () => document.documentElement.classList.contains('dark');
 
-/** Switches the light and dark Nova themes and saves the choice in `localStorage`. */
+/** Switches the light and dark Nova themes and saves the choice in `localStorage` for 30 days. */
 export function ThemeToggle() {
   const isDark = useSyncExternalStore(subscribe, isDarkTheme, () => false);
 
   const toggleTheme = () => {
     document.documentElement.classList.toggle('dark', !isDark);
     try {
-      localStorage.setItem(THEME_STORAGE_KEY, isDark ? 'light' : 'dark');
+      saveTheme(isDark ? 'light' : 'dark');
     } catch {
       // Storage is blocked: the theme holds until the page is reloaded
     }
