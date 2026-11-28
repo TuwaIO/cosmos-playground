@@ -178,7 +178,7 @@ The template takes test payments unless told otherwise.
 | `payments-shop-transactions`                                                             | `localStorage`                                                         | The payments the checkout handed over: hash, wallet, network, status (Pulsar)             |
 | `nova-transactions:closedToasts`                                                         | `localStorage`                                                         | Which transaction toasts were closed (Nova Transactions)                                  |
 | `quasar-sdk:checkoutHandOvers:<token>`, `nova-payments:sponsoredBatches`                 | `localStorage`                                                         | A payment the wallet sent, until Quasar takes it, so a reload (or the link in another tab) does not offer to pay again; a hand-over is dropped after 30 days, a sponsored batch after 35 minutes |
-| `quasar-sdk:refundHandOvers`                                                             | `sessionStorage`                                                       | A refund the merchant's wallet sent, in merchant mode only                                |
+| `quasar-sdk:refundHandOvers`                                                             | `localStorage`                                                         | A refund the merchant's wallet sent, until Quasar takes or refuses it, so a reload (or the refund window in another tab) does not send it again; merchant mode only |
 
 wagmi keeps nothing in the browser here (`noopStorage`).
 
