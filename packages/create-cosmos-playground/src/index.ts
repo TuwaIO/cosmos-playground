@@ -1,14 +1,48 @@
 #!/usr/bin/env node
 
+import path from 'node:path';
+
 import degit from 'degit';
 import { execa } from 'execa';
 import fs from 'fs-extra';
-import path from 'path';
 import prompts from 'prompts';
 
 const REPO_URL = 'TuwaIO/cosmos-playground/examples';
 
+// Client-only multi-chain template comes first so pressing Enter works without external API keys.
+const AVAILABLE_TEMPLATES = [
+  'nextjs-tuwa',
+  'nextjs-tuwa-quasar',
+  'nextjs-solana',
+  'nextjs-evm',
+  'vite-tuwa',
+  'nextjs-tuwa-not-sdk',
+  'nextjs-tuwa-payments',
+] as const;
+
+const DEFAULT_TEMPLATE = AVAILABLE_TEMPLATES[0];
+
 type PackageManager = 'pnpm' | 'bun' | 'yarn' | 'npm' | null;
+
+function printHelp(): void {
+  const templates = AVAILABLE_TEMPLATES.map((template) =>
+    template === DEFAULT_TEMPLATE ? `  - ${template} (default)` : `  - ${template}`,
+  ).join('\n');
+
+  console.log(
+    [
+      'Usage: create-cosmos-playground [options]',
+      '',
+      'Create a new TUWA Cosmos Playground project interactively.',
+      '',
+      'Options:',
+      '  -h, --help  Show this help message and exit',
+      '',
+      'Available templates:',
+      templates,
+    ].join('\n'),
+  );
+}
 
 /**
  * Checks whether a specific CLI command is executable in the current environment.
@@ -38,23 +72,19 @@ async function detectPackageManager(): Promise<PackageManager> {
 }
 
 async function main() {
-  console.log('✨ Creating a new Cosmos Playground project...');
+  const args = process.argv.slice(2);
+  if (args.includes('--help') || args.includes('-h')) {
+    printHelp();
+    return;
+  }
 
-  const availableTemplates = [
-    'nextjs-tuwa-quasar',
-    'nextjs-tuwa',
-    'nextjs-solana',
-    'nextjs-evm',
-    'vite-tuwa',
-    'nextjs-tuwa-not-sdk',
-    'nextjs-tuwa-payments',
-  ];
+  console.log('✨ Creating a new Cosmos Playground project...');
 
   const templateResponse = await prompts({
     type: 'select',
     name: 'template',
     message: 'Which template would you like to use?',
-    choices: availableTemplates.map((template) => ({ title: template, value: template })),
+    choices: AVAILABLE_TEMPLATES.map((template) => ({ title: template, value: template })),
     initial: 0,
   });
 
