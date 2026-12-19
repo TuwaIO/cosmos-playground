@@ -1,6 +1,8 @@
 {
   "name": "@tuwaio/create-cosmos-playground",
   "version": "0.1.0",
+  "type": "module",
+  "sideEffects": false,
   "description": "L8 CLI of the TUWA SDK: scaffolds a Next.js or Vite starter app with the TUWA stack for EVM, Solana or both, with or without Quasar sync, or a shop on Quasar Payments.",
   "keywords": [
     "cli",
@@ -20,12 +22,20 @@
   },
   "author": "Oleksandr Tkach",
   "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "files": [
+    "dist"
+  ],
   "bin": {
     "create-cosmos-playground": "dist/index.js"
   },
   "scripts": {
     "dev": "tsc --watch",
-    "build": "tsc"
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",

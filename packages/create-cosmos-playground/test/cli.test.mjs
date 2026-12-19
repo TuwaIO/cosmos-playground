@@ -1,0 +1,105 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const pkgRoot = path.resolve(__dirname, '..');
+const repoRoot = path.resolve(pkgRoot, '..', '..');
+const distEntry = path.join(pkgRoot, 'dist', 'index.js');
+
+function readJson(filePath) {
+  return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+}
+
+test('CLI --help and -h exit 0 and list nextjs-tuwa as the default template', () => {
+  for (const flag of ['--help', '-h']) {
+    const output = execFileSync(process.execPath, [distEntry, flag], {
+      encoding: 'utf-8',
+      stdio: ['ignore', 'pipe', 'pipe'],
+    });
+
+    assert.match(output, /Usage:/);
+    assert.match(output, /nextjs-tuwa \(default\)/);
+
+    const tuwaIdx = output.indexOf('nextjs-tuwa (default)');
+    const quasarIdx = output.indexOf('nextjs-tuwa-quasar');
+    assert.ok(tuwaIdx !== -1 && quasarIdx !== -1 && tuwaIdx < quasarIdx, 'nextjs-tuwa must appear before nextjs-tuwa-quasar');
+  }
+});
+
+test('Built CLI entrypoint emits native ESM for ESM-only dependencies', () => {
+  const source = fs.readFileSync(distEntry, 'utf-8');
+
+  assert.ok(source.startsWith('#!/usr/bin/env node\n'), 'dist/index.js must preserve the Node shebang');
+  assert.match(source, /import\s+\{\s*execa\s*\}\s+from\s+['"]execa['"]/);
+  assert.doesNotMatch(source, /require\(['"]execa['"]\)/);
+  assert.doesNotMatch(source, /require\(['"]degit['"]\)/);
+});
+
+test('CLI package.json and tsconfig.json enforce ESM packaging and Node types', () => {
+  const pkg = readJson(path.join(pkgRoot, 'package.json'));
+  const tsconfig = readJson(path.join(pkgRoot, 'tsconfig.json'));
+
+  assert.equal(pkg.type, 'module');
+  assert.deepEqual(pkg.files, ['dist']);
+  assert.equal(pkg.sideEffects, false);
+  assert.equal(pkg.engines?.node, '>=22.12.0');
+
+  assert.equal(tsconfig.compilerOptions?.module, 'NodeNext');
+  assert.equal(tsconfig.compilerOptions?.moduleResolution, 'NodeNext');
+  assert.ok(
+    Array.isArray(tsconfig.compilerOptions?.types) && tsconfig.compilerOptions.types.includes('node'),
+    'tsconfig.json must explicitly include "node" in compilerOptions.types',
+  );
+});
+
+test('npm pack --dry-run ships dist output without src, tsconfig.json, or test files', () => {
+  const raw = execFileSync('npm', ['pack', '--dry-run', '--json'], {
+    cwd: pkgRoot,
+    encoding: 'utf-8',
+    stdio: ['ignore', 'pipe', 'pipe'],
+  });
+  const parsed = JSON.parse(raw);
+  const packInfo = Array.isArray(parsed) ? parsed[0] : Object.values(parsed)[0];
+  const paths = packInfo.files.map((file) => file.path);
+
+  assert.ok(paths.includes('dist/index.js'), `tarball must contain dist/index.js, got: ${paths.join(', ')}`);
+  assert.ok(
+    !paths.some((filePath) => filePath.startsWith('src/') || filePath.startsWith('test/') || filePath === 'tsconfig.json'),
+    `tarball must not ship source, test, or tsconfig files, got: ${paths.join(', ')}`,
+  );
+});
+
+test('Workspace templates avoid placeholder names and align engines and packageManager', () => {
+  const rootPkg = readJson(path.join(repoRoot, 'package.json'));
+  const expectedPm = 'pnpm@12.18.0';
+
+  assert.equal(rootPkg.engines?.node, '>=22.12.0');
+  assert.equal(rootPkg.packageManager, expectedPm);
+
+  const examplesDir = path.join(repoRoot, 'examples');
+  const templates = fs
+    .readdirSync(examplesDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name);
+
+  assert.ok(templates.length > 0, 'examples directory must contain templates');
+
+  for (const template of templates) {
+    const templatePkg = readJson(path.join(examplesDir, template, 'package.json'));
+    assert.equal(templatePkg.engines?.node, '>=22.12.0', `${template} engines.node must be >=22.12.0`);
+    assert.equal(templatePkg.packageManager, expectedPm, `${template} packageManager must be ${expectedPm}`);
+
+    const appConfigPath = path.join(examplesDir, template, 'src', 'configs', 'appConfig.ts');
+    if (fs.existsSync(appConfigPath)) {
+      const content = fs.readFileSync(appConfigPath, 'utf-8');
+      assert.ok(
+        !content.includes('Satellite EVM Test App'),
+        `${template} appConfig.ts must not contain the "Satellite EVM Test App" placeholder`,
+      );
+    }
+  }
+});
