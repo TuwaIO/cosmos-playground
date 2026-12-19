@@ -103,3 +103,43 @@ test('Workspace templates avoid placeholder names and align engines and packageM
     }
   }
 });
+
+test('Non-Quasar, non-SIWX Solana templates register the view-only impersonated Solana wallet idempotently', () => {
+  const examplesDir = path.join(repoRoot, 'examples');
+  const impersonatedSolanaTemplates = ['nextjs-tuwa', 'nextjs-tuwa-not-sdk', 'vite-tuwa'];
+  const excludedTemplates = ['nextjs-tuwa-quasar', 'nextjs-tuwa-payments', 'nextjs-solana', 'nextjs-evm'];
+
+  for (const template of impersonatedSolanaTemplates) {
+    const providerPath = path.join(examplesDir, template, 'src', 'providers', 'SatelliteConnectProviders.tsx');
+    const source = fs.readFileSync(providerPath, 'utf-8');
+
+    assert.match(
+      source,
+      /registerImpersonatedSolanaWallet\(\)/,
+      `${template} must register the view-only impersonated Solana wallet`,
+    );
+    assert.match(
+      source,
+      /typeof window !== ['"]undefined['"]/,
+      `${template} must guard Solana impersonated wallet registration for SSR`,
+    );
+    assert.match(
+      source,
+      /globalThis/,
+      `${template} must guard Solana impersonated wallet registration via globalThis against duplicate registration`,
+    );
+    assert.match(source, /\bwithImpersonated\b/, `${template} must enable withImpersonated on NovaConnectProvider`);
+  }
+
+  for (const template of excludedTemplates) {
+    const providerPath = path.join(examplesDir, template, 'src', 'providers', 'SatelliteConnectProviders.tsx');
+    const source = fs.readFileSync(providerPath, 'utf-8');
+
+    assert.doesNotMatch(
+      source,
+      /registerImpersonatedSolanaWallet/,
+      `${template} must not register the impersonated Solana wallet`,
+    );
+    assert.doesNotMatch(source, /\bwithImpersonated\b/, `${template} must not enable withImpersonated`);
+  }
+});

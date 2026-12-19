@@ -46,7 +46,7 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
   const { payment } = order;
   const settled = SETTLED.includes(order.status);
   const payable = order.checkoutToken && PAYABLE.includes(order.status);
-  const txUrl = payment ? explorerTxUrl(payment.chainId, payment.txHash) : null;
+  const txUrl = payment?.txHash ? explorerTxUrl(payment.chainId, payment.txHash) : null;
   const merchant = isMerchantMode() && settled;
   let waiting: WaitingRefund[] = [];
   if (merchant) {
@@ -181,18 +181,20 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
                     </dd>
                   </div>
                 )}
-                <div className="shop-kv">
-                  <dt>Transaction</dt>
-                  <dd className="shop-mono">
-                    {txUrl ? (
-                      <a href={txUrl} target="_blank" rel="noreferrer" className="shop-link">
-                        {shorten(payment.txHash)}
-                      </a>
-                    ) : (
-                      shorten(payment.txHash)
-                    )}
-                  </dd>
-                </div>
+                {payment.txHash && (
+                  <div className="shop-kv">
+                    <dt>Transaction</dt>
+                    <dd className="shop-mono">
+                      {txUrl ? (
+                        <a href={txUrl} target="_blank" rel="noreferrer" className="shop-link">
+                          {shorten(payment.txHash)}
+                        </a>
+                      ) : (
+                        shorten(payment.txHash)
+                      )}
+                    </dd>
+                  </div>
+                )}
                 {payment.payer && (
                   <div className="shop-kv">
                     <dt>Paid from</dt>

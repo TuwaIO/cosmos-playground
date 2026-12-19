@@ -175,11 +175,11 @@ importers:
         specifier: ^9.1.0
         version: 9.1.0(typescript@6.0.3)(zod@4.6.5)
       '@tuwaio/evm-sdk':
-        specifier: ^0.8.2
-        version: 0.8.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(b9c583caa75efd3dcb13283afddd6f53))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/sdk':
-        specifier: ^0.9.5
-        version: 0.9.5(5e1869ca6870a915508e178478e28fdc)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(b9c583caa75efd3dcb13283afddd6f53)
       '@wagmi/connectors':
         specifier: ^8.2.5
         version: 8.2.5(@safe-global/safe-apps-provider@0.18.6(typescript@6.0.3)(zod@4.6.5))(@safe-global/safe-apps-sdk@9.1.0(typescript@6.0.3)(zod@4.6.5))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@walletconnect/ethereum-provider@2.25.0(@types/react@19.3.4)(debug@4.4.3)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(zod@4.6.5))(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
@@ -187,8 +187,8 @@ importers:
         specifier: ^3.6.10
         version: 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.7)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -260,11 +260,11 @@ importers:
         specifier: ^8.7.0
         version: 8.7.0(typescript@6.0.3)
       '@tuwaio/sdk':
-        specifier: ^0.9.5
-        version: 0.9.5(5e1869ca6870a915508e178478e28fdc)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(1e2d8dc42154bdf7a403a0dcc8a61df0)
       '@tuwaio/solana-sdk':
-        specifier: ^0.7.2
-        version: 0.7.2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(1e2d8dc42154bdf7a403a0dcc8a61df0))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
       '@wallet-standard/app':
         specifier: ^1.1.1
         version: 1.1.1
@@ -284,8 +284,8 @@ importers:
         specifier: ^1.1.1
         version: 1.1.1
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer:
         specifier: ^11.2.15
         version: 11.2.15
@@ -375,14 +375,14 @@ importers:
         specifier: ^8.7.0
         version: 8.7.0(typescript@6.0.3)
       '@tuwaio/evm-sdk':
-        specifier: ^0.8.2
-        version: 0.8.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/sdk':
-        specifier: ^0.9.5
-        version: 0.9.5(5e1869ca6870a915508e178478e28fdc)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342)
       '@tuwaio/solana-sdk':
-        specifier: ^0.7.2
-        version: 0.7.2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
       '@wagmi/connectors':
         specifier: ^8.2.5
         version: 8.2.5(@safe-global/safe-apps-provider@0.18.6(typescript@6.0.3)(zod@4.6.5))(@safe-global/safe-apps-sdk@9.1.0(typescript@6.0.3)(zod@4.6.5))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@walletconnect/ethereum-provider@2.25.0(@types/react@19.3.4)(debug@4.4.3)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(zod@4.6.5))(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
@@ -408,8 +408,8 @@ importers:
         specifier: ^1.1.1
         version: 1.1.1
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer:
         specifier: ^11.2.15
         version: 11.2.15
@@ -508,56 +508,56 @@ importers:
         specifier: ^8.7.0
         version: 8.7.0(typescript@6.0.3)
       '@tuwaio/nova-connect':
-        specifier: ^0.16.0
-        version: 0.16.0(1fff924dce11d7b1f50a573a4bee4aba)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(a78f52afa71063e23ee6965ba3177d45)
       '@tuwaio/nova-core':
-        specifier: ^0.16.0
-        version: 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
       '@tuwaio/nova-icons':
-        specifier: ^0.1.3
-        version: 0.1.3(react@19.3.1)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
       '@tuwaio/nova-transactions':
-        specifier: ^0.16.0
-        version: 0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@tuwaio/orbit-core':
-        specifier: ^0.6.2
-        version: 0.6.2
+        specifier: 1.0.0-feat-payments-alpha.2.ec683c3
+        version: 1.0.0-feat-payments-alpha.2.ec683c3
       '@tuwaio/orbit-evm':
-        specifier: ^0.4.3
-        version: 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.2.ec683c3
+        version: 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/orbit-solana':
-        specifier: ^0.7.4
-        version: 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+        specifier: 1.0.0-feat-payments-alpha.2.ec683c3
+        version: 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
       '@tuwaio/pulsar-core':
-        specifier: ^0.12.5
-        version: 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@tuwaio/pulsar-evm':
-        specifier: ^0.13.4
-        version: 0.13.4(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/pulsar-react':
-        specifier: ^0.8.0
-        version: 0.8.0(react@19.3.1)
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(react@19.3.1)
       '@tuwaio/pulsar-solana':
-        specifier: ^0.11.3
-        version: 0.11.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
       '@tuwaio/satellite-core':
-        specifier: ^0.12.1
-        version: 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@tuwaio/satellite-evm':
-        specifier: ^0.11.2
-        version: 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/satellite-react':
-        specifier: ^0.10.5
-        version: 0.10.5(1939b302f10b3809018ee454593cc59f)
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(ca7b09296fde1c74600ef4a66c5c1464)
       '@tuwaio/satellite-solana':
-        specifier: ^0.11.4
-        version: 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
       '@tuwaio/siwx-core':
-        specifier: ^0.7.3
-        version: 0.7.3(@tuwaio/orbit-core@0.6.2)
+        specifier: 1.0.0-feat-payments-alpha.4.5e3174f
+        version: 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
       '@tuwaio/siwx-react':
-        specifier: ^0.6.7
-        version: 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.4.5e3174f
+        version: 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@wagmi/connectors':
         specifier: ^8.2.5
         version: 8.2.5(@safe-global/safe-apps-provider@0.18.6(typescript@6.0.3)(zod@4.6.5))(@safe-global/safe-apps-sdk@9.1.0(typescript@6.0.3)(zod@4.6.5))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@walletconnect/ethereum-provider@2.25.0(@types/react@19.3.4)(debug@4.4.3)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(zod@4.6.5))(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
@@ -601,8 +601,8 @@ importers:
         specifier: ^1.0.2
         version: 1.0.2
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer:
         specifier: ^11.2.15
         version: 11.2.15
@@ -710,62 +710,62 @@ importers:
         specifier: ^8.7.0
         version: 8.7.0(typescript@6.0.3)
       '@tuwaio/nova-connect':
-        specifier: ^0.16.0
-        version: 0.16.0(9619d276cee963816b0dff99f0279a1f)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(a78f52afa71063e23ee6965ba3177d45)
       '@tuwaio/nova-core':
-        specifier: ^0.16.0
-        version: 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
       '@tuwaio/nova-icons':
-        specifier: ^0.1.3
-        version: 0.1.3(react@19.3.1)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
       '@tuwaio/nova-payments':
-        specifier: ^0.8.0
-        version: 0.8.0(b5b05879ac9d11553a11e9699f969638)
+        specifier: 1.0.0-feat-payments-alpha.26.7e94b52
+        version: 1.0.0-feat-payments-alpha.26.7e94b52(f748764d78a8f4cd8aa2a8a0877fa982)
       '@tuwaio/nova-transactions':
-        specifier: ^0.16.0
-        version: 0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: 1.0.0-feat-payments-alpha.9.ab090627
+        version: 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@tuwaio/orbit-core':
-        specifier: ^0.6.2
-        version: 0.6.2
+        specifier: 1.0.0-feat-payments-alpha.2.ec683c3
+        version: 1.0.0-feat-payments-alpha.2.ec683c3
       '@tuwaio/orbit-evm':
-        specifier: ^0.4.3
-        version: 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.2.ec683c3
+        version: 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/orbit-solana':
-        specifier: ^0.8.0
-        version: 0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+        specifier: 1.0.0-feat-payments-alpha.2.ec683c3
+        version: 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
       '@tuwaio/pulsar-core':
-        specifier: ^0.12.5
-        version: 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@tuwaio/pulsar-evm':
-        specifier: ^0.13.4
-        version: 0.13.4(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/pulsar-react':
-        specifier: ^0.8.0
-        version: 0.8.0(react@19.3.1)
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(react@19.3.1)
       '@tuwaio/pulsar-solana':
-        specifier: ^0.11.3
-        version: 0.11.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
+        specifier: 1.0.0-feat-payments-alpha.3.3165994
+        version: 1.0.0-feat-payments-alpha.3.3165994(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
       '@tuwaio/quasar-sdk':
-        specifier: ^0.19.0
-        version: 0.19.0(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.26.7e94b52
+        version: 1.0.0-feat-payments-alpha.26.7e94b52(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@tuwaio/satellite-core':
-        specifier: ^0.12.1
-        version: 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@tuwaio/satellite-evm':
-        specifier: ^0.11.2
-        version: 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/satellite-react':
-        specifier: ^0.10.5
-        version: 0.10.5(9c40ad84bd5c5b74a75c2976d94d1871)
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(ca7b09296fde1c74600ef4a66c5c1464)
       '@tuwaio/satellite-solana':
-        specifier: ^0.11.4
-        version: 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+        specifier: 1.0.0-feat-payments-alpha.4.e8bd2b4
+        version: 1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
       '@tuwaio/siwx-core':
-        specifier: ^0.7.3
-        version: 0.7.3(@tuwaio/orbit-core@0.6.2)
+        specifier: 1.0.0-feat-payments-alpha.4.5e3174f
+        version: 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
       '@tuwaio/siwx-react':
-        specifier: ^0.6.7
-        version: 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.4.5e3174f
+        version: 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@wagmi/connectors':
         specifier: ^8.2.5
         version: 8.2.5(@safe-global/safe-apps-provider@0.18.6(typescript@6.0.3)(zod@4.6.5))(@safe-global/safe-apps-sdk@9.1.0(typescript@6.0.3)(zod@4.6.5))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@walletconnect/ethereum-provider@2.25.0(@types/react@19.3.4)(debug@4.4.3)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(zod@4.6.5))(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
@@ -809,8 +809,8 @@ importers:
         specifier: ^1.0.2
         version: 1.0.2
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer:
         specifier: ^11.2.15
         version: 11.2.15
@@ -900,17 +900,17 @@ importers:
         specifier: ^8.7.0
         version: 8.7.0(typescript@6.0.3)
       '@tuwaio/evm-sdk':
-        specifier: ^0.8.2
-        version: 0.8.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/quasar-sdk':
-        specifier: ^0.14.1
-        version: 0.14.1(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+        specifier: 1.0.0-feat-payments-alpha.26.7e94b52
+        version: 1.0.0-feat-payments-alpha.26.7e94b52(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@tuwaio/sdk':
-        specifier: ^0.9.5
-        version: 0.9.5(5e1869ca6870a915508e178478e28fdc)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342)
       '@tuwaio/solana-sdk':
-        specifier: ^0.7.2
-        version: 0.7.2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
       '@wagmi/connectors':
         specifier: ^8.2.5
         version: 8.2.5(@safe-global/safe-apps-provider@0.18.6(typescript@6.0.3)(zod@4.6.5))(@safe-global/safe-apps-sdk@9.1.0(typescript@6.0.3)(zod@4.6.5))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@walletconnect/ethereum-provider@2.25.0(@types/react@19.3.4)(debug@4.4.3)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(zod@4.6.5))(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
@@ -936,8 +936,8 @@ importers:
         specifier: ^1.1.1
         version: 1.1.1
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer:
         specifier: ^11.2.15
         version: 11.2.15
@@ -1030,14 +1030,14 @@ importers:
         specifier: ^8.7.0
         version: 8.7.0(typescript@6.0.3)
       '@tuwaio/evm-sdk':
-        specifier: ^0.8.2
-        version: 0.8.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@tuwaio/sdk':
-        specifier: ^0.9.5
-        version: 0.9.5(5e1869ca6870a915508e178478e28fdc)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342)
       '@tuwaio/solana-sdk':
-        specifier: ^0.7.2
-        version: 0.7.2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
+        specifier: 1.0.0-feat-payments-alpha.7.a9894d2
+        version: 1.0.0-feat-payments-alpha.7.a9894d2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)
       '@wagmi/connectors':
         specifier: ^8.2.5
         version: 8.2.5(@safe-global/safe-apps-provider@0.18.6(typescript@6.0.3)(zod@4.6.5))(@safe-global/safe-apps-sdk@9.1.0(typescript@6.0.3)(zod@4.6.5))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@walletconnect/ethereum-provider@2.25.0(@types/react@19.3.4)(debug@4.4.3)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(zod@4.6.5))(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
@@ -1063,8 +1063,8 @@ importers:
         specifier: ^1.1.1
         version: 1.1.1
       framer-motion:
-        specifier: 14.14.0
-        version: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer:
         specifier: ^11.2.15
         version: 11.2.15
@@ -3150,16 +3150,18 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tuwaio/evm-sdk@0.8.2':
-    resolution: {integrity: sha512-eONrl3zpj1tcnb0A7y8eXmiZ5sQAyNEBq71qd9jze4UuqIU1xi80YA/wHOXSbEpverazTamFVdODHYNgrIkXcQ==}
+  '@tuwaio/evm-sdk@1.0.0-feat-payments-alpha.7.a9894d2':
+    resolution: {integrity: sha512-VudlEOLTL+PqWQDaEO8CrEZmqQPOXjmE41As1QRINVSYhZUVXnk5r0/FR77AM+IhvPqRfQvZmN7XT8OllFCHAA==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/satellite-core': '>=0.7'
       '@tuwaio/sdk': '>=0.7'
       '@wagmi/core': 3.x.x
       viem: 2.x.x
 
-  '@tuwaio/nova-connect@0.16.0':
-    resolution: {integrity: sha512-RVNDuQ8Cf9eBa3FsUj8AXb05tRD/BfKdbpAyLRAtU/KnyMBHvSkAB8foJUS1gHCQ+w53ij017+j10A0OHv8qlw==}
+  '@tuwaio/nova-connect@1.0.0-feat-payments-alpha.9.ab090627':
+    resolution: {integrity: sha512-UY81u0NH0BMKW/i+3LDqGljDqDv17WCD+fgS5A1GunG0VY0leTo3zJplqlQJP8z76A6lWUwJZGepxpi2Ce4qkg==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@radix-ui/react-select': 2.x.x
       '@tuwaio/nova-core': '>=0.14'
@@ -3174,14 +3176,18 @@ packages:
       '@tuwaio/satellite-solana': '>=0.7'
       '@tuwaio/siwx-react': '>=0.5'
       ethereum-blockies-base64: 1.x.x
-      framer-motion: 12.x.x || 13.x.x || 14.x.x
+      framer-motion: 12.x.x || 13.x.x || 14.x.x || 15.x.x
       react: '>=19.2.3'
       react-toastify: 11.x.x
       viem: 2.x.x
     peerDependenciesMeta:
+      '@tuwaio/nova-transactions':
+        optional: true
       '@tuwaio/orbit-evm':
         optional: true
       '@tuwaio/orbit-solana':
+        optional: true
+      '@tuwaio/pulsar-core':
         optional: true
       '@tuwaio/satellite-evm':
         optional: true
@@ -3190,8 +3196,9 @@ packages:
       viem:
         optional: true
 
-  '@tuwaio/nova-core@0.16.0':
-    resolution: {integrity: sha512-ayZ3BF7nxtJeqCs/9ZOKAXxxp6QRzD7wwDYqpmTi1bkHUmklXF6xNJHE3i7vXMlGGwVyzFf//I5/hhv5RiCH7w==}
+  '@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627':
+    resolution: {integrity: sha512-140endNBP2gC00JVi97Vmu3w1HiaewjCd4396yZD4KEFuo847I1CwUg3kKBQNI9H2EDeS9OBszk3bIk2Wk6qpA==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@heroicons/react': 2.x.x
       '@radix-ui/react-dialog': 1.x.x
@@ -3199,20 +3206,22 @@ packages:
       '@web3icons/common': '>=0.11'
       '@web3icons/react': '>=4.1.24'
       clsx: 2.x.x
-      framer-motion: 12.x.x || 13.x.x || 14.x.x
+      framer-motion: 12.x.x || 13.x.x || 14.x.x || 15.x.x
       react: '>=19.2.3'
       tailwind-merge: 3.x.x
     peerDependenciesMeta:
       '@heroicons/react':
         optional: true
 
-  '@tuwaio/nova-icons@0.1.3':
-    resolution: {integrity: sha512-HGuK9QyanUwxMFZgHhOvE5nbVqyo+BVojBxMZM3KC2GtO6TRkQ8lGn5l/XY1hBoY3AHzZFFuDuh3jLDZmNZIbQ==}
+  '@tuwaio/nova-icons@1.0.0-feat-payments-alpha.9.ab090627':
+    resolution: {integrity: sha512-47JNtdA2ftgmajtsABBOQb7+wW3Z2EGWea1XKy6XfNqXwUiUgAD4PkagVcvUngwfGZBaLS9ifoRctrN32XsPvw==}
+    engines: {node: '>=22'}
     peerDependencies:
       react: '>=19.2.3'
 
-  '@tuwaio/nova-payments@0.8.0':
-    resolution: {integrity: sha512-Y/DUaSDI6Wg/0bGPhD9icMyap8NGUUSwtp+VLyIW0tbu2VNp56hxPYjtNu9TDzjSZcg/glkJ4hliK6sFh3yapw==}
+  '@tuwaio/nova-payments@1.0.0-feat-payments-alpha.26.7e94b52':
+    resolution: {integrity: sha512-2QqBVret1825FUoDOjoJROTnQVjJSkdSBL2xwz8MI8/pMu1zhCpJfuuUq6jdls6dN8J3bUMcrHPeFt7ZSYB62w==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@solana-program/system': '>=0.15'
       '@solana-program/token': '>=0.17'
@@ -3223,11 +3232,11 @@ packages:
       '@tuwaio/orbit-core': '>=0.6.2'
       '@tuwaio/orbit-solana': '>=0.8'
       '@tuwaio/pulsar-core': '>=0.12'
-      '@tuwaio/quasar-sdk': '>=0.15.0'
+      '@tuwaio/quasar-sdk': '>=0.20.0'
       '@tuwaio/satellite-core': '>=0.12'
       '@tuwaio/satellite-react': '>=0.10'
       '@wagmi/core': 3.x.x
-      framer-motion: 12.x.x || 13.x.x || 14.x.x
+      framer-motion: 12.x.x || 13.x.x || 14.x.x || 15.x.x
       react: '>=19.2.3'
       viem: 2.x.x
       zustand: 5.x.x
@@ -3245,23 +3254,32 @@ packages:
       viem:
         optional: true
 
-  '@tuwaio/nova-transactions@0.16.0':
-    resolution: {integrity: sha512-CesaIaXxVG3VFVd+tMdbeZpOirYOQhitayEq8tdCRXVegWKp/C1VyWZ6vA9j6/60WhZ/rsiCw9i4F+E13QhmNw==}
+  '@tuwaio/nova-transactions@1.0.0-feat-payments-alpha.9.ab090627':
+    resolution: {integrity: sha512-D/sobiYxEjlV5TgwndiqHH42An4vBcZOCJFolNtqdzKWvXxI6c74w3VBkkO6a35D/vfWjBZ/GY3uLdcyOWoItw==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/nova-core': '>=0.14'
       '@tuwaio/orbit-core': '>=0.6.2'
       '@tuwaio/pulsar-core': '>=0.12'
-      dayjs: 1.x.x
-      framer-motion: 12.x.x || 13.x.x || 14.x.x
+      framer-motion: 12.x.x || 13.x.x || 14.x.x || 15.x.x
       react: '>=19.2.3'
       react-toastify: '>=11'
 
-  '@tuwaio/orbit-core@0.6.2':
-    resolution: {integrity: sha512-MCMNhb7pord74+TvZTWKzlWklifM0rcC70o/dgHZrvjYdMNEPFqWn6QnTQN3iGshKoFl9cBKF9rrB5oQMN7sRw==}
+  '@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3':
+    resolution: {integrity: sha512-y8hcfKG5FUBapNa2hca1JeYVHvX790oAO7oSbEsdQX9VAdVn4h+6jvp6FXY5yENus544CVf22wxwzm30s7DVxg==}
+    engines: {node: '>=22'}
 
   '@tuwaio/orbit-evm@0.4.3':
     resolution: {integrity: sha512-uzKDdttVKcLGMZacwhBpRXKEQcaSguoImlyXQBmGurBGsSr8GZrKDQ4o3SOYyx2DFb1cDnAR9TF63WJN76+nVg==}
     peerDependencies:
+      '@wagmi/core': 3.x.x
+      viem: 2.x.x
+
+  '@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3':
+    resolution: {integrity: sha512-JY6bAAHzXnJDPrjqSM5jZLNY4crSTBVKkxN0Q5IEVQzHI+GfxPFCEaVgOK0R/zU2cXq1qZMNN+7+WygvVSQRmQ==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      '@tuwaio/orbit-core': '>=0.6'
       '@wagmi/core': 3.x.x
       viem: 2.x.x
 
@@ -3281,8 +3299,9 @@ packages:
       '@wallet-standard/ui-registry':
         optional: true
 
-  '@tuwaio/orbit-solana@0.8.0':
-    resolution: {integrity: sha512-pveQi8vxlFiVwii8fJtgbBhIzVju8Gaw+NEBtenFl9G6fTgH5INTFTK82sCt2WH7Rb1MsqqAC1SVywy+hcFV6w==}
+  '@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3':
+    resolution: {integrity: sha512-lLxO5h464t0ZJBd6O23XEVF+zqqkipLo1QeBkKSdVhV5IAMIJX3O8LGZnNcvUBwj3sasJ8FsL2Z3ml4/jR32iQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@solana/kit': '>=6'
       '@tuwaio/orbit-core': '>=0.4'
@@ -3297,16 +3316,18 @@ packages:
       '@wallet-standard/ui-registry':
         optional: true
 
-  '@tuwaio/pulsar-core@0.12.5':
-    resolution: {integrity: sha512-b20+BG3u4IU6CZq51YVqvrcAA6o6fIdJcO4ReoB2pQWRpUjNRRk+yIua2R+gw/v3IyFIgr+wos3DkqHGwHY43g==}
+  '@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994':
+    resolution: {integrity: sha512-lmAYXvU+8hc0gyGrMvW9ZMOdw/5m58hxBQLc9QeQdfmrSwkElgpIdRXG2ZZPd+Rbz6+kiQ+gki1je4ayhUHNbA==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.6.2'
       dayjs: 1.x.x
       immer: 11.x.x
       zustand: 5.x.x
 
-  '@tuwaio/pulsar-evm@0.13.4':
-    resolution: {integrity: sha512-TOSHEhFY6Zh4pUeOBYZ7EYs3YnOzQu4Wt/mPeg80VQuGC3yXXhpUtOQt9VS1vec70qTWbVndKKm6IFrp9IVxtQ==}
+  '@tuwaio/pulsar-evm@1.0.0-feat-payments-alpha.3.3165994':
+    resolution: {integrity: sha512-x7QBHvf1s9RNa+XnS4JlNUdM57APlO595FatUOUBrMuC2ujAe4CEOeDajO1cZb2cGrF5NxIPyYiK7zZZacANYQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.6.1'
       '@tuwaio/orbit-evm': '>=0.3'
@@ -3320,22 +3341,25 @@ packages:
       '@wagmi/core':
         optional: true
 
-  '@tuwaio/pulsar-react@0.8.0':
-    resolution: {integrity: sha512-WsB7ZPzt9rMUL++i9TSlF8oIsyG89LoWP6NQxY+JTOITTyqw6cWMwNv47XKkwh0uMXH2bUQ3LuuiD58xQLWVWg==}
+  '@tuwaio/pulsar-react@1.0.0-feat-payments-alpha.3.3165994':
+    resolution: {integrity: sha512-ATETnl49BmUPZxaqU2dZO0WoCdVbnnanBU1LHRVoykeLCw882ClPA3Xr5xfmmVH5XTxwDDLGi8batw+qZjCbKw==}
+    engines: {node: '>=22'}
     peerDependencies:
       react: '>=19.2.3'
 
-  '@tuwaio/pulsar-solana@0.11.3':
-    resolution: {integrity: sha512-BxBRid/OUDCBTHNVpbIjP3jJyKZSoP0h5db79DCO/KK1rnGtpHAHLbCufpbkDT3RDNPhov56DmZweT/T/xtyxA==}
+  '@tuwaio/pulsar-solana@1.0.0-feat-payments-alpha.3.3165994':
+    resolution: {integrity: sha512-h+TwHefCDnHLQPioQGpRJqfl4UrD2A2ePz/Bg2G15BLmQQs/EHz0PJtOAmV/eB3noRdfuV+J/rsxBF/N2DkUQw==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@solana/kit': '>=8.2'
       '@tuwaio/orbit-core': '>=0.6.1'
-      '@tuwaio/orbit-solana': '>=0.4'
+      '@tuwaio/orbit-solana': '>=0.8'
       '@tuwaio/pulsar-core': '>=0.12'
       dayjs: 1.x.x
 
-  '@tuwaio/quasar-sdk@0.14.1':
-    resolution: {integrity: sha512-ig3GQ73F1maQrn5Jz9mmNwQJOcBhYVMKWV+6w1dz/FWTgSPaK8YmTAQQvUSMpVkTb3JgWTyrrWl14sT/ZBrMTQ==}
+  '@tuwaio/quasar-sdk@1.0.0-feat-payments-alpha.26.7e94b52':
+    resolution: {integrity: sha512-WWRb+47ym2wZauo3EHw82DxW+V9Blug5ztzZNH4NtUyMfb6i4415VdzYpmM+vSh1cBTJttoLdtipOi4XR5oAgQ==}
+    engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
       '@tuwaio/pulsar-core': '>=0.10'
@@ -3349,23 +3373,9 @@ packages:
       zustand:
         optional: true
 
-  '@tuwaio/quasar-sdk@0.19.0':
-    resolution: {integrity: sha512-T20RP9Q8bSlb1JFBnZH8nSd1ZXTNFShGuwkWnB0lxNt3JsdYPq8SZUcgkNhxy3BQlkXGlFUEM3+O/hCh3qjFQQ==}
-    hasBin: true
-    peerDependencies:
-      '@tuwaio/pulsar-core': '>=0.10'
-      '@tuwaio/siwx-react': '>=0.5'
-      zustand: 5.x.x
-    peerDependenciesMeta:
-      '@tuwaio/pulsar-core':
-        optional: true
-      '@tuwaio/siwx-react':
-        optional: true
-      zustand:
-        optional: true
-
-  '@tuwaio/satellite-core@0.12.1':
-    resolution: {integrity: sha512-4m4KSxHpXDOG1UvdkJOQA1FWYMOCvfDP5EHyigGDIyQo4sxyCLwJC8syXqgJPvhJUbC5TBgKBW/qrOr7pu15rg==}
+  '@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4':
+    resolution: {integrity: sha512-w12gLwsr0JpWeRiDf058yVWgl4iXUVWzlz7tyaSN2KsocEgZtSoZBRAHLR6KwAnjH1SXeA/pFX0P0JaFJszjmg==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.6.1'
       immer: 11.x.x
@@ -3380,8 +3390,19 @@ packages:
       '@wagmi/core': 3.x.x
       viem: 2.x.x
 
-  '@tuwaio/satellite-react@0.10.5':
-    resolution: {integrity: sha512-Jpp/cy82PNZAlIt6u1ru4sqFX6zpUagufHBxvRBFNSRFo0jShWcmv7gFCu/R9TI6BorNDdEH0AvjyLwMkDg/gA==}
+  '@tuwaio/satellite-evm@1.0.0-feat-payments-alpha.4.e8bd2b4':
+    resolution: {integrity: sha512-mFPnoWB0uNf6O3KTdXW40E6OxApqeVh+CE20oya/RduoEAYJhEZUgtBTzGY1f3cwnJTbTssHIyLxxTUpnmtOIA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      '@tuwaio/orbit-core': '>=0.6.1'
+      '@tuwaio/orbit-evm': '>=0.6'
+      '@tuwaio/satellite-core': '>=0.7'
+      '@wagmi/core': 3.x.x
+      viem: 2.x.x
+
+  '@tuwaio/satellite-react@1.0.0-feat-payments-alpha.4.e8bd2b4':
+    resolution: {integrity: sha512-l0buaLTSwfuHaxEPPGYc8XbyA7/nrDLuN/na/Z52FcBLxWGmk90IrPn/tT8gjIgL9XsMxJ4P+vj8AJkHfBeGhQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.6.1'
       '@tuwaio/satellite-core': '>=0.7'
@@ -3413,8 +3434,22 @@ packages:
       '@wallet-standard/ui': 1.x.x
       '@wallet-standard/ui-registry': 1.x.x
 
-  '@tuwaio/sdk@0.9.5':
-    resolution: {integrity: sha512-nnvdjMwT/TsgPOQ0RDSx6157q1LBm/QH8qEL18Ti4yPqYdDGjx1Mdz8SibT8VjaiMC4f42CsxlrTDcnjrOwEqw==}
+  '@tuwaio/satellite-solana@1.0.0-feat-payments-alpha.4.e8bd2b4':
+    resolution: {integrity: sha512-l1ijxE6xluRufP/DsFaa7sRDOu7iV+S5jj6CQnf2cqJ18MHYaFNocPdbz578LBv9GkLeXIJ37UVzKj6QWcwQhA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      '@solana/kit': '>=8.2'
+      '@tuwaio/orbit-core': '>=0.6.1'
+      '@tuwaio/orbit-solana': '>=0.9'
+      '@tuwaio/satellite-core': '>=0.7'
+      '@wallet-standard/base': 1.1.x
+      '@wallet-standard/features': 1.1.x
+      '@wallet-standard/ui': 1.x.x
+      '@wallet-standard/ui-registry': 1.x.x
+
+  '@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2':
+    resolution: {integrity: sha512-rZRO2Hzi4C53YzHyfT6S2wViI95JxmJ/rMcCIkfIyo9FGxVDjCQi7xlhzGA+Y1HN7UZMcb0T6NHGm4Q9jQSRRQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@heroicons/react': 2.x.x
       '@solana/kit': '>=8.2'
@@ -3447,13 +3482,23 @@ packages:
       viem:
         optional: true
 
-  '@tuwaio/siwx-core@0.7.3':
-    resolution: {integrity: sha512-2x+Yvat47+M5lTlbbdv7QqAICCBy4x09wnk2gYCtXy1Lk2Fnt5e1aZoY58mBq2IvMuMiYSy6X+u0edYD8Nnerg==}
+  '@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f':
+    resolution: {integrity: sha512-y4BX+A09mf/zmUaMxn5vObwsrKFjXw7r0Tt7HB0w07ZEmL7wACO2oFo9EiiS22S5z07fdPdBhKGb/X1L2qiH0w==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.6.1'
 
   '@tuwaio/siwx-evm@0.5.5':
     resolution: {integrity: sha512-t7YKbWKhq7cez9jXSsUEgyiRbilWIoH3jjFDNbb9Lde/rvIDQVr34+shnlszuid13khRFW+yQ88rJZY43d7Etw==}
+    peerDependencies:
+      '@tuwaio/orbit-core': '>=0.5'
+      '@tuwaio/siwx-core': '>=0.4.1'
+      '@wagmi/core': '>=3'
+      viem: '>=2.18.6'
+
+  '@tuwaio/siwx-evm@1.0.0-feat-payments-alpha.4.5e3174f':
+    resolution: {integrity: sha512-8uWC80BTwdQIPJVKz6EU1FF4P3VH5rj4eg0K9/PltWp7OgYSL42izzW/DM1K1yIFetEylNKWf09n8c5E0OZyyQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.5'
       '@tuwaio/siwx-core': '>=0.4.1'
@@ -3469,20 +3514,28 @@ packages:
       react: '>=18'
       zustand: '>=5.0.0'
 
-  '@tuwaio/siwx-server@0.8.3':
-    resolution: {integrity: sha512-/xi3fPJRVd1hndLV+uBWc1vI7lkXdLPkB+1xXV3CGVnObcLhTgIHcJWhak+RiFLDK8oD1II8FxUdeuHeIGuFhg==}
+  '@tuwaio/siwx-react@1.0.0-feat-payments-alpha.4.5e3174f':
+    resolution: {integrity: sha512-AQ6DiZrdXIhnm/5XDyZK02kyq5uGY6QMA7F9LIub1awPPZPFha1B2XYbNSIPa6k9fX9gkZ24jjpWYBcXzfUtvA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      '@tuwaio/orbit-core': '>=0.6.1'
+      '@tuwaio/siwx-core': '>=0.5'
+      immer: '>=10.0.0'
+      react: '>=18'
+      zustand: '>=5.0.0'
+
+  '@tuwaio/siwx-server@1.0.0-feat-payments-alpha.4.5e3174f':
+    resolution: {integrity: sha512-W+Rkl3bLU55g1RDy5pXLUtv4dOcfj1QZXR5nC2UmKK0D4jW+WrmV9uQ0lm4uE9gX0LnliYC8pPKW8xldhGQjUQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@tuwaio/orbit-core': '>=0.6.1'
       '@tuwaio/siwx-core': '>=0.5'
       '@tuwaio/siwx-evm': '>=0.5'
       '@tuwaio/siwx-solana': '>=0.4.2'
-      viem: '>=2'
     peerDependenciesMeta:
       '@tuwaio/siwx-evm':
         optional: true
       '@tuwaio/siwx-solana':
-        optional: true
-      viem:
         optional: true
 
   '@tuwaio/siwx-solana@0.7.3':
@@ -3494,8 +3547,19 @@ packages:
       '@tuwaio/siwx-core': '>=0.4.1'
       '@wallet-standard/base': '>=1.1.0'
 
-  '@tuwaio/solana-sdk@0.7.2':
-    resolution: {integrity: sha512-Yhr2j1rJZdqvfKsiaOXMcfrhSMv+V602fpAxephupaBy3bV4Fjroh8HYj1TgvN1VNZIXK3d4GshHB8cWLKTCig==}
+  '@tuwaio/siwx-solana@1.0.0-feat-payments-alpha.4.5e3174f':
+    resolution: {integrity: sha512-4vc+szWvBuIEqN74qJv/5vp7XWuNosoiuJfIfYAopEXhmi/Dp8YOlZdAI3vleQCBV2zA3hh6G/jWFef3WsVKjA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      '@solana/kit': '>=6'
+      '@tuwaio/orbit-core': '>=0.5'
+      '@tuwaio/orbit-solana': '>=0.7.1'
+      '@tuwaio/siwx-core': '>=0.4.1'
+      '@wallet-standard/base': '>=1.1.0'
+
+  '@tuwaio/solana-sdk@1.0.0-feat-payments-alpha.7.a9894d2':
+    resolution: {integrity: sha512-2IVOnX97d6NrEpkBFMOMU3SdyUKNdNFQ1Kl21BkiYT807753im7arG3sVARJ8az+as9Zf1R+NGP3P3qY68uYWw==}
+    engines: {node: '>=22'}
     peerDependencies:
       '@solana/kit': '>=8.2'
       '@tuwaio/satellite-core': '>=0.7'
@@ -4270,8 +4334,8 @@ packages:
     resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
     engines: {node: '>= 6'}
 
-  framer-motion@14.14.0:
-    resolution: {integrity: sha512-fidRX0VzkZdA9OovFiBSzJtt9/jLcJpna78Z+KCqQQZIWoIpN3tOhEXAhhAw/FObUUh+o3Y18yx1F4BP0mVJ8Q==}
+  framer-motion@15.0.3:
+    resolution: {integrity: sha512-JTZdDOaGU8bSoBSuZfgd6ChDjS69q3ikNblzl0BCzYAT54thl14AO3/l8vzJDZljazP1/Kf7AviquG89TkpJVA==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -4624,11 +4688,11 @@ packages:
       typescript:
         optional: true
 
-  motion-dom@14.14.0:
-    resolution: {integrity: sha512-IAxcKhYkuQA2W0Tlx1AvVgImfqEoF3/t3IovbPQJlYkefmGsmrXjn967lMII5VmFmLpQEab4+ZkHo/ijJ4Esig==}
+  motion-dom@15.0.3:
+    resolution: {integrity: sha512-eqM+FHP/Xs49ZkeDbb6FTUeq/XETWiUgKESk5eMRhPYU2F0rg9plGEjMDw9q6+5GNSHjtl8VeOVJdCfHF5qsRQ==}
 
-  motion-utils@14.7.0:
-    resolution: {integrity: sha512-woO0/Nb7ys75f94fjvQi/6leiHGvZUYkeHUPEZ3vxsV+9OpEVhkxp01x8MlRwX0zt31EqgXsKDAoBoJLC148Tw==}
+  motion-utils@15.0.0:
+    resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -5301,18 +5365,6 @@ packages:
     peerDependencies:
       bufferutil: ^4.0.1
       utf-8-validate: ^5.0.2
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
     peerDependenciesMeta:
       bufferutil:
         optional: true
@@ -7367,7 +7419,7 @@ snapshots:
       '@solana/functional': 5.5.1(typescript@6.0.3)
       '@solana/rpc-subscriptions-spec': 5.5.1(typescript@6.0.3)
       '@solana/subscribable': 5.5.1(typescript@6.0.3)
-      ws: 8.22.0
+      ws: 8.23.3
     optionalDependencies:
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -7836,14 +7888,14 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)
 
-  '@tuwaio/evm-sdk@0.8.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+  '@tuwaio/evm-sdk@1.0.0-feat-payments-alpha.7.a9894d2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
     dependencies:
-      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/pulsar-evm': 0.13.4(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/sdk': 0.9.5(5e1869ca6870a915508e178478e28fdc)
-      '@tuwaio/siwx-evm': 0.5.5(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/pulsar-evm': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-evm': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/sdk': 1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342)
+      '@tuwaio/siwx-evm': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
     transitivePeerDependencies:
@@ -7852,79 +7904,137 @@ snapshots:
       - '@tuwaio/siwx-core'
       - dayjs
 
-  '@tuwaio/nova-connect@0.16.0(1fff924dce11d7b1f50a573a4bee4aba)':
+  '@tuwaio/evm-sdk@1.0.0-feat-payments-alpha.7.a9894d2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(b9c583caa75efd3dcb13283afddd6f53))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/pulsar-evm': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-evm': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/sdk': 1.0.0-feat-payments-alpha.7.a9894d2(b9c583caa75efd3dcb13283afddd6f53)
+      '@tuwaio/siwx-evm': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    transitivePeerDependencies:
+      - '@tuwaio/orbit-core'
+      - '@tuwaio/pulsar-core'
+      - '@tuwaio/siwx-core'
+      - dayjs
+
+  '@tuwaio/nova-connect@1.0.0-feat-payments-alpha.9.ab090627(a78f52afa71063e23ee6965ba3177d45)':
     dependencies:
       '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tuwaio/nova-core': 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
-      '@tuwaio/nova-transactions': 0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-react': 0.10.5(1939b302f10b3809018ee454593cc59f)
-      '@tuwaio/siwx-react': 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(ca7b09296fde1c74600ef4a66c5c1464)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       ethereum-blockies-base64: 1.0.2
-      framer-motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     optionalDependencies:
-      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-evm': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
 
-  '@tuwaio/nova-connect@0.16.0(9619d276cee963816b0dff99f0279a1f)':
+  '@tuwaio/nova-connect@1.0.0-feat-payments-alpha.9.ab090627(e567bc2551e5268085e0efe028180f6f)':
     dependencies:
       '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tuwaio/nova-core': 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
-      '@tuwaio/nova-transactions': 0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-react': 0.10.5(9c40ad84bd5c5b74a75c2976d94d1871)
-      '@tuwaio/siwx-react': 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(ebd478704f64829929ea4120ea0140b7)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       ethereum-blockies-base64: 1.0.2
-      framer-motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     optionalDependencies:
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/orbit-solana': 0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
 
-  '@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)':
+  '@tuwaio/nova-connect@1.0.0-feat-payments-alpha.9.ab090627(e8a16dd931db08f461c5e15894763614)':
+    dependencies:
+      '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(4539450a8352d64d363ba307849196e1)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      ethereum-blockies-base64: 1.0.2
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    optionalDependencies:
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+
+  '@tuwaio/nova-connect@1.0.0-feat-payments-alpha.9.ab090627(fa42f0f48e2938fc742f344e41618fe5)':
+    dependencies:
+      '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(3630b8de904d3477f258863e15b2f643)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      ethereum-blockies-base64: 1.0.2
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    optionalDependencies:
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+
+  '@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)':
     dependencies:
       '@radix-ui/react-dialog': 1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tuwaio/nova-icons': 0.1.3(react@19.3.1)
-      '@tuwaio/orbit-core': 0.6.2
+      '@tuwaio/nova-icons': 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
       '@web3icons/common': 0.11.57
       '@web3icons/react': 4.1.28(react@19.3.1)
       clsx: 2.1.1
-      framer-motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       tailwind-merge: 3.7.3
     optionalDependencies:
       '@heroicons/react': 2.2.0(react@19.3.1)
 
-  '@tuwaio/nova-icons@0.1.3(react@19.3.1)':
+  '@tuwaio/nova-icons@1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
-  '@tuwaio/nova-payments@0.8.0(b5b05879ac9d11553a11e9699f969638)':
+  '@tuwaio/nova-payments@1.0.0-feat-payments-alpha.26.7e94b52(f748764d78a8f4cd8aa2a8a0877fa982)':
     dependencies:
       '@noble/curves': 1.9.7
-      '@tuwaio/nova-connect': 0.16.0(9619d276cee963816b0dff99f0279a1f)
-      '@tuwaio/nova-core': 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
-      '@tuwaio/nova-icons': 0.1.3(react@19.3.1)
-      '@tuwaio/nova-transactions': 0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/quasar-sdk': 0.19.0(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-react': 0.10.5(9c40ad84bd5c5b74a75c2976d94d1871)
-      framer-motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-connect': 1.0.0-feat-payments-alpha.9.ab090627(a78f52afa71063e23ee6965ba3177d45)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/nova-icons': 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/quasar-sdk': 1.0.0-feat-payments-alpha.26.7e94b52(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(ca7b09296fde1c74600ef4a66c5c1464)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       uqr: 0.1.3
       zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
@@ -7932,180 +8042,234 @@ snapshots:
       '@solana-program/system': 0.16.0(@solana/kit@8.7.0(typescript@6.0.3))
       '@solana-program/token': 0.19.0(@solana/kit@8.7.0(typescript@6.0.3))
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-solana': 0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
       '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
 
-  '@tuwaio/nova-transactions@0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@tuwaio/nova-transactions@1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tuwaio/nova-core': 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      dayjs: 1.11.23
-      framer-motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  '@tuwaio/orbit-core@0.6.2': {}
+  '@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3': {}
 
   '@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
     dependencies:
       '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    optional: true
 
-  '@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)':
+  '@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+
+  '@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)':
     dependencies:
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+    optionalDependencies:
+      '@wallet-standard/app': 1.1.1
+      '@wallet-standard/ui-core': 1.0.1
+      '@wallet-standard/ui-registry': 1.1.1
+    optional: true
+
+  '@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)':
+    dependencies:
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
     optionalDependencies:
       '@wallet-standard/app': 1.1.1
       '@wallet-standard/ui-core': 1.0.1
       '@wallet-standard/ui-registry': 1.1.1
 
-  '@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)':
+  '@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      dayjs: 1.11.23
+      immer: 11.2.15
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+
+  '@tuwaio/pulsar-evm@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      dayjs: 1.11.23
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    optionalDependencies:
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+
+  '@tuwaio/pulsar-react@1.0.0-feat-payments-alpha.3.3165994(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+
+  '@tuwaio/pulsar-solana@1.0.0-feat-payments-alpha.3.3165994(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)':
     dependencies:
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      dayjs: 1.11.23
+
+  '@tuwaio/quasar-sdk@1.0.0-feat-payments-alpha.26.7e94b52(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
+    dependencies:
+      ofetch: 1.5.1
     optionalDependencies:
-      '@wallet-standard/app': 1.1.1
-      '@wallet-standard/ui-core': 1.0.1
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/siwx-react': 0.6.7(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+
+  '@tuwaio/quasar-sdk@1.0.0-feat-payments-alpha.26.7e94b52(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
+    dependencies:
+      ofetch: 1.5.1
+    optionalDependencies:
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+
+  '@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      immer: 11.2.15
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+
+  '@tuwaio/satellite-evm@0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    optional: true
+
+  '@tuwaio/satellite-evm@0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    optional: true
+
+  '@tuwaio/satellite-evm@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+
+  '@tuwaio/satellite-react@1.0.0-feat-payments-alpha.4.e8bd2b4(3630b8de904d3477f258863e15b2f643)':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      react: 19.3.1
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optionalDependencies:
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  '@tuwaio/satellite-react@1.0.0-feat-payments-alpha.4.e8bd2b4(4539450a8352d64d363ba307849196e1)':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      react: 19.3.1
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optionalDependencies:
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  '@tuwaio/satellite-react@1.0.0-feat-payments-alpha.4.e8bd2b4(ca7b09296fde1c74600ef4a66c5c1464)':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      react: 19.3.1
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optionalDependencies:
+      '@tuwaio/satellite-evm': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  '@tuwaio/satellite-react@1.0.0-feat-payments-alpha.4.e8bd2b4(ebd478704f64829929ea4120ea0140b7)':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      react: 19.3.1
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optionalDependencies:
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  '@tuwaio/satellite-solana@0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)':
+    dependencies:
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@wallet-standard/base': 1.1.1
+      '@wallet-standard/features': 1.1.1
+      '@wallet-standard/ui': 1.0.3
       '@wallet-standard/ui-registry': 1.1.1
+    optional: true
 
-  '@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
-    dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      dayjs: 1.11.23
-      immer: 11.2.15
-      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
-
-  '@tuwaio/pulsar-evm@0.13.4(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(dayjs@1.11.23)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
-    dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      dayjs: 1.11.23
-      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
-    optionalDependencies:
-      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-
-  '@tuwaio/pulsar-react@0.8.0(react@19.3.1)':
-    dependencies:
-      react: 19.3.1
-
-  '@tuwaio/pulsar-solana@0.11.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)':
+  '@tuwaio/satellite-solana@0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)':
     dependencies:
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      dayjs: 1.11.23
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@wallet-standard/base': 1.1.1
+      '@wallet-standard/features': 1.1.1
+      '@wallet-standard/ui': 1.0.3
+      '@wallet-standard/ui-registry': 1.1.1
+    optional: true
 
-  '@tuwaio/pulsar-solana@0.11.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)':
+  '@tuwaio/satellite-solana@1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)':
     dependencies:
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/orbit-solana': 0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      dayjs: 1.11.23
-
-  '@tuwaio/quasar-sdk@0.14.1(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
-    dependencies:
-      ofetch: 1.5.1
-    optionalDependencies:
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/siwx-react': 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
-
-  '@tuwaio/quasar-sdk@0.19.0(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
-    dependencies:
-      ofetch: 1.5.1
-    optionalDependencies:
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/siwx-react': 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
-
-  '@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
-    dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      immer: 11.2.15
-      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
-
-  '@tuwaio/satellite-evm@0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
-    dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
-
-  '@tuwaio/satellite-react@0.10.5(1939b302f10b3809018ee454593cc59f)':
-    dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      react: 19.3.1
-      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
-    optionalDependencies:
-      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
-      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-
-  '@tuwaio/satellite-react@0.10.5(9c40ad84bd5c5b74a75c2976d94d1871)':
-    dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      react: 19.3.1
-      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
-    optionalDependencies:
-      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
-      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-
-  '@tuwaio/satellite-solana@0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)':
-    dependencies:
-      '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
       '@wallet-standard/base': 1.1.1
       '@wallet-standard/features': 1.1.1
       '@wallet-standard/ui': 1.0.3
       '@wallet-standard/ui-registry': 1.1.1
 
-  '@tuwaio/satellite-solana@0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)':
-    dependencies:
-      '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/orbit-solana': 0.8.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@wallet-standard/base': 1.1.1
-      '@wallet-standard/features': 1.1.1
-      '@wallet-standard/ui': 1.0.3
-      '@wallet-standard/ui-registry': 1.1.1
-
-  '@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc)':
+  '@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(1e2d8dc42154bdf7a403a0dcc8a61df0)':
     dependencies:
       '@radix-ui/react-dialog': 1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tuwaio/nova-connect': 0.16.0(1fff924dce11d7b1f50a573a4bee4aba)
-      '@tuwaio/nova-core': 0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
-      '@tuwaio/nova-icons': 0.1.3(react@19.3.1)
-      '@tuwaio/nova-transactions': 0.16.0(@tuwaio/nova-core@0.16.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@0.6.2)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)(framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/pulsar-core': 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/pulsar-react': 0.8.0(react@19.3.1)
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-react': 0.10.5(1939b302f10b3809018ee454593cc59f)
-      '@tuwaio/siwx-core': 0.7.3(@tuwaio/orbit-core@0.6.2)
-      '@tuwaio/siwx-react': 0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/siwx-server': 0.8.3(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@tuwaio/siwx-evm@0.5.5(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/siwx-solana@0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/base@1.1.1))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/nova-connect': 1.0.0-feat-payments-alpha.9.ab090627(e567bc2551e5268085e0efe028180f6f)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/nova-icons': 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/pulsar-react': 1.0.0-feat-payments-alpha.3.3165994(react@19.3.1)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(ebd478704f64829929ea4120ea0140b7)
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/siwx-server': 1.0.0-feat-payments-alpha.4.5e3174f(71b6090a24c992ef4ea297cb822c296f)
       '@web3icons/common': 0.11.57
       '@web3icons/react': 4.1.28(react@19.3.1)
       clsx: 2.1.1
       dayjs: 1.11.23
       ethereum-blockies-base64: 1.0.2
-      framer-motion: 14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       immer: 11.2.15
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8116,9 +8280,9 @@ snapshots:
       '@heroicons/react': 2.2.0(react@19.3.1)
       '@solana/kit': 8.7.0(typescript@6.0.3)
       '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
       '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
@@ -8130,51 +8294,207 @@ snapshots:
       - remix
       - use-sync-external-store
 
-  '@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2)':
+  '@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342)':
     dependencies:
-      '@tuwaio/orbit-core': 0.6.2
+      '@radix-ui/react-dialog': 1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-connect': 1.0.0-feat-payments-alpha.9.ab090627(fa42f0f48e2938fc742f344e41618fe5)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/nova-icons': 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/pulsar-react': 1.0.0-feat-payments-alpha.3.3165994(react@19.3.1)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(3630b8de904d3477f258863e15b2f643)
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/siwx-server': 1.0.0-feat-payments-alpha.4.5e3174f(0e001fc7aca1169255cd306073e6265b)
+      '@web3icons/common': 0.11.57
+      '@web3icons/react': 4.1.28(react@19.3.1)
+      clsx: 2.1.1
+      dayjs: 1.11.23
+      ethereum-blockies-base64: 1.0.2
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      immer: 11.2.15
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      tailwind-merge: 3.7.3
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optionalDependencies:
+      '@heroicons/react': 2.2.0(react@19.3.1)
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-evm': 0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    transitivePeerDependencies:
+      - '@tuwaio/siwx-evm'
+      - '@tuwaio/siwx-solana'
+      - '@types/react'
+      - '@types/react-dom'
+      - remix
+      - use-sync-external-store
 
-  '@tuwaio/siwx-evm@0.5.5(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+  '@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(b9c583caa75efd3dcb13283afddd6f53)':
     dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/siwx-core': 0.7.3(@tuwaio/orbit-core@0.6.2)
+      '@radix-ui/react-dialog': 1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-connect': 1.0.0-feat-payments-alpha.9.ab090627(e8a16dd931db08f461c5e15894763614)
+      '@tuwaio/nova-core': 1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/nova-icons': 1.0.0-feat-payments-alpha.9.ab090627(react@19.3.1)
+      '@tuwaio/nova-transactions': 1.0.0-feat-payments-alpha.9.ab090627(@tuwaio/nova-core@1.0.0-feat-payments-alpha.9.ab090627(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/pulsar-core': 1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/pulsar-react': 1.0.0-feat-payments-alpha.3.3165994(react@19.3.1)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-react': 1.0.0-feat-payments-alpha.4.e8bd2b4(4539450a8352d64d363ba307849196e1)
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      '@tuwaio/siwx-react': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/siwx-server': 1.0.0-feat-payments-alpha.4.5e3174f(0e001fc7aca1169255cd306073e6265b)
+      '@web3icons/common': 0.11.57
+      '@web3icons/react': 4.1.28(react@19.3.1)
+      clsx: 2.1.1
+      dayjs: 1.11.23
+      ethereum-blockies-base64: 1.0.2
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      immer: 11.2.15
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      react-toastify: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      tailwind-merge: 3.7.3
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optionalDependencies:
+      '@heroicons/react': 2.2.0(react@19.3.1)
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-evm': 1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/satellite-evm': 0.11.2(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-evm@1.0.0-feat-payments-alpha.2.ec683c3(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    transitivePeerDependencies:
+      - '@tuwaio/siwx-evm'
+      - '@tuwaio/siwx-solana'
+      - '@types/react'
+      - '@types/react-dom'
+      - remix
+      - use-sync-external-store
+
+  '@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+
+  '@tuwaio/siwx-evm@0.5.5(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+    optional: true
+
+  '@tuwaio/siwx-evm@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
       '@wagmi/core': 3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
 
-  '@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
+  '@tuwaio/siwx-react@0.6.7(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
     dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/siwx-core': 0.7.3(@tuwaio/orbit-core@0.6.2)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      immer: 11.2.15
+      react: 19.3.1
+      zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
+    optional: true
+
+  '@tuwaio/siwx-react@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(immer@11.2.15)(react@19.3.1)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
       immer: 11.2.15
       react: 19.3.1
       zustand: 5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)
 
-  '@tuwaio/siwx-server@0.8.3(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@tuwaio/siwx-evm@0.5.5(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(@tuwaio/siwx-solana@0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/base@1.1.1))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))':
+  '@tuwaio/siwx-server@1.0.0-feat-payments-alpha.4.5e3174f(0e001fc7aca1169255cd306073e6265b)':
     dependencies:
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/siwx-core': 0.7.3(@tuwaio/orbit-core@0.6.2)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
     optionalDependencies:
-      '@tuwaio/siwx-evm': 0.5.5(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
-      '@tuwaio/siwx-solana': 0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/base@1.1.1)
-      viem: 2.58.14(typescript@6.0.3)(zod@4.6.5)
+      '@tuwaio/siwx-evm': 0.5.5(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/siwx-solana': 0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)
 
-  '@tuwaio/siwx-solana@0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/base@1.1.1)':
+  '@tuwaio/siwx-server@1.0.0-feat-payments-alpha.4.5e3174f(71b6090a24c992ef4ea297cb822c296f)':
+    dependencies:
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+    optionalDependencies:
+      '@tuwaio/siwx-evm': 0.5.5(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wagmi/core@3.6.10(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(typescript@6.0.3)(viem@2.58.14(typescript@6.0.3)(zod@4.6.5)))(viem@2.58.14(typescript@6.0.3)(zod@4.6.5))
+      '@tuwaio/siwx-solana': 0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)
+
+  '@tuwaio/siwx-solana@0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)':
     dependencies:
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-core': 0.6.2
-      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/siwx-core': 0.7.3(@tuwaio/orbit-core@0.6.2)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      '@wallet-standard/base': 1.1.1
+    optional: true
+
+  '@tuwaio/siwx-solana@0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)':
+    dependencies:
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
+      '@wallet-standard/base': 1.1.1
+    optional: true
+
+  '@tuwaio/siwx-solana@1.0.0-feat-payments-alpha.4.5e3174f(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)':
+    dependencies:
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-core': 1.0.0-feat-payments-alpha.2.ec683c3
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/siwx-core': 1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)
       '@wallet-standard/base': 1.1.1
 
-  '@tuwaio/solana-sdk@0.7.2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@0.9.5(5e1869ca6870a915508e178478e28fdc))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)':
+  '@tuwaio/solana-sdk@1.0.0-feat-payments-alpha.7.a9894d2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(1e2d8dc42154bdf7a403a0dcc8a61df0))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)':
     dependencies:
       '@solana/kit': 8.7.0(typescript@6.0.3)
-      '@tuwaio/orbit-solana': 0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
-      '@tuwaio/pulsar-solana': 0.11.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
-      '@tuwaio/satellite-core': 0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
-      '@tuwaio/satellite-solana': 0.11.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
-      '@tuwaio/sdk': 0.9.5(5e1869ca6870a915508e178478e28fdc)
-      '@tuwaio/siwx-solana': 0.7.3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/base@1.1.1)
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-solana': 1.0.0-feat-payments-alpha.3.3165994(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-solana': 1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@tuwaio/sdk': 1.0.0-feat-payments-alpha.7.a9894d2(1e2d8dc42154bdf7a403a0dcc8a61df0)
+      '@tuwaio/siwx-solana': 1.0.0-feat-payments-alpha.4.5e3174f(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)
+      '@wallet-standard/app': 1.1.1
+      '@wallet-standard/base': 1.1.1
+      '@wallet-standard/features': 1.1.1
+      '@wallet-standard/react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@wallet-standard/ui': 1.0.3
+      '@wallet-standard/ui-registry': 1.1.1
+    transitivePeerDependencies:
+      - '@tuwaio/orbit-core'
+      - '@tuwaio/pulsar-core'
+      - '@tuwaio/siwx-core'
+      - '@wallet-standard/ui-core'
+      - dayjs
+
+  '@tuwaio/solana-sdk@1.0.0-feat-payments-alpha.7.a9894d2(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@tuwaio/sdk@1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)(dayjs@1.11.23)':
+    dependencies:
+      '@solana/kit': 8.7.0(typescript@6.0.3)
+      '@tuwaio/orbit-solana': 1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-solana': 1.0.0-feat-payments-alpha.3.3165994(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@1.0.0-feat-payments-alpha.3.3165994(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(dayjs@1.11.23)
+      '@tuwaio/satellite-core': 1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1))
+      '@tuwaio/satellite-solana': 1.0.0-feat-payments-alpha.4.e8bd2b4(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0-feat-payments-alpha.4.e8bd2b4(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@tuwaio/sdk': 1.0.0-feat-payments-alpha.7.a9894d2(495e2bcd28ecbc4f88349dbda7adb342)
+      '@tuwaio/siwx-solana': 1.0.0-feat-payments-alpha.4.5e3174f(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@tuwaio/orbit-solana@1.0.0-feat-payments-alpha.2.ec683c3(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@1.0.0-feat-payments-alpha.4.5e3174f(@tuwaio/orbit-core@1.0.0-feat-payments-alpha.2.ec683c3))(@wallet-standard/base@1.1.1)
       '@wallet-standard/app': 1.1.1
       '@wallet-standard/base': 1.1.1
       '@wallet-standard/features': 1.1.1
@@ -9478,11 +9798,10 @@ snapshots:
       mime-types: 2.1.35
     optional: true
 
-  framer-motion@14.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      motion-dom: 14.14.0
-      motion-utils: 14.7.0
-      tslib: 2.8.1
+      motion-dom: 15.0.3
+      motion-utils: 15.0.0
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9798,11 +10117,11 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  motion-dom@14.14.0:
+  motion-dom@15.0.3:
     dependencies:
-      motion-utils: 14.7.0
+      motion-utils: 15.0.0
 
-  motion-utils@14.7.0: {}
+  motion-utils@15.0.0: {}
 
   ms@2.1.3: {}
 
@@ -10489,9 +10808,6 @@ snapshots:
     optional: true
 
   ws@7.5.13:
-    optional: true
-
-  ws@8.22.0:
     optional: true
 
   ws@8.23.1: {}

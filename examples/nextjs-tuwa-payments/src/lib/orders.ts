@@ -22,7 +22,7 @@ export type OrderPayment = {
   chainId: string | null;
   /** Amount received, as a decimal string of the token; `null` when the method is no longer listed. */
   amountPaid: string | null;
-  txHash: string;
+  txHash: string | null;
   /** The address that paid. */
   payer: string | null;
   paidAt: string | null;
