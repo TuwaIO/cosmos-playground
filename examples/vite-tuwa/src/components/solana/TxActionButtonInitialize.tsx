@@ -8,6 +8,7 @@ import { createSolanaClientWithCache, createSolanaTransactionSendingSigner } fro
 import { SolanaConnection } from '@tuwaio/solana-sdk/satellite';
 import React from 'react';
 
+import { solanaRPCUrls } from '../../configs/appConfig';
 import { usePulsarStore } from '../../hooks/pulsarStoreHook';
 import { txActions, TxType } from '../../transactions';
 import { actionClassName } from '../classNames';
@@ -27,7 +28,7 @@ export const TxActionButtonInitialize = ({ activeWallet }: { activeWallet: Conne
     await executeTxAction({
       actionFunction: () =>
         txActions.initializeSolana({
-          client: createSolanaClientWithCache({ rpcUrlOrMoniker: 'devnet' }),
+          client: createSolanaClientWithCache({ rpcUrlOrMoniker: 'devnet', rpcUrls: solanaRPCUrls }),
           // Asks the connected wallet to sign and send the transaction on devnet, where the counter program is deployed
           signer: createSolanaTransactionSendingSigner(connectedAccount, 'devnet'),
           contractAddress: solanatest,

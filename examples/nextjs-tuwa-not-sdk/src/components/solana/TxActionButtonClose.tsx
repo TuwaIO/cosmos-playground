@@ -9,6 +9,7 @@ import { SolanaConnection } from '@tuwaio/satellite-solana';
 import React from 'react';
 
 import { actionClassName, secondaryActionClassName } from '@/components/classNames';
+import { solanaRPCUrls } from '@/configs/appConfig';
 import { usePulsarStore } from '@/hooks/pulsarStoreHook';
 import { txActions, TxType } from '@/transactions';
 
@@ -29,7 +30,7 @@ export const TxActionButtonClose = ({
     await executeTxAction({
       actionFunction: () =>
         txActions.closeSolana({
-          client: createSolanaClientWithCache({ rpcUrlOrMoniker: 'devnet' }),
+          client: createSolanaClientWithCache({ rpcUrlOrMoniker: 'devnet', rpcUrls: solanaRPCUrls }),
           // Asks the connected wallet to sign and send the transaction on devnet, where the counter program is deployed
           signer: createSolanaTransactionSendingSigner(connectedAccount, 'devnet'),
           contractAddress: solanatest,
