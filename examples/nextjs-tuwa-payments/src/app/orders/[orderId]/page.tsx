@@ -14,7 +14,7 @@ import { PRODUCTS } from '@/lib/catalog';
 import { shorten } from '@/lib/format';
 import { explorerTxUrl, networkName } from '@/lib/methods';
 import { isMerchantMode } from '@/lib/mode';
-import { findOrder, orderTimeline, type TimelineEntry, type WaitingRefund, waitingRefunds } from '@/lib/orders';
+import { findOrder, type OrderRefunds, orderRefunds, orderTimeline, type TimelineEntry } from '@/lib/orders';
 import { readMethods } from '@/lib/shop';
 import { IN_FLIGHT, PAYABLE, SETTLED } from '@/lib/status';
 import { readVisitor } from '@/lib/visitor';
@@ -48,12 +48,12 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
   const payable = order.checkoutToken && PAYABLE.includes(order.status);
   const txUrl = payment?.txHash ? explorerTxUrl(payment.chainId, payment.txHash) : null;
   const merchant = isMerchantMode() && settled;
-  let waiting: WaitingRefund[] = [];
+  let refunds: OrderRefunds | null = null;
   if (merchant) {
     try {
-      waiting = await waitingRefunds(order.invoiceId);
+      refunds = await orderRefunds(order.invoiceId);
     } catch {
-      // The controls work without the list: a new refund takes the place of one that waits anyway
+      // The controls work without them: Quasar checks the amount, and a new refund takes the place of one that waits
     }
   }
 
@@ -109,15 +109,19 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
             style={{ justifyContent: 'space-between', gap: '16px 32px', paddingTop: 24, paddingBottom: 24 }}
           >
             <p className="shop-small" style={{ flex: '1 1 320px', maxWidth: 620 }}>
-              A refund goes from the merchant&apos;s connected wallet back to the wallet that paid. Quasar follows the
-              transaction and issues the credit note. A refund asked for and not sent keeps its amount: withdraw it, or
-              start a new one, which takes its place.
+              A refund goes from the merchant&apos;s connected wallet to the wallet that paid, or to the address you
+              name when Quasar asks for one. Quasar follows the transaction and issues the credit note. A refund asked
+              for and not sent keeps its amount: withdraw it, or start a new one, which takes its place.
+              {order.hasOwnAddress &&
+                ' This invoice has an address of its own: what was paid to it stays there until you collect it in the Quasar dashboard.'}
             </p>
             <RefundControls
               invoiceId={order.invoiceId}
               number={order.number}
               currency={order.currency}
-              waiting={waiting}
+              refundable={refunds ? `${refunds.left} ${order.currency}` : undefined}
+              canReturnWhole={refunds?.canReturnWhole}
+              waiting={refunds?.waiting ?? []}
             />
           </div>
         </section>
@@ -235,7 +239,7 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
                       <b className="shop-mono" style={{ display: 'block', fontSize: 13 }}>
                         {entry.type}
                       </b>
-                      {entry.text && <span className="shop-small">{entry.text}</span>}
+                      <span className="shop-small">{entry.text}</span>
                     </span>
                   </li>
                 ))}

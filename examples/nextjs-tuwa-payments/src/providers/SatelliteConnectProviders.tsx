@@ -24,9 +24,15 @@ const satelliteAdapters = [
 // How the checkout pays from the connected wallet: EVM through the wagmi config, Solana through Wallet Standard
 const paymentsAdapters = [paymentsEVMAdapter(wagmiConfig), paymentsSolanaAdapter({ rpcUrls: solanaRPCUrls })];
 
-// A payment the wallet sends after the buyer closed the checkout goes to the Pulsar store
+// Every payment of the checkout goes to the Pulsar store, the checkout open or not. The checkout ends it there by what
+// Quasar knows of it, and hands Quasar the new hash of a payment the buyer sped up or cancelled in the wallet
 const paymentsPulsar: PaymentsPulsar = {
   injectExternalPendingTxs: (transactions) => pulsarStore.getState().injectExternalPendingTxs(transactions),
+  updateTxParams: (txKey, fields) => pulsarStore.getState().updateTxParams(txKey, fields),
+  subscribeTxFinished: (listener) => pulsarStore.getState().subscribeTxFinished(listener),
+  get transactionsPool() {
+    return pulsarStore.getState().transactionsPool;
+  },
 };
 
 export function SatelliteConnectProviders({ children }: { children: ReactNode }) {

@@ -1,5 +1,5 @@
 import { formatBaseUnits } from '@tuwaio/orbit-core';
-import type { Invoice, InvoiceStatus } from '@tuwaio/quasar-sdk';
+import type { Invoice, InvoiceStatus, LedgerEvent, Refund } from '@tuwaio/quasar-sdk';
 
 import { type ShopMethod } from '@/lib/methods';
 import { getQuasar } from '@/lib/quasar';
@@ -46,13 +46,15 @@ export type Order = {
   /** The payment page of the invoice on the Quasar dashboard. */
   payUrl: string | null;
   payment: OrderPayment | null;
+  /** Whether the invoice has an address of its own: what is paid to it stays there until the shop collects it. */
+  hasOwnAddress: boolean;
   /** Whether the receipt exists (the invoice is paid). */
   hasReceipt: boolean;
   refundedTotal: string;
 };
 
 /** A step of an order's timeline: an event of the invoice's ledger in Quasar. */
-export type TimelineEntry = { id: string; type: string; at: string; text: string | null };
+export type TimelineEntry = { id: string; type: string; at: string; text: string };
 
 const KINDS: readonly OrderKind[] = ['cart', 'product', 'club'];
 
@@ -95,6 +97,7 @@ function toOrder(invoice: Invoice, methods: readonly ShopMethod[]): Order | null
           paidAt: settlement.paidAt,
         }
       : null,
+    hasOwnAddress: Boolean(invoice.receivingAddress),
     hasReceipt: Boolean(invoice.receiptNumber),
     refundedTotal: invoice.refundedTotal,
   };
@@ -145,24 +148,71 @@ export interface WaitingRefund {
   currency: string;
 }
 
-/**
- * The refunds of an invoice that wait for their transaction, newest first. Such a refund keeps its amount until it is
- * sent or withdrawn, so the merchant controls of the order page show it. Call it in merchant mode only.
- */
-export async function waitingRefunds(invoiceId: string): Promise<WaitingRefund[]> {
-  const { data } = await getQuasar().payments.listInvoiceRefunds(invoiceId, { limit: 100 });
-  return data
-    .filter(({ status }) => status === 'requested')
-    .map(({ id, amount, currency }) => ({ id, amount, currency }));
+/** What the merchant controls of an order need to know of its refunds. */
+export interface OrderRefunds {
+  /** What a new refund may ask for, in the invoice currency. */
+  left: string;
+  /** Whether everything received can still go back as it came: only while nothing of it was refunded. */
+  canReturnWhole: boolean;
+  /** The refunds that wait for their transaction, newest first. */
+  waiting: WaitingRefund[];
 }
 
 /**
- * The timeline of an order: the invoice and refund events of its ledger in Quasar, oldest first. They are the events
- * the webhooks of the app carry.
+ * Whether a refund of the order's payment waits for its transaction. A refund of what was overpaid, and one of a transfer
+ * that paid no invoice, are apart from it: they are started and withdrawn in the Quasar dashboard.
+ */
+export function isWaitingRefund({ status, mode, unmatchedTransfer }: Refund): boolean {
+  return status === 'requested' && mode !== 'excess' && !unmatchedTransfer;
+}
+
+const cents = (amount: string | undefined) => Math.round(Number(amount ?? 0) * 100);
+
+/**
+ * The refunds of an invoice, for the merchant controls of the order page. A refund on its way is taken off what is left;
+ * one that waits for its transaction is not, as a new refund takes its place (`requestRefund`). Quasar checks the amount
+ * again when the refund is asked for. Call it in merchant mode only.
+ */
+export async function orderRefunds(invoiceId: string): Promise<OrderRefunds> {
+  const invoice = await getQuasar().payments.getInvoice(invoiceId);
+  const limit = cents(invoice.refundLimit ?? invoice.total);
+  const sent = invoice.refunds.filter(
+    ({ status, mode, unmatchedTransfer }) => status === 'submitted' && mode !== 'excess' && !unmatchedTransfer,
+  );
+  const left = sent.reduce(
+    (rest, { amount }) => rest - cents(amount),
+    limit - cents(invoice.refundedTotal) - cents(invoice.refundShort),
+  );
+  const isExcessUnderWay = invoice.refunds.some(
+    ({ status, mode }) => mode === 'excess' && (status === 'requested' || status === 'submitted'),
+  );
+  return {
+    left: (Math.max(0, left) / 100).toFixed(2),
+    canReturnWhole: left === limit && !isExcessUnderWay,
+    waiting: invoice.refunds.filter(isWaitingRefund).map(({ id, amount, currency }) => ({ id, amount, currency })),
+  };
+}
+
+/**
+ * The transactions the payment page tells the buyer nothing of, such as dust somebody sent: every hand-over of theirs
+ * (`payment.submitted`) carries `aside`.
+ */
+function setAside(steps: readonly LedgerEvent[]): Set<string | null> {
+  const handedOver = steps.filter(({ type }) => type === 'payment.submitted');
+  const told = new Set(
+    handedOver.filter(({ data }) => !(data as { aside?: boolean } | null)?.aside).map(({ txHash }) => txHash),
+  );
+  return new Set(handedOver.map(({ txHash }) => txHash).filter((txHash) => !told.has(txHash)));
+}
+
+/**
+ * The timeline of an order: the steps of its ledger in Quasar that the shop has words for (`TIMELINE_TEXT`), oldest
+ * first. The webhooks of the app carry the ones a shop acts on.
  */
 export async function orderTimeline(invoiceId: string): Promise<TimelineEntry[]> {
-  const { data } = await getQuasar().payments.getEvents(invoiceId, { limit: 100 });
-  return data
-    .filter(({ type }) => type.startsWith('invoice.') || type.startsWith('refund.') || type.startsWith('payment.'))
-    .map(({ id, type, createdAt }) => ({ id, type, at: createdAt, text: TIMELINE_TEXT[type] ?? null }));
+  const { data: steps } = await getQuasar().payments.getEvents(invoiceId, { limit: 100 });
+  const untold = setAside(steps);
+  return steps
+    .filter(({ type, txHash }) => type in TIMELINE_TEXT && !(txHash && untold.has(txHash)))
+    .map(({ id, type, createdAt }) => ({ id, type, at: createdAt, text: TIMELINE_TEXT[type] }));
 }

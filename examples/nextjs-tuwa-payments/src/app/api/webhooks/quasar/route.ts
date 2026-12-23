@@ -1,4 +1,10 @@
-import { isPaymentWebhookEvent, QuasarWebhookError, verifyWebhook, WEBHOOK_SIGNATURE_HEADER } from '@tuwaio/quasar-sdk';
+import {
+  isPaymentWebhookEvent,
+  isWebhookTestEvent,
+  QuasarWebhookError,
+  verifyWebhook,
+  WEBHOOK_SIGNATURE_HEADER,
+} from '@tuwaio/quasar-sdk';
 
 export const runtime = 'nodejs';
 
@@ -24,6 +30,12 @@ export async function POST(request: Request) {
       signature: request.headers.get(WEBHOOK_SIGNATURE_HEADER),
       secret,
     });
+
+    if (isWebhookTestEvent(event)) {
+      // "Send test event" of the endpoint in the Quasar dashboard: it is answered, and nothing else
+      console.info('[Quasar webhook] A test event arrived: the endpoint and its secret are right');
+      return new Response(null, { status: 204 });
+    }
 
     if (!isPaymentWebhookEvent(event)) {
       // A transaction webhook (Pulsar sync): this shop does not sync transactions

@@ -9,8 +9,10 @@ export const runtime = 'nodejs';
 const KINDS = ['invoice', 'receipt'] as const;
 type Kind = (typeof KINDS)[number];
 
+const TEXT = { 'Content-Type': 'text/plain; charset=utf-8' };
+
 function notFound(message: string) {
-  return new Response(message, { status: 404, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  return new Response(message, { status: 404, headers: TEXT });
 }
 
 // Downloads a document of an order: the invoice PDF, or the receipt PDF once it is paid. Quasar keeps them byte for
@@ -35,7 +37,15 @@ export async function GET(_request: Request, { params }: { params: Promise<{ ord
       },
     });
   } catch (error) {
-    if (error instanceof QuasarSDKError && error.status === 404) return notFound('This document is not issued yet');
+    if (!(error instanceof QuasarSDKError)) throw error;
+    if (error.status === 404) return notFound('This document is not issued yet');
+    // Issued a moment ago: Quasar numbers a document first, then makes its file
+    if (error.code === 'document_pending') {
+      return new Response('Quasar is still making this document. Try again in a moment.', {
+        status: 503,
+        headers: { ...TEXT, 'Retry-After': '5' },
+      });
+    }
     throw error;
   }
 }

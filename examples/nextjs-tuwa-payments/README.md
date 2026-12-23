@@ -2,7 +2,7 @@
 
 [![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue.svg)](./LICENSE)
 
-**Cosmos Store** is a small shop that sells with **Quasar Payments**. The server issues an invoice for every order with `@tuwaio/quasar-sdk`, the page opens the checkout of `@tuwaio/nova-payments`, and the buyer pays in crypto from an EVM or Solana wallet, or with a QR code, straight to the shop's wallet. Quasar checks the payment on-chain and sends the webhooks a shop fulfils its orders from. The live demo is at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/): it takes test payments only.
+**Cosmos Store** is a small shop that sells with **Quasar Payments**. The server issues an invoice for every order with `@tuwaio/quasar-sdk`, the page opens the checkout of `@tuwaio/nova-payments`, and the buyer pays in crypto from an EVM or Solana wallet, or with a QR code, straight to the shop's wallet, or to an address of the invoice's own when the app gives its invoices one. Quasar checks the payment on-chain and sends the webhooks a shop fulfils its orders from. The live demo is at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/): it takes test payments only.
 
 > [!IMPORTANT]
 > Quasar Payments is still being built: what this template uses is not live in production yet and may change.
@@ -31,7 +31,7 @@ Open [http://localhost:3012](http://localhost:3012). The shop runs on port 3012 
 - **Your orders, and nobody else's:** a visitor sees the orders of their own browser only (see below). The order page shows the lines, the payment, the events of the invoice and its documents (the invoice and the receipt as PDF).
 - **Cosmos Club:** a membership sold as one payment. It has no period and no next invoice; the browser whose order of it is paid is a member.
 - **Webhooks:** `src/app/api/webhooks/quasar/route.ts` verifies the signature with `verifyWebhook` and acts on each event once. This is where a shop fulfils an order.
-- **Refunds in merchant mode:** with `SHOP_MERCHANT_MODE=true` a paid order gets the `RefundDialog` of Nova Payments, which refunds from the merchant's connected wallet. A refund asked for and not sent keeps its amount in Quasar, so the order page lists it with **Withdraw**, and a new refund takes its place.
+- **Refunds in merchant mode:** with `SHOP_MERCHANT_MODE=true` a paid order gets the `RefundDialog` of Nova Payments, which refunds from the merchant's connected wallet: an amount, or **Everything received** while nothing of the payment was refunded. A refund asked for and not sent keeps its amount in Quasar, so the order page lists it with **Withdraw**, and a new refund takes its place.
 - **The look of Nova UI Kit:** paper and ink in neutral colours, the pixel icons of `@tuwaio/nova-icons`, and the shop's own pixel drawings made with `createPixelIcon` (`src/components/shop/art.tsx`).
 
 ---
@@ -80,11 +80,14 @@ Run your Quasar node as its `docs/QUICKSTART_LOCAL.md` describes (Postgres and R
 | `SEED_DEV_SHOP_PIMLICO_API_KEY`  | Optional: gasless payments                                                                                               |
 | `SEED_DEV_SHOP_ENV_FILE`         | Optional: the absolute path of this shop's `.env`. The seed writes `QUASAR_SECRET_KEY` and `QUASAR_WEBHOOK_SECRET` there |
 
+The seed cannot sign for your wallets: sign with each of them as in step 3 below, or the checkout offers none of the methods.
+
 **By hand,** in the Quasar dashboard ([http://localhost:3000](http://localhost:3000)):
 
 1. **Apps → Create**: **Payments**, environment **Test**, and `http://localhost:3012/api/webhooks/quasar` under **Where should payment events go?**. The last step shows `QUASAR_SECRET_KEY` and `QUASAR_WEBHOOK_SECRET` as one `.env` block, only once: copy it.
 2. **Payments → Payment methods**: add the testnet presets you want to try, for example USDC on Sepolia, on Base Sepolia and on Solana Devnet. The recipient is **your own wallet**, and a different one from the wallet you pay with (a transfer to yourself does not change your balance, so Quasar cannot see a payment). On Solana the recipient needs a USDC token account first: get devnet USDC from the faucet to that address once. Mark a method **Popular** to list it first in the shop and in the checkout.
-3. **Payments → Compliance & gas**: your **Pimlico API key** and **Gasless payments** for gasless EVM payments. Without it buyers pay the gas themselves.
+3. On the same page, **sign with each receiving wallet**: the checkout offers a method only once the wallet of its receiving address has signed it. The signature is free and moves no funds, and one covers every network of the methods paid to that address.
+4. **Payments → Compliance & gas**: your **Pimlico API key** and **Gasless payments** for gasless EVM payments. Without it buyers pay the gas themselves.
 
 Test invoices are issued without the seller details; live invoices need the legal name, address and country under **Payments → Business & documents**. If the app lists domains, add `localhost:3012`, or the checkout refuses to open on the shop.
 
@@ -116,8 +119,9 @@ NEXT_PUBLIC_QUASAR_BASE_URL=http://localhost:3001
 | Cosmos Club               | **Join the Club**, pay the invoice: the page shows the member's card, and the order is listed with your orders            |
 | Another browser           | Open **Orders** in a private window: it lists nothing, and the address of your order shows "not found"                    |
 | No methods yet            | Turn off the methods of your app in **Payments → Payment methods** and reload the shop: the buttons are off and say why   |
-| Toast after closing       | Confirm in the wallet, then close the checkout before Quasar confirms: the payment continues in a Nova Transactions toast |
-| Refund                    | With `SHOP_MERCHANT_MODE=true`, open a paid order and **Refund** from your wallet                                         |
+| Toast of a payment        | Confirm in the wallet, then close the checkout: the payment goes on in its Nova Transactions toast until Quasar confirms it |
+| Refund                    | With `SHOP_MERCHANT_MODE=true`, open a paid order, **Refund**, name an amount or choose **Everything received**, and send it from your wallet |
+| Webhook test              | **Send test event** on the page of the webhook in the dashboard: the shop answers it and writes a line to its log         |
 | Expired invoice           | Leave an invoice open for 60 minutes                                                                                      |
 | Outcomes in the dashboard | Cancel or refund an invoice in **Payments → Invoices**: the order and its timeline follow                                 |
 
@@ -138,13 +142,13 @@ The template takes test payments unless told otherwise.
 
 | Package                                                                                      | Used for                                                                                                                                                                |
 | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `@tuwaio/quasar-sdk` (with `/checkout`)                                                      | `Quasar` (`payments.createInvoice`, `listInvoices`, `getEvents`, `getDocument`, `refund`, `listInvoiceRefunds`, `withdrawRefund`), `verifyWebhook`, `createRefundStore` |
+| `@tuwaio/quasar-sdk` (with `/checkout`)                                                      | `Quasar` (`payments.createInvoice`, `listInvoices`, `getInvoice`, `getEvents`, `getDocument`, `refund`, `previewRefund`, `withdrawRefund`), `verifyWebhook`, `createRefundStore` |
 | `@tuwaio/nova-payments` (with `/evm`, `/solana`)                                             | `NovaPaymentsProvider`, `PaymentCheckout`, `RefundDialog`, `paymentsEVMAdapter`, `paymentsSolanaAdapter`                                                                |
 | `@tuwaio/nova-connect` (with `/components`, `/satellite`, `/evm`, `/solana`)                 | `NovaConnectProvider`, `ConnectButton`, the Satellite Connect store, the network watchers                                                                               |
 | `@tuwaio/nova-transactions`, `@tuwaio/nova-core`                                             | `NovaTransactionsProvider` (the toast of a handed-over payment), the theme, `TokenIcon`                                                                                 |
 | `@tuwaio/nova-icons`                                                                         | The pixel icons, and `createPixelIcon` for the shop's own drawings                                                                                                      |
 | `@tuwaio/satellite-evm`, `@tuwaio/satellite-solana`                                          | The Satellite adapters, `createDefaultTransports`                                                                                                                       |
-| `@tuwaio/pulsar-core`, `@tuwaio/pulsar-evm`, `@tuwaio/pulsar-solana`, `@tuwaio/pulsar-react` | The Pulsar store that tracks handed-over payments, its adapters and `useInitializeTransactionsPool`                                                                     |
+| `@tuwaio/pulsar-core`, `@tuwaio/pulsar-evm`, `@tuwaio/pulsar-solana`, `@tuwaio/pulsar-react` | The Pulsar store that tracks the payments and refunds the wallet sent, its adapters and `useInitializeTransactionsPool`                                                                     |
 | `@tuwaio/orbit-core`                                                                         | `formatBaseUnits` for the amount of a payment                                                                                                                           |
 
 `@tuwaio/orbit-evm`, `@tuwaio/orbit-solana`, `@tuwaio/satellite-core`, `@tuwaio/satellite-react`, `@tuwaio/siwx-core` and `@tuwaio/siwx-react` are installed as peer dependencies.
@@ -175,9 +179,9 @@ The template takes test payments unless told otherwise.
 | `theme`                                                                                  | `localStorage`                                                         | `light` or `dark`, after the theme button is pressed; forgotten 30 days later             |
 | `theme:expires`                                                                          | `localStorage`                                                         | When the theme picked is forgotten (epoch milliseconds)                                   |
 | `orbit-core:lastConnectedConnector`, `orbit-core:recentlyConnectedConnectorsListHelpers` | `sessionStorage`; `localStorage` when "Remember this wallet" is ticked | The last wallet connection and the recent wallets (Satellite Connect)                     |
-| `payments-shop-transactions`                                                             | `localStorage`                                                         | The payments the checkout handed over: hash, wallet, network, status (Pulsar)             |
+| `payments-shop-transactions`                                                             | `localStorage`                                                         | The payments of the checkout and the refunds of the window: hash, wallet, network, status (Pulsar) |
 | `nova-transactions:closedToasts`                                                         | `localStorage`                                                         | Which transaction toasts were closed (Nova Transactions)                                  |
-| `quasar-sdk:checkoutHandOvers:<token>`, `nova-payments:sponsoredBatches`                 | `localStorage`                                                         | The transaction of a payment the wallet sent, until Quasar has recorded it, so a reload (or the link in another tab) does not offer to pay again; a hand-over is dropped after 30 days, a sponsored batch after 35 minutes |
+| `quasar-sdk:checkoutHandOvers:<hash of the checkout token>`, `nova-payments:sponsoredBatches`                 | `localStorage`                                                         | The transaction of a payment the wallet sent, until Quasar has recorded it, so a reload (or the link in another tab) does not offer to pay again; a hand-over is dropped after 30 days, a sponsored batch after 35 minutes |
 | `quasar-sdk:refundHandOvers`                                                             | `localStorage`                                                         | The transaction of a refund the merchant's wallet sent, until Quasar has recorded it (or refused it for good), so a reload (or the refund window in another tab) does not send it again; merchant mode only |
 
 wagmi keeps nothing in the browser here (`noopStorage`).

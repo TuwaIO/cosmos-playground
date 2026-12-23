@@ -13,18 +13,26 @@ import type { WaitingRefund } from '@/lib/orders';
  * Nova Payments; its store calls Quasar through the Server Actions of `merchantActions.ts`, so the secret key stays on
  * the server.
  *
- * A refund asked for and not sent keeps its amount in Quasar. So the refunds that wait for their transaction are listed
- * under the button, each with "Withdraw", and the page reads them again whenever the window closes.
+ * The merchant names an amount, or sends everything received back while nothing of it was refunded; the window says how
+ * much is left. A refund asked for and not sent keeps its amount in Quasar. So the refunds that wait for their
+ * transaction are listed under the button, each with "Withdraw", and the page reads them again whenever the window
+ * closes.
  */
 export function RefundControls({
   invoiceId,
   number,
   currency,
+  refundable,
+  canReturnWhole,
   waiting,
 }: {
   invoiceId: string;
   number: string | null;
   currency: string;
+  /** What is left to refund, with its currency (`20.00 USD`), when Quasar said it. */
+  refundable?: string;
+  /** Whether everything received can still go back as it came. */
+  canReturnWhole?: boolean;
   waiting: WaitingRefund[];
 }) {
   const router = useRouter();
@@ -81,6 +89,8 @@ export function RefundControls({
         invoiceId={invoiceId}
         invoice={number ?? invoiceId}
         currency={currency}
+        refundable={refundable}
+        exactPossible={canReturnWhole}
         onRefunded={() => router.refresh()}
       />
     </div>
