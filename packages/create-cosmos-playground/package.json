@@ -35,7 +35,7 @@
     "dev": "tsc --watch",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "test": "node --test test/*.test.mjs"
+    "test": "tsc && node --test test/*.test.mjs"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",

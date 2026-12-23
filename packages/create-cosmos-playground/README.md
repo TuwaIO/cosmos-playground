@@ -15,9 +15,9 @@ npx @tuwaio/create-cosmos-playground
 
 The CLI:
 
-1. asks for a template and a project name;
-2. downloads the template from the `main` branch of [`cosmos-playground/examples`](https://github.com/TuwaIO/cosmos-playground/tree/main/examples) with `degit` (no Git history);
-3. installs the dependencies with pnpm, or with bun, yarn or npm when pnpm is not installed. With pnpm, it allows the build scripts of the wallet SDKs (`pnpm-workspace.yaml`) so the install does not stop on them.
+1. asks for a template and a project name. The name is that of a new folder in the current one; a folder of that name is replaced only if you agree, and only once the template has been downloaded;
+2. downloads the template from the `main` branch of [`cosmos-playground/examples`](https://github.com/TuwaIO/cosmos-playground/tree/main/examples) with `degit` (no Git history). When GitHub does not answer, it takes the copy an earlier run saved on your computer, if there is one, and says so;
+3. installs the dependencies with pnpm, or with bun, yarn or npm when pnpm is not installed. With pnpm, it allows the build scripts of the wallet SDKs (`pnpm-workspace.yaml`) so the install does not stop on them, and asks you about those of any other package.
 
 ```
 ✨ Creating a new Cosmos Playground project...
