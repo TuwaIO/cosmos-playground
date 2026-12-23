@@ -38,7 +38,7 @@
     "@solana/kit": "^8.7.0",
     "@solana/webcrypto-ed25519-polyfill": "^8.7.0",
     "@tuwaio/evm-sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
-    "@tuwaio/quasar-sdk": "1.0.0-feat-payments-alpha.29.ba4f92d",
+    "@tuwaio/quasar-sdk": "1.0.0-feat-payments-alpha.31.5e6eb73",
     "@tuwaio/sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
     "@tuwaio/solana-sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
     "@wagmi/connectors": "^8.2.5",
