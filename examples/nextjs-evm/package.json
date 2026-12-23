@@ -32,8 +32,8 @@
   "dependencies": {
     "@safe-global/safe-apps-provider": "^0.18.6",
     "@safe-global/safe-apps-sdk": "^9.1.0",
-    "@tuwaio/evm-sdk": "1.0.0-feat-payments-alpha.8.c94d102",
-    "@tuwaio/sdk": "1.0.0-feat-payments-alpha.8.c94d102",
+    "@tuwaio/evm-sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
+    "@tuwaio/sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
     "@wagmi/connectors": "^8.2.5",
     "@wagmi/core": "^3.6.10",
     "framer-motion": "15.0.3",

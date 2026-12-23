@@ -32,8 +32,8 @@
   "dependencies": {
     "@solana/kit": "^8.7.0",
     "@solana/webcrypto-ed25519-polyfill": "^8.7.0",
-    "@tuwaio/sdk": "1.0.0-feat-payments-alpha.8.c94d102",
-    "@tuwaio/solana-sdk": "1.0.0-feat-payments-alpha.8.c94d102",
+    "@tuwaio/sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
+    "@tuwaio/solana-sdk": "1.0.0-feat-payments-alpha.9.dc2c61a",
     "@wallet-standard/app": "^1.1.1",
     "@wallet-standard/base": "^1.1.1",
     "@wallet-standard/features": "^1.1.1",
