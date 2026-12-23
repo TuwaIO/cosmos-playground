@@ -45,7 +45,7 @@ The shop has no database and no accounts.
 - Every invoice is issued with that ID as the buyer's external ID (`buyer.externalId`) and with the shop's order ID in its metadata.
 - "Your orders" lists the invoices of the Quasar app that carry the ID of the cookie (`listInvoices({ externalId })`). An order page is looked up among them, so the address of another visitor's order shows "not found". The documents are served the same way.
 - The shop has no page that lists the orders of all visitors.
-- Every page asks Quasar, which takes a number of requests a second from your organization, as its plan says, and refuses the rest with `rate_limited`. The shop waits a second and asks again (`askQuasar` in `src/lib/quasar.ts`), so a rush makes its pages slower, not broken.
+- Every page asks Quasar, which takes a number of requests a second from your organization, as its plan says, and refuses the rest with `rate_limited`. The shop waits a second and asks again (`askQuasar` in `src/lib/quasar.ts`), so a rush makes its pages slower, not broken, and a line under the header says that a page is on its way (`ShopLink`).
 
 Clearing the cookies of the site hides the orders from that browser; the invoices stay in the Quasar app. A real shop keeps its orders in its own database, ties them to its accounts and fulfils them from the webhooks, in a job queue rather than in the request.
 

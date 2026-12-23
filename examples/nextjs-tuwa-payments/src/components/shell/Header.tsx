@@ -2,13 +2,13 @@
 
 import { ConnectButton } from '@tuwaio/nova-connect/components';
 import { ShoppingBagIcon } from '@tuwaio/nova-icons/24/outline';
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useSyncExternalStore } from 'react';
 
 import { useShop } from '@/components/shell/ShopProvider';
 import { ThemeToggle } from '@/components/shell/ThemeToggle';
 import { StoreMark } from '@/components/shop/art';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { appConfig } from '@/configs/appConfig';
 import { usePulsarStore } from '@/hooks/pulsarStoreHook';
 import { cartItemCount, cartStore, itemsLabel } from '@/lib/cartStore';
@@ -30,15 +30,15 @@ export function Header() {
   return (
     <header className="shop-header">
       <div className="shop-head">
-        <Link href="/" className="shop-brand" aria-label={`${appConfig.appName}, home`}>
+        <ShopLink href="/" className="shop-brand" aria-label={`${appConfig.appName}, home`}>
           <StoreMark aria-hidden />
           <span className="shop-brand-name">{appConfig.appName}</span>
-        </Link>
+        </ShopLink>
         <nav aria-label="Main" className="shop-nav">
           {SECTIONS.map(({ href, label, match }) => (
-            <Link key={href} href={href} className="shop-tab" aria-current={match(pathname) ? 'page' : undefined}>
+            <ShopLink key={href} href={href} className="shop-tab" aria-current={match(pathname) ? 'page' : undefined}>
               {label}
-            </Link>
+            </ShopLink>
           ))}
         </nav>
         <div className="shop-actions">

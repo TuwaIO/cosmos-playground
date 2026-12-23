@@ -1,6 +1,5 @@
 import { ArrowDownTrayIcon, DocumentTextIcon } from '@tuwaio/nova-icons/24/outline';
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { LiveOrder } from '@/components/orders/LiveOrder';
@@ -10,6 +9,7 @@ import { RefundControls } from '@/components/orders/RefundControls';
 import { StatusChip } from '@/components/orders/StatusChip';
 import { PRODUCT_ART } from '@/components/shop/art';
 import { SectionBar } from '@/components/ui/SectionBar';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { Time } from '@/components/ui/Time';
 import { PRODUCTS } from '@/lib/catalog';
 import { shorten } from '@/lib/format';
@@ -78,9 +78,9 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
         <SectionBar
           first
           index={
-            <Link href="/orders" className="shop-link">
+            <ShopLink href="/orders" className="shop-link">
               Orders
-            </Link>
+            </ShopLink>
           }
           title={order.number ?? 'Order'}
           meta={

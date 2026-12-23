@@ -1,9 +1,9 @@
 import { ArrowDownIcon, ArrowRightIcon } from '@tuwaio/nova-icons/24/outline';
-import Link from 'next/link';
 
 import { Methods } from '@/components/shop/Methods';
 import { ProductCard } from '@/components/shop/ProductCard';
 import { SectionBar } from '@/components/ui/SectionBar';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { CLUB, CURRENCY, PRODUCTS } from '@/lib/catalog';
 import { readMethods } from '@/lib/shop';
 
@@ -49,10 +49,10 @@ export default async function ShopPage() {
                 Browse products
                 <ArrowDownIcon className="shop-icon" aria-hidden />
               </a>
-              <Link className="shop-btn is-2" href="/club">
+              <ShopLink className="shop-btn is-2" href="/club">
                 Cosmos Club
                 <ArrowRightIcon className="shop-icon" aria-hidden />
-              </Link>
+              </ShopLink>
             </div>
           </div>
           <Methods methods={methods} variant="board" />
@@ -77,10 +77,10 @@ export default async function ShopPage() {
               Membership is a single invoice of {CLUB.price} {CURRENCY}. Nothing is charged again.
             </p>
           </div>
-          <Link className="shop-btn is-2" href="/club">
+          <ShopLink className="shop-btn is-2" href="/club">
             See the Club
             <ArrowRightIcon className="shop-icon" aria-hidden />
-          </Link>
+          </ShopLink>
         </div>
       </section>
 

@@ -4,11 +4,16 @@ import { cache } from 'react';
 import type { AcceptedMethods } from '@/lib/methods';
 import { askQuasar } from '@/lib/quasar';
 
-/** The message to show for a refusal of Quasar, with its stable code. */
+/**
+ * The message to show for a refusal of Quasar, with its stable code. An error without a code is no refusal: Quasar did
+ * not answer, or something before it did, and its message is the address of the request, the visitor's ID included.
+ */
 export function describeError(error: unknown): string {
   if (error instanceof QuasarSDKError) {
+    if (!error.code)
+      return `Quasar did not answer${error.status ? ` (HTTP ${error.status})` : ''}. Try again in a moment.`;
     const reason = typeof error.details?.reason === 'string' ? ` (${error.details.reason})` : '';
-    return `${error.code ?? `HTTP ${error.status ?? '?'}`}${reason}: ${error.message}`;
+    return `${error.code}${reason}: ${error.message}`;
   }
   return error instanceof Error ? error.message : String(error);
 }

@@ -1,13 +1,14 @@
 import { ShoppingBagIcon } from '@tuwaio/nova-icons/24/outline';
 import type { Metadata } from 'next';
-import Link from 'next/link';
 
 import { LiveOrder } from '@/components/orders/LiveOrder';
 import { PaidOrders } from '@/components/orders/PaidOrders';
 import { PayButton } from '@/components/orders/PayButton';
 import { StatusChip } from '@/components/orders/StatusChip';
 import { SectionBar } from '@/components/ui/SectionBar';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { Time } from '@/components/ui/Time';
+import { TryAgain } from '@/components/ui/TryAgain';
 import { listOrders, type Order } from '@/lib/orders';
 import { describeError } from '@/lib/shop';
 import { IN_FLIGHT, PAYABLE, SETTLED } from '@/lib/status';
@@ -33,21 +34,23 @@ const KEPT = [
   },
 ] as const;
 
-/** The orders of this browser, or why Quasar did not list them. */
-async function readOrders(): Promise<{ orders: Order[]; error: string | null }> {
+/** The orders of this browser, or `null` when Quasar did not list them: the log of the shop says why. */
+async function readOrders(): Promise<Order[] | null> {
   const visitorId = await readVisitor();
-  if (!visitorId) return { orders: [], error: null };
+  if (!visitorId) return [];
   try {
-    return { orders: await listOrders(visitorId), error: null };
+    return await listOrders(visitorId);
   } catch (error) {
-    return { orders: [], error: describeError(error) };
+    console.error('[Cosmos Store] The orders could not be read:', describeError(error));
+    return null;
   }
 }
 
 // The orders of this browser: the invoices of the shop's Quasar app whose buyer has the visitor ID of the cookie.
 // Nobody else's orders are listed, and the shop has no page that lists them all
 export default async function OrdersPage() {
-  const { orders, error } = await readOrders();
+  const read = await readOrders();
+  const orders = read ?? [];
 
   return (
     <>
@@ -66,21 +69,24 @@ export default async function OrdersPage() {
           index="01"
           title="Orders"
           meta={
-            orders.length > 0
-              ? `${orders.length} ${orders.length === 1 ? 'order' : 'orders'} · newest first`
-              : 'None yet'
+            !read
+              ? 'Not loaded'
+              : orders.length > 0
+                ? `${orders.length} ${orders.length === 1 ? 'order' : 'orders'} · newest first`
+                : 'None yet'
           }
         />
-        {error && (
+        {!read && (
           <div role="alert" className="shop-notice">
             <span className="shop-chip is-bad is-dot">Error</span>
-            <h2 className="shop-h3">Quasar did not list the orders</h2>
-            <p className="shop-small" style={{ overflowWrap: 'anywhere' }}>
-              {error}
+            <h2 className="shop-h3">Your orders cannot be loaded right now</h2>
+            <p className="shop-small">
+              Quasar did not answer the shop. Nothing is lost: the orders and their payments are kept there.
             </p>
+            <TryAgain />
           </div>
         )}
-        {orders.length === 0 && !error ? (
+        {read && orders.length === 0 ? (
           <div
             className="shop-in shop-stack"
             style={{ alignItems: 'center', gap: 16, padding: '64px 16px', textAlign: 'center' }}
@@ -94,9 +100,9 @@ export default async function OrdersPage() {
             <p className="shop-text" style={{ maxWidth: 420 }}>
               Orders you place in this browser show up here.
             </p>
-            <Link className="shop-btn" href="/">
+            <ShopLink className="shop-btn" href="/">
               Browse products
-            </Link>
+            </ShopLink>
           </div>
         ) : (
           orders.length > 0 && (
@@ -113,7 +119,7 @@ export default async function OrdersPage() {
                   <li key={order.id} className="shop-order">
                     <div style={{ minWidth: 0 }}>
                       <h2 className="shop-h3">
-                        <Link href={`/orders/${order.id}`}>{order.title}</Link>
+                        <ShopLink href={`/orders/${order.id}`}>{order.title}</ShopLink>
                       </h2>
                       <span className="shop-label">{order.number ?? 'No number yet'}</span>
                     </div>
@@ -129,9 +135,9 @@ export default async function OrdersPage() {
                       {order.checkoutToken && PAYABLE.includes(order.status) ? (
                         <PayButton orderId={order.id} token={order.checkoutToken} payUrl={order.payUrl} />
                       ) : (
-                        <Link className="shop-btn is-2 is-sm is-wide" href={`/orders/${order.id}`}>
+                        <ShopLink className="shop-btn is-2 is-sm is-wide" href={`/orders/${order.id}`}>
                           View
-                        </Link>
+                        </ShopLink>
                       )}
                     </div>
                   </li>

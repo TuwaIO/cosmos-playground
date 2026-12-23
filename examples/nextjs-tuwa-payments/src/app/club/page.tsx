@@ -1,11 +1,11 @@
 import { ArrowRightIcon } from '@tuwaio/nova-icons/24/outline';
 import type { Metadata } from 'next';
-import Link from 'next/link';
 
 import { JoinButton } from '@/components/club/JoinButton';
 import { LiveOrder } from '@/components/orders/LiveOrder';
 import { StoreMark } from '@/components/shop/art';
 import { SectionBar } from '@/components/ui/SectionBar';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { Time } from '@/components/ui/Time';
 import { CLUB, CURRENCY } from '@/lib/catalog';
 import { networkName } from '@/lib/methods';
@@ -90,10 +90,10 @@ export default async function ClubPage() {
                 . Nothing renews, and nothing is charged again.
               </p>
               <div className="shop-row">
-                <Link className="shop-btn is-2" href={`/orders/${member.id}`}>
+                <ShopLink className="shop-btn is-2" href={`/orders/${member.id}`}>
                   View the order
                   <ArrowRightIcon className="shop-icon" aria-hidden />
-                </Link>
+                </ShopLink>
               </div>
               <p className="shop-small" style={{ maxWidth: 440 }}>
                 The membership lives in the cookie of this browser, like your orders.
@@ -208,9 +208,9 @@ export default async function ClubPage() {
             <div className="shop-kv">
               <dt>The order</dt>
               <dd>
-                <Link href="/orders" className="shop-link">
+                <ShopLink href="/orders" className="shop-link">
                   Your orders
-                </Link>
+                </ShopLink>
               </dd>
             </div>
           </dl>

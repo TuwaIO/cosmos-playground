@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { PRODUCT_ART } from '@/components/shop/art';
@@ -7,6 +6,7 @@ import { Methods } from '@/components/shop/Methods';
 import { ProductCard } from '@/components/shop/ProductCard';
 import { ProductPurchase } from '@/components/shop/ProductPurchase';
 import { SectionBar } from '@/components/ui/SectionBar';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { CURRENCY, findProduct, PRODUCTS } from '@/lib/catalog';
 import { readMethods } from '@/lib/shop';
 
@@ -34,9 +34,9 @@ export default async function ProductPage({ params }: Props) {
         <SectionBar
           first
           index={
-            <Link href="/" className="shop-link">
+            <ShopLink href="/" className="shop-link">
               Shop
-            </Link>
+            </ShopLink>
           }
           title={product.name}
           meta={`Item ${String(index + 1).padStart(2, '0')} of ${String(PRODUCTS.length).padStart(2, '0')} · ${product.category}`}
@@ -87,9 +87,9 @@ export default async function ProductPage({ params }: Props) {
           index="02"
           title="More from the shop"
           meta={
-            <Link href="/" className="shop-link">
+            <ShopLink href="/" className="shop-link">
               All {PRODUCTS.length} items
-            </Link>
+            </ShopLink>
           }
         />
         <ul className="shop-grid is-3">

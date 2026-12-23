@@ -143,6 +143,36 @@ body {
   text-decoration-color: currentColor;
 }
 
+/* A page on its way (`ShopLink`): a line runs under the header, after a moment, so that a quick page shows none */
+.shop-wait {
+  display: none;
+}
+body:has(.shop-wait) .shop-header::after {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 25%;
+  height: 2px;
+  background: var(--tuwa-text-primary);
+  content: '';
+  animation:
+    shop-wait-shown 0s linear 0.2s both,
+    shop-wait-runs 0.9s ease-in-out 0.2s infinite alternate;
+}
+@keyframes shop-wait-shown {
+  from {
+    visibility: hidden;
+  }
+  to {
+    visibility: visible;
+  }
+}
+@keyframes shop-wait-runs {
+  to {
+    left: 75%;
+  }
+}
+
 /* ---------- Buttons, chips, tabs ---------- */
 .shop-btn {
   display: inline-flex;
@@ -979,5 +1009,9 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .shop-btn {
     transition: none;
+  }
+  body:has(.shop-wait) .shop-header::after {
+    width: 100%;
+    animation: shop-wait-shown 0s linear 0.2s both;
   }
 }

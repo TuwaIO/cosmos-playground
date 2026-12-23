@@ -1,7 +1,6 @@
-import Link from 'next/link';
-
 import { PRODUCT_ART } from '@/components/shop/art';
 import { BuyButtons } from '@/components/shop/BuyButtons';
+import { ShopLink } from '@/components/ui/ShopLink';
 import { CURRENCY, type Product } from '@/lib/catalog';
 
 /** A product in the grid: its number and shelf, its drawing, its name and price, and the two ways to buy it. */
@@ -24,12 +23,12 @@ export function ProductCard({
         <span>{String(index).padStart(2, '0')}</span>
         <span>{product.category}</span>
       </div>
-      <Link href={href} className="shop-frame shop-prod-art" aria-label={product.name} tabIndex={-1}>
+      <ShopLink href={href} className="shop-frame shop-prod-art" aria-label={product.name} tabIndex={-1}>
         {Art && <Art className="shop-art" aria-hidden />}
-      </Link>
+      </ShopLink>
       <div className="shop-prod-head">
         <h3 className="shop-h3">
-          <Link href={href}>{product.name}</Link>
+          <ShopLink href={href}>{product.name}</ShopLink>
         </h3>
         <span className="shop-price">
           {product.price}

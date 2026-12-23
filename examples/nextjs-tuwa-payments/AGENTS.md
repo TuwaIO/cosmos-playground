@@ -13,7 +13,8 @@ Before changing TUWA code, read the TUWA integration guide for agents: https://r
 - Keep `QUASAR_SECRET_KEY` and `QUASAR_WEBHOOK_SECRET` on the server: `src/lib/quasar.ts` and the files that import it (`src/lib/orders.ts`, `src/lib/shop.ts`, `src/app/actions.ts`, route handlers) never run in the browser.
 - Issue invoices on the server and pass only the checkout token (and the payment page) to the browser.
 - Start every purchase with `startOrder` (`src/app/actions.ts`): it gives back the unpaid order of the same lines before it issues a new invoice, so one purchase is never paid twice.
-- Ask the Payments API through `askQuasar` (`src/lib/quasar.ts`), which waits and asks again when Quasar refuses for speed (`rate_limited`), never through `getQuasar().payments`.
+- Ask the Payments API through `askQuasar` (`src/lib/quasar.ts`), which waits and asks again when Quasar refuses for speed (`rate_limited`), never through `getQuasar().payments`. Show what went wrong with `describeError` (`src/lib/shop.ts`), and never log or show the error itself: its message can hold the address of the request, with the visitor's ID in it.
+- Link between the pages with `ShopLink` (`src/components/ui/ShopLink.tsx`), which shows that a page is on its way.
 - Show a visitor their own orders only: issue every invoice with `buyer.externalId` set to the visitor ID (`ensureVisitor`), and read an order through `listOrders` or `findOrder` with that ID, never by an invoice ID taken from the URL. Do not add a page that lists the orders of all visitors.
 - Set the visitor cookie only in Server Actions and route handlers (`ensureVisitor`); pages read it with `readVisitor`.
 - Fulfil orders from verified webhooks (`verifyWebhook` over the raw body), once per event ID, never from `onPaid` of the checkout.
