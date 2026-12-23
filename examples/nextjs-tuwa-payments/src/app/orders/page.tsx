@@ -3,13 +3,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 import { LiveOrder } from '@/components/orders/LiveOrder';
+import { PaidOrders } from '@/components/orders/PaidOrders';
 import { PayButton } from '@/components/orders/PayButton';
 import { StatusChip } from '@/components/orders/StatusChip';
 import { SectionBar } from '@/components/ui/SectionBar';
 import { Time } from '@/components/ui/Time';
 import { listOrders, type Order } from '@/lib/orders';
 import { describeError } from '@/lib/shop';
-import { IN_FLIGHT, PAYABLE } from '@/lib/status';
+import { IN_FLIGHT, PAYABLE, SETTLED } from '@/lib/status';
 import { readVisitor } from '@/lib/visitor';
 
 export const metadata: Metadata = { title: 'Your orders' };
@@ -51,6 +52,7 @@ export default async function OrdersPage() {
   return (
     <>
       <LiveOrder active={orders.some((order) => IN_FLIGHT.includes(order.status))} everyMs={8000} />
+      <PaidOrders ids={orders.filter((order) => SETTLED.includes(order.status)).map((order) => order.id)} />
       <section className="shop-in shop-stack" style={{ gap: 16 }}>
         <p className="shop-label shop-eyebrow">This browser only</p>
         <h1 className="shop-h1 is-page">Your orders</h1>

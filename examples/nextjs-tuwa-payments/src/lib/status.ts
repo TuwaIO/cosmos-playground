@@ -22,6 +22,9 @@ export const PAYABLE: readonly InvoiceStatus[] = ['open', 'underpaid'];
 /** The statuses of an invoice whose money reached the shop: the order is fulfilled, and a member's order counts. */
 export const SETTLED: readonly InvoiceStatus[] = ['paid', 'partially_refunded'];
 
+/** The statuses of an invoice of whose payment something went back: it has a credit note for each refund. */
+export const REFUNDED: readonly InvoiceStatus[] = ['partially_refunded', 'refunded'];
+
 /** The statuses the order page keeps reading for: a payment may still change them. */
 export const IN_FLIGHT: readonly InvoiceStatus[] = ['open', 'processing', 'underpaid'];
 

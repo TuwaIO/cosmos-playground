@@ -3,48 +3,57 @@
 import { appConfig } from '@/configs/appConfig';
 import { CLUB, CURRENCY, findProduct, MAX_QUANTITY } from '@/lib/catalog';
 import { NO_METHODS } from '@/lib/methods';
-import { listOrders, type OrderKind } from '@/lib/orders';
-import { getQuasar } from '@/lib/quasar';
+import { findOrder, findUnpaidOrder, listOrders, type OrderKind, type PurchaseLine } from '@/lib/orders';
+import { askQuasar } from '@/lib/quasar';
 import { describeError, readMethods } from '@/lib/shop';
-import { PAYABLE, SETTLED } from '@/lib/status';
+import { SETTLED } from '@/lib/status';
 import { ensureVisitor, readVisitor } from '@/lib/visitor';
 
-/** What a purchase returns to the page: the order and the checkout token of its invoice, or why it was not issued. */
+/** What a purchase returns to the page: the order and the checkout token of its invoice, or why it cannot be paid. */
 export type CheckoutStart =
   { ok: true; orderId: string; checkoutToken: string; payUrl: string | null } | { ok: false; error: string };
 
-type Line = { name: string; description?: string; quantity: number; unitPrice: string };
-
 /**
- * Issues one invoice for the lines. The buyer's external ID is the visitor ID of the browser, so the shop lists the
- * order for this browser only; the order ID goes to the metadata, and the webhooks bring it back. The idempotency key
- * makes a repeated request for the same order return the same invoice instead of a second one.
+ * Starts a purchase: the order this browser has for the same lines comes back while it is unpaid, and otherwise one
+ * invoice is issued for them. The buyer's external ID is the visitor ID of the browser, so the shop lists the order for
+ * this browser only; the order ID goes to the metadata, and the webhooks bring it back. The idempotency key makes a
+ * repeated request for the same order return the same invoice instead of a second one.
  */
-async function issueOrder(kind: OrderKind, lines: Line[]): Promise<CheckoutStart> {
+async function startOrder(kind: OrderKind, lines: PurchaseLine[]): Promise<CheckoutStart> {
   const accepted = await readMethods();
   if (!accepted.ok) return accepted;
   // Quasar issues an invoice even when the app has no methods, but nobody could pay it
   if (accepted.methods.length === 0) return { ok: false, error: NO_METHODS };
   try {
+    const known = await readVisitor();
+    const orders = known ? await listOrders(known) : [];
+    if (kind === 'club' && orders.some((order) => order.kind === 'club' && SETTLED.includes(order.status))) {
+      return { ok: false, error: 'This browser is a member of Cosmos Club already' };
+    }
+    const unpaid = findUnpaidOrder(orders, kind, lines);
+    if (unpaid?.checkoutToken) {
+      return { ok: true, orderId: unpaid.id, checkoutToken: unpaid.checkoutToken, payUrl: unpaid.payUrl };
+    }
+
     const visitorId = await ensureVisitor();
     const orderId = crypto.randomUUID();
-    const { invoice, checkoutToken, payUrl } = await getQuasar().payments.createInvoice(
-      {
-        currency: CURRENCY,
-        lineItems: lines.map(({ name, description, quantity, unitPrice }) => ({
-          name,
-          description,
-          quantity: String(quantity),
-          unitPrice,
-        })),
-        buyer: { externalId: visitorId },
-        metadata: { orderId, kind },
-        expiresInMinutes: 60,
-        // Where the checkout sends the buyer: the page of the order, or back to the shop
-        successUrl: `${appConfig.appUrl}/orders/${orderId}`,
-        cancelUrl: appConfig.appUrl,
-      },
-      { idempotencyKey: `order_${orderId}` },
+    const order = {
+      currency: CURRENCY,
+      lineItems: lines.map(({ name, description, quantity, unitPrice }) => ({
+        name,
+        description,
+        quantity: String(quantity),
+        unitPrice,
+      })),
+      buyer: { externalId: visitorId },
+      metadata: { orderId, kind },
+      expiresInMinutes: 60,
+      // Where the checkout sends the buyer: the page of the order, or back to the shop
+      successUrl: `${appConfig.appUrl}/orders/${orderId}`,
+      cancelUrl: appConfig.appUrl,
+    } as const;
+    const { invoice, checkoutToken, payUrl } = await askQuasar((payments) =>
+      payments.createInvoice(order, { idempotencyKey: `order_${orderId}` }),
     );
     if (!checkoutToken) return { ok: false, error: `Invoice ${invoice.number ?? invoice.id} cannot be paid` };
     return { ok: true, orderId, checkoutToken, payUrl };
@@ -54,7 +63,7 @@ async function issueOrder(kind: OrderKind, lines: Line[]): Promise<CheckoutStart
 }
 
 /** A line of the catalog for a product and a quantity, or what is wrong with them. The prices are the catalog's. */
-function lineOf(productId: unknown, quantity: unknown): Line | string {
+function lineOf(productId: unknown, quantity: unknown): PurchaseLine | string {
   const product = findProduct(String(productId));
   if (!product) return `Unknown product ${String(productId)}`;
   if (typeof quantity !== 'number' || !Number.isInteger(quantity) || quantity < 1 || quantity > MAX_QUANTITY) {
@@ -63,10 +72,10 @@ function lineOf(productId: unknown, quantity: unknown): Line | string {
   return { name: product.name, description: product.description, quantity, unitPrice: product.price };
 }
 
-/** "Buy now": the invoice of one product, paid in the checkout at once. */
+/** "Buy now": one product, paid in the checkout at once. */
 export async function buyProduct(productId: string, quantity = 1): Promise<CheckoutStart> {
   const line = lineOf(productId, quantity);
-  return typeof line === 'string' ? { ok: false, error: line } : issueOrder('product', [line]);
+  return typeof line === 'string' ? { ok: false, error: line } : startOrder('product', [line]);
 }
 
 /**
@@ -78,32 +87,27 @@ export async function checkoutCart(cart: { productId: string; quantity: number }
   if (new Set(cart.map((item) => item?.productId)).size !== cart.length) {
     return { ok: false, error: 'A product is in the cart twice' };
   }
-  const lines: Line[] = [];
+  const lines: PurchaseLine[] = [];
   for (const item of cart) {
     const line = lineOf(item?.productId, item?.quantity);
     if (typeof line === 'string') return { ok: false, error: line };
     lines.push(line);
   }
-  return issueOrder('cart', lines);
+  return startOrder('cart', lines);
+}
+
+/** Joins Cosmos Club: one invoice, paid once. A browser that is a member already is told so. */
+export async function joinClub(): Promise<CheckoutStart> {
+  return startOrder('club', [{ name: CLUB.name, description: CLUB.description, quantity: 1, unitPrice: CLUB.price }]);
 }
 
 /**
- * Joins Cosmos Club: one invoice, paid once. A browser that is a member already is told so, and one with an unpaid
- * invoice of the membership gets that invoice again instead of a second one.
+ * Whether an order of this browser is paid. The page asks it of the order the cart was checked out as: whoever closed the
+ * tab while the network confirmed the payment comes back to a cart that is paid for.
  */
-export async function joinClub(): Promise<CheckoutStart> {
-  try {
-    const visitorId = await readVisitor();
-    const memberships = visitorId ? (await listOrders(visitorId)).filter((order) => order.kind === 'club') : [];
-    if (memberships.some((order) => SETTLED.includes(order.status))) {
-      return { ok: false, error: 'This browser is a member of Cosmos Club already' };
-    }
-    const unpaid = memberships.find((order) => PAYABLE.includes(order.status) && order.checkoutToken);
-    if (unpaid?.checkoutToken) {
-      return { ok: true, orderId: unpaid.id, checkoutToken: unpaid.checkoutToken, payUrl: unpaid.payUrl };
-    }
-  } catch (error) {
-    return { ok: false, error: describeError(error) };
-  }
-  return issueOrder('club', [{ name: CLUB.name, description: CLUB.description, quantity: 1, unitPrice: CLUB.price }]);
+export async function isOrderPaid(orderId: string): Promise<boolean> {
+  const visitorId = await readVisitor();
+  if (!visitorId || typeof orderId !== 'string') return false;
+  const order = await findOrder(visitorId, orderId);
+  return order !== null && SETTLED.includes(order.status);
 }

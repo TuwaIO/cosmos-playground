@@ -1,10 +1,10 @@
 'use client';
 
 import { PaymentCheckout } from '@tuwaio/nova-payments';
-import { useRouter } from 'next/navigation';
-import { createContext, type ReactNode, useCallback, useContext, useMemo, useState } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+import { createContext, type ReactNode, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 
-import type { CheckoutStart } from '@/app/actions';
+import { type CheckoutStart, isOrderPaid } from '@/app/actions';
 import { cartStore } from '@/lib/cartStore';
 
 /** The invoice whose checkout is open, with the order it pays. */
@@ -21,7 +21,8 @@ type ShopContextValue = {
   cartOpen: boolean;
   setCartOpen: (open: boolean) => void;
   /**
-   * Issues an invoice with a Server Action (the secret key never reaches the browser), then opens its checkout.
+   * Issues an invoice with a Server Action (the secret key never reaches the browser), then opens its checkout. The same
+   * purchase, unpaid, opens the checkout of the invoice it has.
    *
    * @param key - What is bought: a product ID, `cart` or `club`. The button of that purchase shows it is busy.
    * @param issue - The Server Action that issues the invoice.
@@ -45,11 +46,23 @@ export function useShop(): ShopContextValue {
  */
 export function ShopProvider({ sellable, children }: { sellable: boolean; children: ReactNode }) {
   const router = useRouter();
+  const pathname = usePathname();
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [cartOpen, setCartOpen] = useState(false);
   const [checkout, setCheckout] = useState<OpenCheckout | null>(null);
   const [checkoutOpen, setCheckoutOpen] = useState(false);
+
+  // A payment goes on without the checkout, which would empty the cart, and without the tab: the cart is looked at again
+  // when the visitor comes back or opens another page
+  useEffect(() => {
+    const orderId = cartStore.checkedOutAs();
+    if (!orderId) return;
+    isOrderPaid(orderId).then(
+      (paid) => paid && cartStore.paid(orderId),
+      () => undefined,
+    );
+  }, [pathname]);
 
   const openCheckout = useCallback((next: OpenCheckout) => {
     setCheckout(next);

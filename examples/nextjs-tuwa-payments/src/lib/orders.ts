@@ -1,9 +1,10 @@
 import { formatBaseUnits } from '@tuwaio/orbit-core';
 import type { Invoice, InvoiceStatus, LedgerEvent, Refund } from '@tuwaio/quasar-sdk';
 
+import { CURRENCY } from '@/lib/catalog';
 import { type ShopMethod } from '@/lib/methods';
-import { getQuasar } from '@/lib/quasar';
-import { TIMELINE_TEXT } from '@/lib/status';
+import { askQuasar } from '@/lib/quasar';
+import { IN_FLIGHT, TIMELINE_TEXT } from '@/lib/status';
 
 // The shop has no database. An order is a Quasar invoice: issued with the visitor's ID as the buyer's external ID and
 // with the shop's order ID in its metadata. The pages read the invoices of the visitor from Quasar, so a visitor sees
@@ -14,6 +15,9 @@ import { TIMELINE_TEXT } from '@/lib/status';
 export type OrderKind = 'cart' | 'product' | 'club';
 
 export type OrderLine = { name: string; quantity: string; unitPrice: string; net: string };
+
+/** A line of a purchase before its invoice is issued: a product of the catalog, at its price there. */
+export type PurchaseLine = { name: string; description?: string; quantity: number; unitPrice: string };
 
 /** The payment of an order, from the settlement of its invoice. */
 export type OrderPayment = {
@@ -40,6 +44,8 @@ export type Order = {
   total: string;
   currency: string;
   issuedAt: string;
+  /** Until when the invoice can be paid. */
+  dueAt: string | null;
   lines: OrderLine[];
   /** Opens the checkout while the invoice can be paid. */
   checkoutToken: string | null;
@@ -55,6 +61,13 @@ export type Order = {
 
 /** A step of an order's timeline: an event of the invoice's ledger in Quasar. */
 export type TimelineEntry = { id: string; type: string; at: string; text: string };
+
+/** What the ledger of an invoice tells of its order. */
+export type OrderHistory = {
+  timeline: TimelineEntry[];
+  /** A payment was sent, and Quasar has not said yet what became of it: nobody should be asked to pay again. */
+  isPaymentOnItsWay: boolean;
+};
 
 const KINDS: readonly OrderKind[] = ['cart', 'product', 'club'];
 
@@ -84,6 +97,7 @@ function toOrder(invoice: Invoice, methods: readonly ShopMethod[]): Order | null
     total: invoice.total,
     currency: invoice.currency,
     issuedAt: invoice.issuedAt ?? invoice.createdAt,
+    dueAt: invoice.dueAt,
     lines: invoice.lineItems.map(({ name, quantity, unitPrice, net }) => ({ name, quantity, unitPrice, net })),
     checkoutToken: invoice.checkoutToken,
     payUrl: invoice.payUrl,
@@ -111,11 +125,12 @@ function toOrder(invoice: Invoice, methods: readonly ShopMethod[]): Order | null
  * @throws {QuasarSDKError} When Quasar refuses the request.
  */
 export async function listOrders(visitorId: string, methods: readonly ShopMethod[] = []): Promise<Order[]> {
-  const payments = getQuasar().payments;
   const orders: Order[] = [];
   let cursor: string | undefined;
   for (let page = 0; page < MAX_PAGES; page += 1) {
-    const { data, nextCursor } = await payments.listInvoices({ externalId: visitorId, limit: 100, cursor });
+    const { data, nextCursor } = await askQuasar((payments) =>
+      payments.listInvoices({ externalId: visitorId, limit: 100, cursor }),
+    );
     for (const invoice of data) {
       const order = toOrder(invoice, methods);
       if (order) orders.push(order);
@@ -136,6 +151,42 @@ export async function findOrder(
   methods: readonly ShopMethod[] = [],
 ): Promise<Order | null> {
   return (await listOrders(visitorId, methods)).find((order) => order.id === orderId) ?? null;
+}
+
+/** The lines of a purchase as one text, whatever order the cart has them in. */
+function linesKey(lines: readonly { name: string; quantity: string | number; unitPrice: string }[]): string {
+  return lines
+    .map(({ name, quantity, unitPrice }) => `${Number(quantity)} × ${name} @ ${Number(unitPrice)}`)
+    .sort()
+    .join('\n');
+}
+
+/**
+ * The order a purchase has already: the visitor's newest one of the same products, quantities and prices that waits for
+ * its payment, or whose payment the network still confirms. Whoever closed the checkout and buys the same again gets it
+ * back: a second invoice would list the purchase twice, and both could be paid. An order that is paid, cancelled or past
+ * its due date never comes back.
+ *
+ * @param orders - The orders of the visitor, newest first ({@link listOrders}).
+ * @param kind - What is bought: the cart, one product or the membership.
+ * @param lines - The lines of the purchase.
+ */
+export function findUnpaidOrder(
+  orders: readonly Order[],
+  kind: OrderKind,
+  lines: readonly PurchaseLine[],
+): Order | undefined {
+  const wanted = linesKey(lines);
+  return orders.find(
+    (order) =>
+      order.kind === kind &&
+      IN_FLIGHT.includes(order.status) &&
+      order.checkoutToken !== null &&
+      // Quasar marks an invoice as expired within a minute of its due date
+      (order.status === 'processing' || order.dueAt === null || Date.parse(order.dueAt) > Date.now()) &&
+      order.currency === CURRENCY &&
+      linesKey(order.lines) === wanted,
+  );
 }
 
 /** A refund that was asked for and whose transaction no wallet has sent yet. */
@@ -174,7 +225,7 @@ const cents = (amount: string | undefined) => Math.round(Number(amount ?? 0) * 1
  * again when the refund is asked for. Call it in merchant mode only.
  */
 export async function orderRefunds(invoiceId: string): Promise<OrderRefunds> {
-  const invoice = await getQuasar().payments.getInvoice(invoiceId);
+  const invoice = await askQuasar((payments) => payments.getInvoice(invoiceId));
   const limit = cents(invoice.refundLimit ?? invoice.total);
   const sent = invoice.refunds.filter(
     ({ status, mode, unmatchedTransfer }) => status === 'submitted' && mode !== 'excess' && !unmatchedTransfer,
@@ -205,14 +256,35 @@ function setAside(steps: readonly LedgerEvent[]): Set<string | null> {
   return new Set(handedOver.map(({ txHash }) => txHash).filter((txHash) => !told.has(txHash)));
 }
 
+/** The steps that say what became of a payment that was sent. */
+const PAYMENT_ENDED = ['payment.verified', 'payment.rejected', 'payment.unverified'];
+
 /**
- * The timeline of an order: the steps of its ledger in Quasar that the shop has words for (`TIMELINE_TEXT`), oldest
- * first. The webhooks of the app carry the ones a shop acts on.
+ * The history of an order: the steps of its ledger in Quasar that the shop has words for (`TIMELINE_TEXT`), oldest
+ * first, and whether a payment is on its way. The webhooks of the app carry the steps a shop acts on.
  */
-export async function orderTimeline(invoiceId: string): Promise<TimelineEntry[]> {
-  const { data: steps } = await getQuasar().payments.getEvents(invoiceId, { limit: 100 });
-  const untold = setAside(steps);
-  return steps
-    .filter(({ type, txHash }) => type in TIMELINE_TEXT && !(txHash && untold.has(txHash)))
-    .map(({ id, type, createdAt }) => ({ id, type, at: createdAt, text: TIMELINE_TEXT[type] }));
+export async function orderHistory(invoiceId: string): Promise<OrderHistory> {
+  const { data } = await askQuasar((payments) => payments.getEvents(invoiceId, { limit: 100 }));
+  const untold = setAside(data);
+  const steps = data.filter(({ txHash }) => !(txHash && untold.has(txHash)));
+  const ended = new Set(steps.filter(({ type }) => PAYMENT_ENDED.includes(type)).map(({ txHash }) => txHash));
+  return {
+    timeline: steps
+      .filter(({ type }) => type in TIMELINE_TEXT)
+      .map(({ id, type, createdAt }) => ({ id, type, at: createdAt, text: TIMELINE_TEXT[type] })),
+    isPaymentOnItsWay: steps.some(({ type, txHash }) => type === 'payment.submitted' && !ended.has(txHash)),
+  };
+}
+
+/**
+ * The numbers of the credit notes of an order, oldest first: Quasar issues one for each refund of its payment.
+ *
+ * @param invoiceId - The invoice of the order.
+ */
+export async function orderCreditNotes(invoiceId: string): Promise<string[]> {
+  const { data } = await askQuasar((payments) => payments.listInvoiceDocuments(invoiceId, { limit: 100 }));
+  return data
+    .filter(({ kind, format }) => kind === 'credit_note' && format === 'pdf')
+    .map(({ number }) => number)
+    .reverse();
 }

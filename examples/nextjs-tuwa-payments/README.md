@@ -27,8 +27,9 @@ Open [http://localhost:3012](http://localhost:3012). The shop runs on port 3012 
 - **Invoices issued on the server:** `buyProduct`, `checkoutCart` and `joinClub` in `src/app/actions.ts` call `quasar.payments.createInvoice` with the secret key. Only the checkout token reaches the browser.
 - **One checkout for every purchase:** `PaymentCheckout` of `@tuwaio/nova-payments` in a modal (a sheet from the bottom on a phone): the buyer chooses a token and a network, then pays from a wallet connected with Nova Connect, or with a QR code.
 - **The methods of your Quasar app:** the shop lists what the app takes, the methods marked "Popular" in the dashboard first, and says why nothing can be bought while the app has none.
-- **A cart:** several products, one invoice with a line for each. The cart lives in the browser and is checked against the catalog on the server.
-- **Your orders, and nobody else's:** a visitor sees the orders of their own browser only (see below). The order page shows the lines, the payment, the events of the invoice and its documents (the invoice and the receipt as PDF).
+- **A cart:** several products, one invoice with a line for each. The cart lives in the browser and is checked against the catalog on the server. It empties once its order is paid, also when the tab was closed before that.
+- **One order for one purchase:** whoever closed the checkout and buys the same again gets the invoice they have, while it is unpaid and not past its due date (`findUnpaidOrder` in `src/lib/orders.ts`): a second one could be paid too.
+- **Your orders, and nobody else's:** a visitor sees the orders of their own browser only (see below). The order page shows the lines, the payment, the events of the invoice and its documents as PDF: the invoice, the receipt and a credit note for each refund. While a payment is on its way the page says so, and asks nobody to pay again.
 - **Cosmos Club:** a membership sold as one payment. It has no period and no next invoice; the browser whose order of it is paid is a member.
 - **Webhooks:** `src/app/api/webhooks/quasar/route.ts` verifies the signature with `verifyWebhook` and acts on each event once. This is where a shop fulfils an order.
 - **Refunds in merchant mode:** with `SHOP_MERCHANT_MODE=true` a paid order gets the `RefundDialog` of Nova Payments, which refunds from the merchant's connected wallet: an amount, or **Everything received** while nothing of the payment was refunded. A refund asked for and not sent keeps its amount in Quasar, so the order page lists it with **Withdraw**, and a new refund takes its place.
@@ -44,6 +45,7 @@ The shop has no database and no accounts.
 - Every invoice is issued with that ID as the buyer's external ID (`buyer.externalId`) and with the shop's order ID in its metadata.
 - "Your orders" lists the invoices of the Quasar app that carry the ID of the cookie (`listInvoices({ externalId })`). An order page is looked up among them, so the address of another visitor's order shows "not found". The documents are served the same way.
 - The shop has no page that lists the orders of all visitors.
+- Every page asks Quasar, which takes a number of requests a second from your organization, as its plan says, and refuses the rest with `rate_limited`. The shop waits a second and asks again (`askQuasar` in `src/lib/quasar.ts`), so a rush makes its pages slower, not broken.
 
 Clearing the cookies of the site hides the orders from that browser; the invoices stay in the Quasar app. A real shop keeps its orders in its own database, ties them to its accounts and fulfils them from the webhooks, in a job queue rather than in the request.
 
@@ -116,11 +118,12 @@ NEXT_PUBLIC_QUASAR_BASE_URL=http://localhost:3001
 | Solana wallet             | Choose USDC or SOL on Solana Devnet, connect Phantom or Solflare, pay                                                     |
 | Solana Pay QR             | Choose a Solana method and scan the QR code with a Solana Pay wallet on devnet                                            |
 | Cart                      | Add three products, **Check out**: one invoice with three lines                                                           |
+| Same purchase again       | Close the checkout unpaid and press **Check out** again: the same order opens. Change the cart: a new order               |
 | Cosmos Club               | **Join the Club**, pay the invoice: the page shows the member's card, and the order is listed with your orders            |
 | Another browser           | Open **Orders** in a private window: it lists nothing, and the address of your order shows "not found"                    |
 | No methods yet            | Turn off the methods of your app in **Payments → Payment methods** and reload the shop: the buttons are off and say why   |
 | Toast of a payment        | Confirm in the wallet, then close the checkout: the payment goes on in its Nova Transactions toast until Quasar confirms it |
-| Refund                    | With `SHOP_MERCHANT_MODE=true`, open a paid order, **Refund**, name an amount or choose **Everything received**, and send it from your wallet |
+| Refund                    | With `SHOP_MERCHANT_MODE=true`, open a paid order, **Refund**, name an amount or choose **Everything received**, and send it from your wallet: its credit note appears among the documents |
 | Webhook test              | **Send test event** on the page of the webhook in the dashboard: the shop answers it and writes a line to its log         |
 | Expired invoice           | Leave an invoice open for 60 minutes                                                                                      |
 | Outcomes in the dashboard | Cancel or refund an invoice in **Payments → Invoices**: the order and its timeline follow                                 |
@@ -175,7 +178,7 @@ The template takes test payments unless told otherwise.
 | :--------------------------------------------------------------------------------------- | :--------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- |
 | `cosmos-store-visitor`                                                                   | Cookie, `HttpOnly`, 30 days from the latest order                      | A random ID: the shop lists the orders issued with it. Set by the first purchase          |
 | `cosmos-store:cart`                                                                      | `localStorage`                                                         | The cart: product IDs and quantities                                                      |
-| `cosmos-store:checked-out`                                                               | `sessionStorage`                                                       | The order the cart was checked out as, so the cart empties once it is paid                |
+| `cosmos-store:checked-out`                                                               | `localStorage`                                                         | The order the cart was checked out as, so the cart empties once it is paid                |
 | `theme`                                                                                  | `localStorage`                                                         | `light` or `dark`, after the theme button is pressed; forgotten 30 days later             |
 | `theme:expires`                                                                          | `localStorage`                                                         | When the theme picked is forgotten (epoch milliseconds)                                   |
 | `orbit-core:lastConnectedConnector`, `orbit-core:recentlyConnectedConnectorsListHelpers` | `sessionStorage`; `localStorage` when "Remember this wallet" is ticked | The last wallet connection and the recent wallets (Satellite Connect)                     |
@@ -201,7 +204,7 @@ src/
 ├── app/
 │   ├── actions.ts                    # Server Actions: buyProduct, checkoutCart, joinClub
 │   ├── merchantActions.ts            # Refund calls, in merchant mode only
-│   ├── page.tsx                      # The shop
+│   ├── page.tsx, error.tsx           # The shop, and what a page says when Quasar did not answer
 │   ├── products/[productId]/         # A product
 │   ├── club/                         # Cosmos Club
 │   ├── orders/, orders/[orderId]/    # Your orders, and one order
@@ -214,7 +217,7 @@ src/
 │   ├── orders/, club/, ui/           # Status chip, pay and refund buttons, join button, small parts
 ├── configs/appConfig.ts              # Networks, RPC URLs, the wagmi config
 ├── lib/
-│   ├── quasar.ts                     # The Quasar client (server only)
+│   ├── quasar.ts                     # The Quasar client (server only), and the wait when it is asked too fast
 │   ├── visitor.ts                    # The visitor cookie
 │   ├── orders.ts                     # Orders read from the invoices of the visitor
 │   ├── catalog.ts, cartStore.ts      # What the shop sells, the cart

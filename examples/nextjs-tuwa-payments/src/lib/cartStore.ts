@@ -27,10 +27,12 @@ function read(): CartLine[] {
   }
 }
 
+/** Keeps the cart. Changed, it is no longer what an order was issued for: the payment of that order empties it no more. */
 function write(lines: CartLine[]) {
   cache = lines;
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(lines));
+    localStorage.removeItem(CHECKED_OUT_KEY);
   } catch {
     // Storage is blocked: the cart lasts until the page is reloaded
   }
@@ -91,19 +93,21 @@ export const cartStore = {
   /** Remembers the order the cart was checked out as: the cart empties when that order is paid. */
   checkedOut(orderId: string) {
     try {
-      sessionStorage.setItem(CHECKED_OUT_KEY, orderId);
+      localStorage.setItem(CHECKED_OUT_KEY, orderId);
     } catch {
       // Storage is blocked: the cart stays
     }
   },
+  /** The order the cart as it is was checked out as, or `null`. */
+  checkedOutAs(): string | null {
+    try {
+      return localStorage.getItem(CHECKED_OUT_KEY);
+    } catch {
+      return null;
+    }
+  },
   /** Empties the cart once the order it was checked out as is paid. */
   paid(orderId: string) {
-    try {
-      if (sessionStorage.getItem(CHECKED_OUT_KEY) !== orderId) return;
-      sessionStorage.removeItem(CHECKED_OUT_KEY);
-    } catch {
-      return;
-    }
-    write(EMPTY);
+    if (cartStore.checkedOutAs() === orderId) write(EMPTY);
   },
 };

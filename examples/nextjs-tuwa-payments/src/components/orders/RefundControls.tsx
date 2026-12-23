@@ -44,6 +44,14 @@ export function RefundControls({
   const [busy, startTransition] = useTransition();
   const [error, setError] = useState<string | null>(null);
 
+  // The store keeps the refund it asked for, and the window would offer to send that one, with no way back to its
+  // amount. The merchant names it anew: the new refund takes the place of the one that waits (`requestRefund`)
+  const openWindow = () => {
+    const { phase, sentTransaction, reset } = store.getState();
+    if (phase === 'awaitingTransfer' && !sentTransaction) reset();
+    setOpen(true);
+  };
+
   const withdraw = (refundId: string) =>
     startTransition(async () => {
       setError(null);
@@ -60,7 +68,7 @@ export function RefundControls({
 
   return (
     <div className="shop-stack" style={{ gap: 12, alignItems: 'flex-end' }}>
-      <button type="button" className="shop-btn is-2" onClick={() => setOpen(true)}>
+      <button type="button" className="shop-btn is-2" onClick={openWindow}>
         Refund
       </button>
       {waiting.map((refund) => (

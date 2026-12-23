@@ -2,7 +2,7 @@ import { QuasarSDKError } from '@tuwaio/quasar-sdk';
 import { cache } from 'react';
 
 import type { AcceptedMethods } from '@/lib/methods';
-import { getQuasar } from '@/lib/quasar';
+import { askQuasar } from '@/lib/quasar';
 
 /** The message to show for a refusal of Quasar, with its stable code. */
 export function describeError(error: unknown): string {
@@ -20,7 +20,7 @@ export function describeError(error: unknown): string {
  */
 export const readMethods = cache(async (): Promise<AcceptedMethods> => {
   try {
-    const { data } = await getQuasar().payments.listMethods();
+    const { data } = await askQuasar((payments) => payments.listMethods());
     return {
       ok: true,
       methods: data.map(({ id, name, symbol, chainId, assetId, decimals, featured }) => ({

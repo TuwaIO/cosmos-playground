@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { LiveOrder } from '@/components/orders/LiveOrder';
+import { PaidOrders } from '@/components/orders/PaidOrders';
 import { PayButton } from '@/components/orders/PayButton';
 import { RefundControls } from '@/components/orders/RefundControls';
 import { StatusChip } from '@/components/orders/StatusChip';
@@ -14,9 +15,16 @@ import { PRODUCTS } from '@/lib/catalog';
 import { shorten } from '@/lib/format';
 import { explorerTxUrl, networkName } from '@/lib/methods';
 import { isMerchantMode } from '@/lib/mode';
-import { findOrder, type OrderRefunds, orderRefunds, orderTimeline, type TimelineEntry } from '@/lib/orders';
+import {
+  findOrder,
+  orderCreditNotes,
+  type OrderHistory,
+  orderHistory,
+  type OrderRefunds,
+  orderRefunds,
+} from '@/lib/orders';
 import { readMethods } from '@/lib/shop';
-import { IN_FLIGHT, PAYABLE, SETTLED } from '@/lib/status';
+import { IN_FLIGHT, PAYABLE, REFUNDED, SETTLED } from '@/lib/status';
 import { readVisitor } from '@/lib/visitor';
 
 export const metadata: Metadata = { title: 'Order' };
@@ -37,15 +45,20 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
   const order = await findOrder(visitorId, orderId, methods.ok ? methods.methods : []);
   if (!order) notFound();
 
-  let timeline: TimelineEntry[] = [];
+  let history: OrderHistory = { timeline: [], isPaymentOnItsWay: false };
+  let creditNotes: string[] = [];
   try {
-    timeline = await orderTimeline(order.invoiceId);
+    history = await orderHistory(order.invoiceId);
+    if (REFUNDED.includes(order.status)) creditNotes = await orderCreditNotes(order.invoiceId);
   } catch {
-    // The page works without the timeline: it says the events could not be read
+    // The page works without them: it says the events could not be read
   }
+  const { timeline } = history;
   const { payment } = order;
   const settled = SETTLED.includes(order.status);
   const payable = order.checkoutToken && PAYABLE.includes(order.status);
+  // The checkout follows the payment that was sent, and asks for no other
+  const onItsWay = IN_FLIGHT.includes(order.status) && history.isPaymentOnItsWay;
   const txUrl = payment?.txHash ? explorerTxUrl(payment.chainId, payment.txHash) : null;
   const merchant = isMerchantMode() && settled;
   let refunds: OrderRefunds | null = null;
@@ -60,6 +73,7 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
   return (
     <>
       <LiveOrder active={IN_FLIGHT.includes(order.status)} />
+      <PaidOrders ids={settled ? [order.id] : []} />
       <section>
         <SectionBar
           first
@@ -81,7 +95,11 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
         >
           <div className="shop-stack" style={{ gap: 16, minWidth: 0 }}>
             <div className="shop-row">
-              <StatusChip status={order.status} />
+              {onItsWay ? (
+                <span className="shop-chip is-dot is-warn">Payment on its way</span>
+              ) : (
+                <StatusChip status={order.status} />
+              )}
               {settled && <span className="shop-chip is-ink">Fulfilled</span>}
             </div>
             <h1 className="shop-h1 is-page">{order.title}</h1>
@@ -95,7 +113,13 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
               </span>
             </div>
             {payable && order.checkoutToken && (
-              <PayButton orderId={order.id} token={order.checkoutToken} payUrl={order.payUrl} className="shop-btn" />
+              <PayButton
+                orderId={order.id}
+                token={order.checkoutToken}
+                payUrl={order.payUrl}
+                className={onItsWay ? 'shop-btn is-2' : 'shop-btn'}
+                label={onItsWay ? 'Follow the payment' : undefined}
+              />
             )}
           </div>
         </div>
@@ -216,7 +240,11 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
               </dl>
             ) : (
               <p className="shop-small">
-                {payable ? 'Not paid yet. The invoice waits for its payment.' : 'This order has no payment.'}
+                {onItsWay
+                  ? 'The payment was sent, and the network confirms it. This page follows it by itself.'
+                  : payable
+                    ? 'Not paid yet. The invoice waits for its payment.'
+                    : 'This order has no payment.'}
               </p>
             )}
           </div>
@@ -284,6 +312,24 @@ export default async function OrderPage({ params }: { params: Promise<{ orderId:
               <span className="shop-chip">Not yet</span>
             )}
           </li>
+          {creditNotes.map((number) => (
+            <li key={number} className="shop-pad shop-row" style={{ gap: 14, flexWrap: 'nowrap' }}>
+              <DocumentTextIcon style={{ width: 24, height: 24, flex: 'none' }} aria-hidden />
+              <span style={{ flex: 1, minWidth: 0 }}>
+                <b className="shop-mono" style={{ display: 'block', fontSize: 14 }}>
+                  Credit note
+                </b>
+                <span className="shop-label">{number}</span>
+              </span>
+              <a
+                className="shop-btn is-2 is-sm"
+                href={`/api/orders/${order.id}/documents/credit-note?number=${encodeURIComponent(number)}`}
+              >
+                <ArrowDownTrayIcon className="shop-icon" aria-hidden />
+                Download
+              </a>
+            </li>
+          ))}
         </ul>
       </section>
     </>

@@ -37,6 +37,11 @@ const JOINING = [
   },
 ] as const;
 
+/** The number on a member's card: the last figures of the invoice of the membership (`TEST-INV-2026-39` → `0039`). */
+function memberNumber({ number, id }: Order): string {
+  return (number?.match(/\d+$/)?.[0] ?? id).slice(-4).padStart(4, '0');
+}
+
 /** The orders of the membership of this browser: the paid one makes it a member, an unpaid one is on its way. */
 async function readMembership(): Promise<{ member: Order | null; pending: boolean }> {
   const visitorId = await readVisitor();
@@ -128,7 +133,7 @@ export default async function ClubPage() {
               <span className={`shop-chip${member ? ' is-ink' : ''}`}>{member ? 'Member' : 'Not a member yet'}</span>
             </div>
             <p className="shop-card-number" style={member ? undefined : { color: 'var(--shop-label)' }}>
-              № {member ? (member.number ?? member.id).slice(-4) : '————'}
+              № {member ? memberNumber(member) : '————'}
             </p>
             <div style={{ display: 'flex', justifyContent: 'space-between', gap: 16 }}>
               <span>
