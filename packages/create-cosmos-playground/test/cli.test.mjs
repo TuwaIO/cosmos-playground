@@ -93,6 +93,17 @@ test('Workspace templates avoid placeholder names and align engines and packageM
     assert.equal(templatePkg.engines?.node, '>=22.12.0', `${template} engines.node must be >=22.12.0`);
     assert.equal(templatePkg.packageManager, expectedPm, `${template} packageManager must be ${expectedPm}`);
 
+    // What the README asks for is what `engines` and ESLint ask for: an update of ESLint is an update of this sentence
+    const readme = fs.readFileSync(path.join(examplesDir, template, 'README.md'), 'utf-8');
+    assert.match(templatePkg.devDependencies.eslint, /^\^10\./, `${template} README names the Node.js of ESLint 10`);
+    assert.ok(
+      readme.includes(
+        'Node.js 22.12 or newer is required (the `engines` field), and `pnpm lint` needs `^22.13.0 || >=24`, as ESLint 10 does.',
+      ),
+      `${template} README must name the Node.js its engines field and ESLint ask for`,
+    );
+    assert.equal(readme.match(/Node\.js \d/g)?.length, 1, `${template} README must name one version of Node.js`);
+
     const appConfigPath = path.join(examplesDir, template, 'src', 'configs', 'appConfig.ts');
     if (fs.existsSync(appConfigPath)) {
       const content = fs.readFileSync(appConfigPath, 'utf-8');

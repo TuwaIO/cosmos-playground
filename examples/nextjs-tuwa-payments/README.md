@@ -18,7 +18,7 @@ cp .env.example .env                   # then fill in the keys of your Quasar Pa
 pnpm dev
 ```
 
-Open [http://localhost:3012](http://localhost:3012). The shop runs on port 3012 because a local Quasar node takes 3000 (dashboard) and 3001 (engine). Node.js 24.22.1 or newer is required (the `engines` field). Without the keys the pages open, the buy buttons are off and the shop says what is missing.
+Open [http://localhost:3012](http://localhost:3012). The shop runs on port 3012 because a local Quasar node takes 3000 (dashboard) and 3001 (engine). Node.js 22.12 or newer is required (the `engines` field), and `pnpm lint` needs `^22.13.0 || >=24`, as ESLint 10 does. Without the keys the pages open, the buy buttons are off and the shop says what is missing.
 
 ---
 

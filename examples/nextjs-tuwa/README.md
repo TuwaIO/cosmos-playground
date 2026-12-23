@@ -15,7 +15,7 @@ cp .env.example .env
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Node.js 24 LTS, 24.22.1 or newer, is required (the `engines` field; 24.22.1 is the October 2026 security release); every variable in `.env` is optional for local development.
+Open [http://localhost:3000](http://localhost:3000). Node.js 22.12 or newer is required (the `engines` field), and `pnpm lint` needs `^22.13.0 || >=24`, as ESLint 10 does. Every variable in `.env` is optional for local development.
 
 ---
 

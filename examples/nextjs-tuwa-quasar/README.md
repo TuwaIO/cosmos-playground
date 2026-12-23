@@ -23,7 +23,7 @@ The full-stack template: EVM and Solana wallets, SIWX sign-in (CAIP-122) with se
    pnpm dev
    ```
 
-Node.js 24 LTS, 24.22.1 or newer, is required (the `engines` field; 24.22.1 is the October 2026 security release). To receive webhooks on `localhost`, see [Webhooks](#-webhooks).
+Node.js 22.12 or newer is required (the `engines` field), and `pnpm lint` needs `^22.13.0 || >=24`, as ESLint 10 does. To receive webhooks on `localhost`, see [Webhooks](#-webhooks).
 
 ---
 
