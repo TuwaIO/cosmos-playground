@@ -12,6 +12,7 @@
   "scripts": {
     "build": "pnpm --filter \"./packages/**\" build",
     "postinstall": "pnpm build",
+    "test": "pnpm --filter \"./packages/**\" test",
     "lint": "eslint . --ext .ts,.tsx",
     "format": "prettier --write ."
   },

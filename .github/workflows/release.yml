@@ -11,7 +11,32 @@ permissions:
   issues: write
 
 jobs:
+  # Before the release is tagged: a version published to npm cannot be replaced
+  test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PNPM
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: 'pnpm'
+
+      - name: Install the dependencies of the packages
+        run: pnpm install --frozen-lockfile --filter "./packages/**"
+
+      - name: Test the packages
+        run: pnpm test
+
   release-please:
+    needs: test
     runs-on: ubuntu-latest
     outputs:
       releases_created: ${{ steps.release.outputs.releases_created }}

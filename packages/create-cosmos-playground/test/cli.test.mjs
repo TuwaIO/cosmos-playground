@@ -143,3 +143,23 @@ test('Non-Quasar, non-SIWX Solana templates register the view-only impersonated 
     assert.doesNotMatch(source, /\bwithImpersonated\b/, `${template} must not enable withImpersonated`);
   }
 });
+
+// A version published to npm cannot be replaced, and its tag comes with the release: the tests run before both
+test('the release workflow tags and publishes only what the tests have passed', () => {
+  assert.equal(readJson(path.join(repoRoot, 'package.json')).scripts.test, 'pnpm --filter "./packages/**" test');
+
+  const workflow = fs.readFileSync(path.join(repoRoot, '.github', 'workflows', 'release.yml'), 'utf-8');
+  const jobs = Object.fromEntries(
+    workflow
+      .slice(workflow.indexOf('\njobs:\n'))
+      .split(/\n(?= {2}[\w-]+:\n)/)
+      .slice(1)
+      .map((job) => [job.trim().split(':')[0], job]),
+  );
+  assert.deepEqual(Object.keys(jobs), ['test', 'release-please', 'call-stable-publish']);
+  assert.match(jobs.test, /\n {8}run: pnpm test\n/);
+  assert.match(jobs.test, /\n {4}permissions:\n {6}contents: read\n {4}steps:/);
+  assert.match(jobs['release-please'], /\n {4}needs: test\n/);
+  assert.match(jobs['call-stable-publish'], /\n {4}needs: release-please\n/);
+  assert.doesNotMatch(workflow, /continue-on-error|always\(\)|!cancelled\(\)/);
+});
