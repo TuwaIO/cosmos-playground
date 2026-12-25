@@ -119,7 +119,7 @@ NEXT_PUBLIC_QUASAR_BASE_URL=http://localhost:3001
 | Solana Pay QR             | Choose a Solana method and scan the QR code with a Solana Pay wallet on devnet                                            |
 | Cart                      | Add three products, **Check out**: one invoice with three lines                                                           |
 | Same purchase again       | Close the checkout unpaid and press **Check out** again: the same order opens. Change the cart: a new order               |
-| TUWA Club               | **Join the Club**, pay the invoice: the page shows the member's card, and the order is listed with your orders            |
+| TUWA Club                 | **Join the Club**, pay the invoice: the page shows the member's card, and the order is listed with your orders            |
 | Another browser           | Open **Orders** in a private window: it lists nothing, and the address of your order shows "not found"                    |
 | No methods yet            | Turn off the methods of your app in **Payments → Payment methods** and reload the shop: the buttons are off and say why   |
 | Toast of a payment        | Confirm in the wallet, then close the checkout: the payment goes on in its Nova Transactions toast until Quasar confirms it |
