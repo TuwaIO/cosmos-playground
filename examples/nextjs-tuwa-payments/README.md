@@ -41,7 +41,7 @@ Open [http://localhost:3012](http://localhost:3012). The shop runs on port 3012 
 
 The shop has no database and no accounts.
 
-- The first purchase sets a cookie, `cosmos-store-visitor`, with a random ID. It is `HttpOnly`, lasts 30 days from the latest order and holds nothing about the person.
+- The first purchase sets a cookie, `tuwa-store-visitor`, with a random ID. It is `HttpOnly`, lasts 30 days from the latest order and holds nothing about the person.
 - Every invoice is issued with that ID as the buyer's external ID (`buyer.externalId`) and with the shop's order ID in its metadata.
 - "Your orders" lists the invoices of the Quasar app that carry the ID of the cookie (`listInvoices({ externalId })`). An order page is looked up among them, so the address of another visitor's order shows "not found". The documents are served the same way.
 - The shop has no page that lists the orders of all visitors.
@@ -176,9 +176,9 @@ The template takes test payments unless told otherwise.
 
 | Key                                                                                      | Where                                                                  | What                                                                                      |
 | :--------------------------------------------------------------------------------------- | :--------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- |
-| `cosmos-store-visitor`                                                                   | Cookie, `HttpOnly`, 30 days from the latest order                      | A random ID: the shop lists the orders issued with it. Set by the first purchase          |
-| `cosmos-store:cart`                                                                      | `localStorage`                                                         | The cart: product IDs and quantities                                                      |
-| `cosmos-store:checked-out`                                                               | `localStorage`                                                         | The order the cart was checked out as, so the cart empties once it is paid                |
+| `tuwa-store-visitor`                                                                     | Cookie, `HttpOnly`, 30 days from the latest order                      | A random ID: the shop lists the orders issued with it. Set by the first purchase          |
+| `tuwa-store:cart`                                                                        | `localStorage`                                                         | The cart: product IDs and quantities                                                      |
+| `tuwa-store:checked-out`                                                                 | `localStorage`                                                         | The order the cart was checked out as, so the cart empties once it is paid                |
 | `theme`                                                                                  | `localStorage`                                                         | `light` or `dark`, after the theme button is pressed; forgotten 30 days later             |
 | `theme:expires`                                                                          | `localStorage`                                                         | When the theme picked is forgotten (epoch milliseconds)                                   |
 | `orbit-core:lastConnectedConnector`, `orbit-core:recentlyConnectedConnectorsListHelpers` | `sessionStorage`; `localStorage` when "Remember this wallet" is ticked | The last wallet connection and the recent wallets (Satellite Connect)                     |
