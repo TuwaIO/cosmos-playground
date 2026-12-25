@@ -52,3 +52,8 @@ minimumReleaseAgeExclude:
   - "@solana/transaction-messages@8.7.0"
   - "@solana/transactions@8.7.0"
   - "@solana/webcrypto-ed25519-polyfill@8.7.0"
+
+overrides:
+  # WalletConnect pins es-toolkit 1.44 and 1.45 and calls two functions of its compat, isEqual and merge: on the data of
+  # a session they answer the same in 1.53
+  'es-toolkit@<1.53.1': '1.53.1'
