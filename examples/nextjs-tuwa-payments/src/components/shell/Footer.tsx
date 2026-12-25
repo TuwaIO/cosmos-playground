@@ -54,8 +54,7 @@ export function Footer({ networks }: { networks: string[] }) {
           <div className="shop-stack" style={{ flex: '1 1 320px', maxWidth: 480, gap: 14 }}>
             <CopyCommand command="npx @tuwaio/create-cosmos-playground" />
             <p className="shop-small">
-              Cosmos Store is a Cosmos Playground template by TUWA. It is a demo shop: nothing here is sold for real
-              money.
+              TUWA Store is a Cosmos Playground template. It is a demo shop: nothing here is sold for real money.
             </p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '28px 56px' }}>
@@ -72,7 +71,7 @@ export function Footer({ networks }: { networks: string[] }) {
           </div>
         </div>
         <div className="shop-foot-bottom">
-          <p className="shop-label">Cosmos Store · TUWA</p>
+          <p className="shop-label">TUWA Store</p>
           {networks.length > 0 && <p className="shop-label">{networks.join(' · ')}</p>}
         </div>
       </div>

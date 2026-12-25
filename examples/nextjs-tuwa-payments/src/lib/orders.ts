@@ -11,7 +11,7 @@ import { IN_FLIGHT, TIMELINE_TEXT } from '@/lib/status';
 // their own orders only, on any number of servers. A real shop keeps its orders in its own database and fulfils them
 // from the webhooks (`src/app/api/webhooks/quasar/route.ts`).
 
-/** What an order is: a cart, one product bought at once, or the membership of Cosmos Club. */
+/** What an order is: a cart, one product bought at once, or the membership of TUWA Club. */
 export type OrderKind = 'cart' | 'product' | 'club';
 
 export type OrderLine = { name: string; quantity: string; unitPrice: string; net: string };

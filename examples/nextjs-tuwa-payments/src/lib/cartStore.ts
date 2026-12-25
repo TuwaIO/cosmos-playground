@@ -5,8 +5,8 @@ import { MAX_QUANTITY } from '@/lib/catalog';
 
 export type CartLine = { productId: string; quantity: number };
 
-const STORAGE_KEY = 'cosmos-store:cart';
-const CHECKED_OUT_KEY = 'cosmos-store:checked-out';
+const STORAGE_KEY = 'tuwa-store:cart';
+const CHECKED_OUT_KEY = 'tuwa-store:checked-out';
 const EMPTY: CartLine[] = [];
 const listeners = new Set<() => void>();
 let cache: CartLine[] | null = null;

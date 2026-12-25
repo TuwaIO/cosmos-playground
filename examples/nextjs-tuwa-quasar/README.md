@@ -2,7 +2,7 @@
 
 [![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue.svg)](./LICENSE)
 
-The full-stack template: EVM and Solana wallets, SIWX sign-in (CAIP-122) with server sessions, tracked transactions synced to [Quasar](https://docs.tuwa.io/quasar), the history of the wallet loaded back from Quasar on any device, and a webhook receiver. Built on the TUWA SDK (`@tuwaio/sdk`, `@tuwaio/evm-sdk`, `@tuwaio/solana-sdk`) and `@tuwaio/quasar-sdk`. It is a template of [Cosmos Playground](https://github.com/TuwaIO/cosmos-playground); the [Full-Stack React](https://docs.tuwa.io/guides/full-stack-react) and [Quasar transaction sync](https://docs.tuwa.io/guides/quasar-transaction-sync) guides build the same setup step by step.
+The full-stack template: EVM and Solana wallets, SIWX sign-in (CAIP-122) with server sessions, tracked transactions synced to [TUWA Quasar](https://docs.tuwa.io/quasar), the history of the wallet loaded back from Quasar on any device, and a webhook receiver. Built on the TUWA SDK (`@tuwaio/sdk`, `@tuwaio/evm-sdk`, `@tuwaio/solana-sdk`) and `@tuwaio/quasar-sdk`. It is a template of [Cosmos Playground](https://github.com/TuwaIO/cosmos-playground); the [Full-Stack React](https://docs.tuwa.io/guides/full-stack-react) and [Quasar transaction sync](https://docs.tuwa.io/guides/quasar-transaction-sync) guides build the same setup step by step.
 
 ---
 

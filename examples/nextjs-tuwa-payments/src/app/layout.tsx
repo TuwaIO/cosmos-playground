@@ -17,12 +17,12 @@ import { readMethods } from '@/lib/shop';
 import { Providers } from '@/providers';
 
 export const metadata: Metadata = {
-  title: { default: 'Cosmos Store', template: '%s · Cosmos Store' },
+  title: { default: 'TUWA Store', template: '%s · TUWA Store' },
   description:
-    'A demo shop on Quasar Payments: every order is an invoice issued on the server and paid in test tokens from an EVM or Solana wallet, in the Nova Payments checkout.',
+    'A demo shop on TUWA Quasar Payments: every order is an invoice issued on the server and paid in test tokens from an EVM or Solana wallet, in the Nova Payments checkout.',
   manifest: '/manifest.json',
   appleWebApp: {
-    title: 'Cosmos Store',
+    title: 'TUWA Store',
   },
   icons: {
     icon: '/icon.svg',

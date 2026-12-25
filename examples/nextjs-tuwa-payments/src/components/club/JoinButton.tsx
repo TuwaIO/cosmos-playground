@@ -5,7 +5,7 @@ import { ArrowRightIcon } from '@tuwaio/nova-icons/24/outline';
 import { joinClub } from '@/app/actions';
 import { useShop } from '@/components/shell/ShopProvider';
 
-/** Joins Cosmos Club: issues the one invoice of the membership on the server and opens its checkout. */
+/** Joins TUWA Club: issues the one invoice of the membership on the server and opens its checkout. */
 export function JoinButton() {
   const { sellable, busy, purchase } = useShop();
   return (

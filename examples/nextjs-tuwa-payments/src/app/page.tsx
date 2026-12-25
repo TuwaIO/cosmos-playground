@@ -38,8 +38,8 @@ export default async function ShopPage() {
       <section className="shop-in" style={{ paddingTop: 72, paddingBottom: 72 }}>
         <div className="shop-split" style={{ alignItems: 'center' }}>
           <div className="shop-stack" style={{ gap: 22 }}>
-            <p className="shop-label shop-eyebrow">Demo shop on Quasar Payments</p>
-            <h1 className="shop-h1">Cosmos Store</h1>
+            <p className="shop-label shop-eyebrow">Demo shop on TUWA Quasar Payments</p>
+            <h1 className="shop-h1">TUWA Store</h1>
             <p className="shop-text" style={{ maxWidth: 500, fontSize: 17 }}>
               A demo shop that sells with Quasar Payments. Each order is one invoice, paid in test tokens from an EVM or
               Solana wallet, or with a QR code.
@@ -50,7 +50,7 @@ export default async function ShopPage() {
                 <ArrowDownIcon className="shop-icon" aria-hidden />
               </a>
               <ShopLink className="shop-btn is-2" href="/club">
-                Cosmos Club
+                TUWA Club
                 <ArrowRightIcon className="shop-icon" aria-hidden />
               </ShopLink>
             </div>
@@ -69,7 +69,7 @@ export default async function ShopPage() {
       </section>
 
       <section>
-        <SectionBar index="02" title="Cosmos Club" meta="One payment · no renewals" />
+        <SectionBar index="02" title="TUWA Club" meta="One payment · no renewals" />
         <div className="shop-in shop-row" style={{ justifyContent: 'space-between', gap: '24px 48px' }}>
           <div className="shop-stack" style={{ flex: '1 1 360px', gap: 12 }}>
             <h2 className="shop-h2">One payment. No renewals.</h2>

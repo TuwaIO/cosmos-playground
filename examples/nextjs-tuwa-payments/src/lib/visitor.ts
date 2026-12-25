@@ -5,7 +5,7 @@ import { cookies } from 'next/headers';
 // The cookie is HttpOnly (scripts of the page cannot read it) and holds nothing about the person.
 
 /** The cookie of the visitor ID. */
-export const VISITOR_COOKIE = 'cosmos-store-visitor';
+export const VISITOR_COOKIE = 'tuwa-store-visitor';
 
 /** How long the cookie lasts, in seconds: 30 days from the latest order. */
 const MAX_AGE = 60 * 60 * 24 * 30;

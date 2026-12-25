@@ -13,7 +13,7 @@ export function Quantity({
 }: {
   value: number;
   onChange: (next: number) => void;
-  /** What is counted, for screen readers: `Quantity of Cosmos hoodie`. */
+  /** What is counted, for screen readers: `Quantity of TUWA hoodie`. */
   label: string;
   small?: boolean;
 }) {

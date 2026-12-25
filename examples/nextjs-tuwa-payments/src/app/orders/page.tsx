@@ -41,7 +41,7 @@ async function readOrders(): Promise<Order[] | null> {
   try {
     return await listOrders(visitorId);
   } catch (error) {
-    console.error('[Cosmos Store] The orders could not be read:', describeError(error));
+    console.error('[TUWA Store] The orders could not be read:', describeError(error));
     return null;
   }
 }

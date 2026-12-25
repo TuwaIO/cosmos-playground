@@ -15,8 +15,8 @@ import { IN_FLIGHT, SETTLED } from '@/lib/status';
 import { readVisitor } from '@/lib/visitor';
 
 export const metadata: Metadata = {
-  title: 'Cosmos Club',
-  description: 'The membership of Cosmos Club: one payment, no renewals.',
+  title: 'TUWA Club',
+  description: 'The membership of TUWA Club: one payment, no renewals.',
 };
 
 const JOINING = [
@@ -61,7 +61,7 @@ async function readMembership(): Promise<{ member: Order | null; pending: boolea
   }
 }
 
-// Cosmos Club: a membership sold as one payment, with nothing to renew. The page reads whether this browser has a
+// TUWA Club: a membership sold as one payment, with nothing to renew. The page reads whether this browser has a
 // paid order of the membership, and shows the offer or the member's card
 export default async function ClubPage() {
   const { member, pending } = await readMembership();
@@ -74,7 +74,7 @@ export default async function ClubPage() {
         <div className="shop-split" style={{ alignItems: 'center' }}>
           {member ? (
             <div className="shop-stack" style={{ gap: 22 }}>
-              <p className="shop-label shop-eyebrow">Cosmos Club</p>
+              <p className="shop-label shop-eyebrow">TUWA Club</p>
               <div className="shop-row">
                 <span className="shop-chip is-ok is-dot">Member</span>
               </div>
@@ -101,7 +101,7 @@ export default async function ClubPage() {
             </div>
           ) : (
             <div className="shop-stack" style={{ gap: 22 }}>
-              <p className="shop-label shop-eyebrow">Cosmos Club</p>
+              <p className="shop-label shop-eyebrow">TUWA Club</p>
               <h1 className="shop-h1">One payment. No renewals.</h1>
               <p className="shop-text" style={{ maxWidth: 480, fontSize: 17 }}>
                 Membership is a single invoice. There are no periods, and nothing is charged again.
@@ -127,7 +127,7 @@ export default async function ClubPage() {
               <span className="shop-row" style={{ gap: 10 }}>
                 <StoreMark style={{ width: 28, height: 28 }} aria-hidden />
                 <span className="shop-brand-name" style={{ display: 'inline' }}>
-                  Cosmos Club
+                  TUWA Club
                 </span>
               </span>
               <span className={`shop-chip${member ? ' is-ink' : ''}`}>{member ? 'Member' : 'Not a member yet'}</span>
