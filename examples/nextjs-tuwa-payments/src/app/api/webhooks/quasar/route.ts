@@ -12,8 +12,7 @@ export const runtime = 'nodejs';
 // the dashboard), so a shop acts on each event ID once. The demo keeps them in memory, which one server forgets on a
 // restart and several servers do not share: a real shop saves the ID in its database, in the transaction that fulfils
 // the order.
-const processed: Set<string> = ((globalThis as { __tuwaStoreEvents?: Set<string> }).__tuwaStoreEvents ??=
-  new Set());
+const processed: Set<string> = ((globalThis as { __tuwaStoreEvents?: Set<string> }).__tuwaStoreEvents ??= new Set());
 
 // Receives the webhooks of the Quasar app. Verify the signature over the raw body before trusting anything in it:
 // `verifyWebhook` also refuses a payment event sent more than 5 minutes ago (a replay).

@@ -2,7 +2,7 @@
 
 [![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue.svg)](./LICENSE)
 
-**TUWA Store** is a small shop that sells with **Quasar Payments**. The server issues an invoice for every order with `@tuwaio/quasar-sdk`, the page opens the checkout of `@tuwaio/nova-payments`, and the buyer pays in crypto from an EVM or Solana wallet, or with a QR code, straight to the shop's wallet, or to an address of the invoice's own when the app gives its invoices one. Quasar checks the payment on-chain and sends the webhooks a shop fulfils its orders from. The live demo is at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/): it takes test payments only.
+**TUWA Store** is a small shop that sells with **Quasar Payments**. The server issues an invoice for every order with `@tuwaio/quasar-sdk`, the page opens the checkout of `@tuwaio/nova-payments`, and the buyer pays in crypto from an EVM or Solana wallet, or with a QR code, straight to the shop's wallet, or to an address of the invoice's own when the app gives its invoices one. Quasar checks the payment on-chain and sends the webhooks a shop fulfils its orders from. The live demo is at [store.tuwa.io](https://store.tuwa.io/): it takes test payments only.
 
 > [!IMPORTANT]
 > Quasar Payments is still being built: what this template uses is not live in production yet and may change.
