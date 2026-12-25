@@ -55,7 +55,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ orde
     if (error.code === 'document_pending') return tryAgain('Quasar is still making this document.');
     // Too many requests at once, or no answer at all
     if (error.status === undefined || error.status === 429 || error.status >= 500) {
-      console.error('[Cosmos Store] A document could not be read:', describeError(error));
+      console.error('[TUWA Store] A document could not be read:', describeError(error));
       return tryAgain('Quasar did not answer the shop.');
     }
     throw error;

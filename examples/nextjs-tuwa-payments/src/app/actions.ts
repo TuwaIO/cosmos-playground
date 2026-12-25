@@ -28,7 +28,7 @@ async function startOrder(kind: OrderKind, lines: PurchaseLine[]): Promise<Check
     const known = await readVisitor();
     const orders = known ? await listOrders(known) : [];
     if (kind === 'club' && orders.some((order) => order.kind === 'club' && SETTLED.includes(order.status))) {
-      return { ok: false, error: 'This browser is a member of Cosmos Club already' };
+      return { ok: false, error: 'This browser is a member of TUWA Club already' };
     }
     const unpaid = findUnpaidOrder(orders, kind, lines);
     if (unpaid?.checkoutToken) {
@@ -96,7 +96,7 @@ export async function checkoutCart(cart: { productId: string; quantity: number }
   return startOrder('cart', lines);
 }
 
-/** Joins Cosmos Club: one invoice, paid once. A browser that is a member already is told so. */
+/** Joins TUWA Club: one invoice, paid once. A browser that is a member already is told so. */
 export async function joinClub(): Promise<CheckoutStart> {
   return startOrder('club', [{ name: CLUB.name, description: CLUB.description, quantity: 1, unitPrice: CLUB.price }]);
 }

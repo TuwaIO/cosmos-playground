@@ -18,7 +18,7 @@ export const CURRENCY = 'USD';
 export const PRODUCTS: readonly Product[] = [
   {
     id: 'hoodie',
-    name: 'Cosmos hoodie',
+    name: 'TUWA hoodie',
     category: 'Apparel',
     description: 'Heavy cotton, embroidered orbit on the chest, ships worldwide.',
     price: '2.00',
@@ -88,12 +88,12 @@ export const PRODUCTS: readonly Product[] = [
 ];
 
 /**
- * The membership of Cosmos Club: one payment, like any order. It has no period and no next invoice; the shop treats
+ * The membership of TUWA Club: one payment, like any order. It has no period and no next invoice; the shop treats
  * the browser whose order of it is paid as a member.
  */
 export const CLUB = {
   id: 'club',
-  name: 'Cosmos Club membership',
+  name: 'TUWA Club membership',
   description: 'One payment. No renewals.',
   price: '5.00',
   perks: [

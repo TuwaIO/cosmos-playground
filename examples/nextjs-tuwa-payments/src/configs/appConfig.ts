@@ -4,7 +4,7 @@ import { createConfig, createStorage, injected, noopStorage } from '@wagmi/core'
 import { baseSepolia, type Chain, sepolia } from 'viem/chains';
 
 export const appConfig = {
-  appName: 'Cosmos Store',
+  appName: 'TUWA Store',
   // The origin users open the shop at: the links the checkout returns to
   appUrl: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3012',
 };
