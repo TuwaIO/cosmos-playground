@@ -24,6 +24,8 @@ const COLUMNS = [
       ['Terms', 'https://tuwa.io/terms'],
       ['Privacy', 'https://tuwa.io/privacy'],
       ['Cookies', 'https://tuwa.io/cookie'],
+      // Who sells: a shop of yours names itself here, with its address and how to reach it
+      ['Business details', 'https://tuwa.io/business-details'],
     ],
   },
 ] as const;
