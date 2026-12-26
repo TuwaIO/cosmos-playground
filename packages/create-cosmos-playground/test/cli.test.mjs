@@ -167,6 +167,8 @@ test('the shop template compares a paid invoice with the one it issued before it
     'invoice?.total === issued.total',
     'invoice.currency === issued.currency',
     'event.environment === issued.environment',
+    // Never `=== 'api'`: Quasar leaves the field out where it does not know
+    "invoice.issuedBy !== 'dashboard'",
   ]) {
     assert.ok(before.includes(compared), `${compared} stands before the place to fulfil the order`);
   }
