@@ -55,7 +55,10 @@ export async function POST(request: Request) {
         issued &&
         invoice?.total === issued.total &&
         invoice.currency === issued.currency &&
-        event.environment === issued.environment
+        event.environment === issued.environment &&
+        // The shop issued it, not a person in the dashboard. The field is missing when Quasar does not know, which never
+        // means `api`: the comparison above stands whatever it says
+        invoice.issuedBy !== 'dashboard'
       ) {
         // Fulfil the order here: mark it paid in your database, send the goods, write to the buyer
       } else {
