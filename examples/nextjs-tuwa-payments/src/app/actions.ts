@@ -2,6 +2,7 @@
 
 import { appConfig } from '@/configs/appConfig';
 import { CLUB, CURRENCY, findProduct, MAX_QUANTITY } from '@/lib/catalog';
+import { rememberIssued } from '@/lib/issued';
 import { NO_METHODS } from '@/lib/methods';
 import { findOrder, findUnpaidOrder, listOrders, type OrderKind, type PurchaseLine } from '@/lib/orders';
 import { askQuasar } from '@/lib/quasar';
@@ -55,6 +56,8 @@ async function startOrder(kind: OrderKind, lines: PurchaseLine[]): Promise<Check
     const { invoice, checkoutToken, payUrl } = await askQuasar((payments) =>
       payments.createInvoice(order, { idempotencyKey: `order_${orderId}` }),
     );
+    // The webhook compares the paid invoice with this before the order is fulfilled
+    rememberIssued(orderId, invoice);
     if (!checkoutToken) return { ok: false, error: `Invoice ${invoice.number ?? invoice.id} cannot be paid` };
     return { ok: true, orderId, checkoutToken, payUrl };
   } catch (error) {

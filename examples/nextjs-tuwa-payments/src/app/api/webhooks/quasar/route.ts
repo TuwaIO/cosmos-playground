@@ -6,6 +6,8 @@ import {
   WEBHOOK_SIGNATURE_HEADER,
 } from '@tuwaio/quasar-sdk';
 
+import { findIssued } from '@/lib/issued';
+
 export const runtime = 'nodejs';
 
 // The IDs of the events this server acted on. Quasar may deliver an event more than once (retries, redeliveries from
@@ -17,8 +19,9 @@ const processed: Set<string> = ((globalThis as { __tuwaStoreEvents?: Set<string>
 // Receives the webhooks of the Quasar app. Verify the signature over the raw body before trusting anything in it:
 // `verifyWebhook` also refuses a payment event sent more than 5 minutes ago (a replay).
 //
-// This is where a shop fulfils an order: on `invoice.paid`, never when the checkout in the browser says paid. The demo
-// has nothing to ship and no database: its pages read the invoices from Quasar, so here it only writes a line to the log.
+// This is where a shop fulfils an order: on `invoice.paid`, never when the checkout in the browser says paid, and only
+// when the invoice is the one the shop issued for the order. The demo has nothing to ship and no database: its pages read
+// the invoices from Quasar, so here it only writes a line to the log.
 export async function POST(request: Request) {
   const secret = process.env.QUASAR_WEBHOOK_SECRET;
   if (!secret) return Response.json({ error: 'QUASAR_WEBHOOK_SECRET is not set' }, { status: 500 });
@@ -43,12 +46,24 @@ export async function POST(request: Request) {
 
     const firstDelivery = !processed.has(event.id);
     processed.add(event.id);
-    const orderId = event.data.invoice?.metadata?.orderId;
+    const { invoice } = event.data;
+    const orderId = invoice?.metadata?.orderId;
     if (firstDelivery && event.type === 'invoice.paid') {
-      // Fulfil the order here: mark it paid in your database, send the goods, write to the buyer
+      const issued = findIssued(orderId);
+      // An order ID says nothing of the amount: another invoice can carry the same ID, with another amount
+      if (
+        issued &&
+        invoice?.total === issued.total &&
+        invoice.currency === issued.currency &&
+        event.environment === issued.environment
+      ) {
+        // Fulfil the order here: mark it paid in your database, send the goods, write to the buyer
+      } else {
+        console.warn(`[Quasar webhook] No order was fulfilled, look at the invoice ${invoice?.number ?? ''}`);
+      }
     }
     console.info(
-      `[Quasar webhook] ${event.type} ${event.data.invoice?.number ?? ''} order=${
+      `[Quasar webhook] ${event.type} ${invoice?.number ?? ''} order=${
         typeof orderId === 'string' ? orderId : 'unknown'
       }${firstDelivery ? '' : ' (repeat, ignored)'}`,
     );

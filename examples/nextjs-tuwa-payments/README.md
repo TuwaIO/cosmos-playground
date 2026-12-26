@@ -31,7 +31,7 @@ Open [http://localhost:3012](http://localhost:3012). The shop runs on port 3012 
 - **One order for one purchase:** whoever closed the checkout and buys the same again gets the invoice they have, while it is unpaid and not past its due date (`findUnpaidOrder` in `src/lib/orders.ts`): a second one could be paid too.
 - **Your orders, and nobody else's:** a visitor sees the orders of their own browser only (see below). The order page shows the lines, the payment, the events of the invoice and its documents as PDF: the invoice, the receipt and a credit note for each refund. While a payment is on its way the page says so, and asks nobody to pay again.
 - **TUWA Club:** a membership sold as one payment. It has no period and no next invoice; the browser whose order of it is paid is a member.
-- **Webhooks:** `src/app/api/webhooks/quasar/route.ts` verifies the signature with `verifyWebhook` and acts on each event once. This is where a shop fulfils an order.
+- **Webhooks:** `src/app/api/webhooks/quasar/route.ts` verifies the signature with `verifyWebhook`, acts on each event once and compares the paid invoice with the one the shop issued for the order: the total, the currency and the environment. This is where a shop fulfils an order.
 - **Refunds in merchant mode:** with `SHOP_MERCHANT_MODE=true` a paid order gets the `RefundDialog` of Nova Payments, which refunds from the merchant's connected wallet: an amount, or **Everything received** while nothing of the payment was refunded. A refund asked for and not sent keeps its amount in Quasar, so the order page lists it with **Withdraw**, and a new refund takes its place.
 - **The look of Nova UI Kit:** paper and ink in neutral colours, the pixel icons of `@tuwaio/nova-icons`, and the shop's own pixel drawings made with `createPixelIcon` (`src/components/shop/art.tsx`).
 
@@ -45,6 +45,7 @@ The shop has no database and no accounts.
 - Every invoice is issued with that ID as the buyer's external ID (`buyer.externalId`) and with the shop's order ID in its metadata.
 - "Your orders" lists the invoices of the Quasar app that carry the ID of the cookie (`listInvoices({ externalId })`). An order page is looked up among them, so the address of another visitor's order shows "not found". The documents are served the same way.
 - The shop has no page that lists the orders of all visitors.
+- What Quasar answered as the invoice of an order was issued (its total, currency and environment) stays in the memory of the server (`src/lib/issued.ts`), and the webhook compares the paid invoice with it: an order ID says nothing of the amount. A restart forgets it, and the webhook then says that no order was fulfilled: keep it in your database.
 - Every page asks Quasar, which takes a number of requests a second from your organization, as its plan says, and refuses the rest with `rate_limited`. The shop waits a second and asks again (`askQuasar` in `src/lib/quasar.ts`), so a rush makes its pages slower, not broken, and a line under the header says that a page is on its way (`ShopLink`).
 
 Clearing the cookies of the site hides the orders from that browser; the invoices stay in the Quasar app. A real shop keeps its orders in its own database, ties them to its accounts and fulfils them from the webhooks, in a job queue rather than in the request.
@@ -219,6 +220,7 @@ src/
 ├── lib/
 │   ├── quasar.ts                     # The Quasar client (server only), and the wait when it is asked too fast
 │   ├── visitor.ts                    # The visitor cookie
+│   ├── issued.ts                     # What each invoice said as it was issued, for the webhook
 │   ├── orders.ts                     # Orders read from the invoices of the visitor
 │   ├── catalog.ts, cartStore.ts      # What the shop sells, the cart
 │   └── methods.ts, status.ts, …      # Networks, statuses, formats

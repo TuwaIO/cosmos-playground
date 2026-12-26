@@ -155,6 +155,25 @@ test('Non-Quasar, non-SIWX Solana templates register the view-only impersonated 
   }
 });
 
+// People put their own code where the comment says to fulfil the order. A paid invoice names the order and says nothing of
+// what it costs, so the comparison with what the shop issued stands before that place
+test('the shop template compares a paid invoice with the one it issued before it fulfils the order', () => {
+  const shop = path.join(repoRoot, 'examples', 'nextjs-tuwa-payments', 'src', 'app');
+  const route = fs.readFileSync(path.join(shop, 'api', 'webhooks', 'quasar', 'route.ts'), 'utf-8');
+  const place = route.indexOf('// Fulfil the order here');
+  assert.notEqual(place, -1, 'the route says where to fulfil the order');
+  const before = route.slice(route.indexOf("event.type === 'invoice.paid'"), place);
+  for (const compared of [
+    'invoice?.total === issued.total',
+    'invoice.currency === issued.currency',
+    'event.environment === issued.environment',
+  ]) {
+    assert.ok(before.includes(compared), `${compared} stands before the place to fulfil the order`);
+  }
+  const actions = fs.readFileSync(path.join(shop, 'actions.ts'), 'utf-8');
+  assert.match(actions, /payments\.createInvoice\([\s\S]*?rememberIssued\(orderId, invoice\)/);
+});
+
 // A version published to npm cannot be replaced, and its tag comes with the release: the tests run before both
 test('the release workflow tags and publishes only what the tests have passed', () => {
   assert.equal(readJson(path.join(repoRoot, 'package.json')).scripts.test, 'pnpm --filter "./packages/**" test');
