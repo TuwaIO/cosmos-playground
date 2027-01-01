@@ -37,7 +37,7 @@
     "@solana/kit": "^8.7.0",
     "@solana/webcrypto-ed25519-polyfill": "^8.7.0",
     "@tuwaio/nova-connect": "^1.0.0",
-    "@tuwaio/nova-core": "^1.0.0",
+    "@tuwaio/nova-core": "^1.0.1",
     "@tuwaio/nova-icons": "^1.0.0",
     "@tuwaio/nova-transactions": "^1.0.0",
     "@tuwaio/orbit-core": "^1.0.0",
