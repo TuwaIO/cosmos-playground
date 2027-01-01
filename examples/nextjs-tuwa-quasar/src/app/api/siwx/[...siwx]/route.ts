@@ -14,7 +14,7 @@ export const { GET, POST, DELETE } = createStatelessDemoSiwxHandler({
     expectedDomain: appUrl.host,
     expectedUri: appUrl.origin,
     allowedChainIds: [
-      // CAIP-2 chain IDs (`eip155:1`), the form of the chain ID in every SIWX message
+      // CAIP-2 chain IDs (`eip155:1`), the form of the chain ID in every SIWX session
       ...appEVMChains.flatMap((chain) => toCaip2ChainId(chain.id) ?? []),
       // Genesis-hash chain IDs; sessions signed for `solana:mainnet` and `solana:devnet` match them too
       SOLANA_CHAIN_IDS.mainnet,

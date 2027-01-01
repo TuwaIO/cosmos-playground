@@ -17,7 +17,7 @@ import {
 } from 'viem/chains';
 
 export const appConfig = {
-  appName: 'Satellite EVM Test App',
+  appName: 'EVM Demo App',
   // The origin users open the app at: the only domain the SIWX server accepts
   appUrl: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
 };

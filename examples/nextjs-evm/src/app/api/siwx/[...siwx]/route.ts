@@ -13,7 +13,7 @@ export const { GET, POST, DELETE } = createStatelessDemoSiwxHandler({
   policy: {
     expectedDomain: appUrl.host,
     expectedUri: appUrl.origin,
-    // CAIP-2 chain IDs (`eip155:1`), the form of the chain ID in every SIWX message
+    // CAIP-2 chain IDs (`eip155:1`), the form of the chain ID in every SIWX session
     allowedChainIds: appEVMChains.flatMap((chain) => toCaip2ChainId(chain.id) ?? []),
     requireExpirationTime: true,
     maxIssuedAtAgeSeconds: 300,

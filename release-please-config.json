@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
   "packages": {
-    "packages/create-cosmos-playground": {
-      "package-name": "@tuwaio/create-cosmos-playground",
+    "packages/create-tuwa-app": {
+      "package-name": "@tuwaio/create-tuwa-app",
       "release-type": "node"
     }
   },

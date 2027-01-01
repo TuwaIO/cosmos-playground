@@ -1,21 +1,16 @@
 'use server';
 
-import { Quasar, QuasarSDKError, type Transaction } from '@tuwaio/quasar-sdk';
-import { getSiwxServerSession, isSessionMatchingTarget } from '@tuwaio/sdk/siwx/server';
-import { cookies } from 'next/headers';
+import { Quasar, type Transaction } from '@tuwaio/quasar-sdk';
+import { isSessionMatchingTarget } from '@tuwaio/sdk/siwx/server';
 
 import { appConfig } from '@/configs/appConfig';
-import { DEMO_SIGNING_SECRET } from '@/lib/authConfig';
+import { rememberSender } from '@/lib/quasarWebhookStore';
+import { getSession } from '@/lib/session';
 
 const quasar = new Quasar({
   secretKey: process.env.QUASAR_SECRET_KEY ?? '',
   baseUrl: process.env.NEXT_PUBLIC_QUASAR_BASE_URL,
 });
-
-// The session comes from the HttpOnly cookie set by /api/siwx/verify, never from the browser
-async function getSession() {
-  return getSiwxServerSession({ cookieSource: await cookies(), signingSecret: DEMO_SIGNING_SECRET });
-}
 
 /**
  * Sends a new Pulsar transaction to Quasar (`onRemoteCreate` of the Pulsar store). Refuses transactions that the
@@ -28,10 +23,14 @@ export async function syncTransaction(tx: Transaction): Promise<{ success: boole
   }
 
   try {
-    await quasar.pulsar.syncCreate(tx, appConfig.appName);
+    const { duplicate } = await quasar.pulsar.syncCreate(tx, appConfig.appName);
+    // Its webhook will be shown to this wallet alone. Of a transaction that Quasar had already, a request proves nothing
+    if (!duplicate) rememberSender(tx.txKey, tx.from);
     return { success: true };
   } catch (error) {
-    return { success: false, error: error instanceof QuasarSDKError ? error.message : 'Quasar is unavailable.' };
+    // The reason is for your log: the browser gets nothing about your server
+    console.error('A transaction was not synced:', error);
+    return { success: false, error: 'Quasar did not save the transaction.' };
   }
 }
 
