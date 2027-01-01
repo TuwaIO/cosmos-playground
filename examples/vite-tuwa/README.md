@@ -9,19 +9,19 @@ The multi-chain starter as a client-side React app on Vite: EVM and Solana walle
 ## 🚀 Quick Start
 
 ```bash
-npx @tuwaio/create-cosmos-playground   # choose vite-tuwa
+npm create @tuwaio/tuwa-app   # choose vite-tuwa
 cd my-app
 cp .env.example .env
 pnpm dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173). Node.js 24 LTS, 24.22.1 or newer, is required (the `engines` field; 24.22.1 is the October 2026 security release); every variable in `.env` is optional for local development.
+Open [http://localhost:5173](http://localhost:5173). Node.js 22.12 or newer is required (the `engines` field), and `pnpm lint` needs `^22.13.0 || >=24`, as ESLint 10 does. Every variable in `.env` is optional for local development.
 
 ---
 
 ## 🎯 What It Shows
 
-- **Wallet connection** with the Nova Connect modals on Satellite Connect: EVM wallets through wagmi connectors (injected, Safe{Wallet}, a read-only impersonated wallet) and Solana wallets through Wallet Standard. Satellite Connect reconnects the last browser wallet after a page reload: until the tab closes, or until the user disconnects it if they tick "Remember this wallet" in the connect modal (`rememberWallet={false}` in `src/providers/SatelliteConnectProviders.tsx`). WalletConnect is not included: to offer it, add `walletConnect` from `@wagmi/connectors` with your own Reown project ID. The connect modal links the Terms of Service and Privacy Policy of TUWA (`legal` of `NovaConnectProvider` in `src/providers/SatelliteConnectProviders.tsx`); replace them with the documents of your app.
+- **Wallet connection** with the Nova Connect modals on Satellite Connect: EVM wallets through wagmi connectors (injected, Safe{Wallet}, a read-only impersonated wallet) and Solana wallets through Wallet Standard (including a view-only impersonated wallet). Satellite Connect reconnects the last browser wallet after a page reload: until the tab closes, or until the user disconnects it if they tick "Remember this wallet" in the connect modal (`rememberWallet={false}` in `src/providers/SatelliteConnectProviders.tsx`). WalletConnect is not included: to offer it, add `walletConnect` from `@wagmi/connectors` with your own Reown project ID. The connect modal links the Terms of Service and Privacy Policy of TUWA (`legal` of `NovaConnectProvider` in `src/providers/SatelliteConnectProviders.tsx`); replace them with the documents of your app.
 - **Tracked transactions** with Pulsar and the Nova Transactions modals and toasts:
   - EVM: a counter contract on Sepolia, called directly and as an ERC-4337 UserOperation through Pimlico;
   - Solana: a counter program on devnet (create, increment, decrement and close counter accounts).
@@ -37,7 +37,7 @@ Open [http://localhost:5173](http://localhost:5173). Node.js 24 LTS, 24.22.1 or 
 | `@tuwaio/sdk/nova-transactions`, `/nova-transactions/providers`                   | `NovaTransactionsProvider`, `TxActionButton`, `HashLink`                                                      |
 | `@tuwaio/sdk/pulsar`, `@tuwaio/sdk/orbit`                                         | The Pulsar store and the network helpers                                                                      |
 | `@tuwaio/evm-sdk/*`                                                               | The EVM adapters of Satellite and Pulsar, `EVMConnectorsWatcher`, Pimlico                                     |
-| `@tuwaio/solana-sdk/*`                                                            | The Solana adapters, `SolanaConnectorsWatcher`, `signAndSendSolanaTx`, `createSolanaTransactionSendingSigner` |
+| `@tuwaio/solana-sdk/*`                                                            | The Solana adapters, `registerImpersonatedSolanaWallet`, `SolanaConnectorsWatcher`, `signAndSendSolanaTx`, `createSolanaTransactionSendingSigner` |
 
 ---
 

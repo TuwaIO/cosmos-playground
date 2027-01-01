@@ -1,0 +1,40 @@
+'use client';
+
+import { MoonIcon, SunIcon } from '@tuwaio/nova-icons/24/outline';
+import { useSyncExternalStore } from 'react';
+
+import { saveTheme } from '@/configs/theme';
+
+// The theme is the `dark` class on <html>, set before the first paint by `themeScript` in the root layout
+function subscribe(onChange: () => void) {
+  const observer = new MutationObserver(onChange);
+  observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  return () => observer.disconnect();
+}
+
+const isDarkTheme = () => document.documentElement.classList.contains('dark');
+
+/** Switches the light and dark Nova themes and saves the choice in `localStorage` for 30 days. */
+export function ThemeToggle() {
+  const isDark = useSyncExternalStore(subscribe, isDarkTheme, () => false);
+
+  const toggleTheme = () => {
+    document.documentElement.classList.toggle('dark', !isDark);
+    try {
+      saveTheme(isDark ? 'light' : 'dark');
+    } catch {
+      // Storage is blocked: the theme holds until the page is reloaded
+    }
+  };
+
+  return (
+    <button
+      type="button"
+      onClick={toggleTheme}
+      aria-label={isDark ? 'Switch to the light theme' : 'Switch to the dark theme'}
+      className="shop-theme"
+    >
+      {isDark ? <SunIcon className="h-5 w-5" aria-hidden /> : <MoonIcon className="h-5 w-5" aria-hidden />}
+    </button>
+  );
+}

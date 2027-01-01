@@ -1,7 +1,8 @@
 'use client';
 
-import { createBoundedUseStore, createPulsarStore } from '@tuwaio/pulsar-core';
+import { createPulsarStore } from '@tuwaio/pulsar-core';
 import { pulsarEvmAdapter } from '@tuwaio/pulsar-evm';
+import { createBoundedUseStore } from '@tuwaio/pulsar-react';
 import { pulsarSolanaAdapter } from '@tuwaio/pulsar-solana';
 
 import { appEVMChains, solanaRPCUrls, wagmiConfig } from '@/configs/appConfig';

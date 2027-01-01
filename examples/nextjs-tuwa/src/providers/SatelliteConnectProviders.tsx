@@ -5,12 +5,23 @@ import { satelliteEVMAdapter } from '@tuwaio/evm-sdk/satellite';
 import { NovaConnectProvider, type NovaConnectProviderProps } from '@tuwaio/sdk/nova-connect';
 import { SatelliteConnectProvider } from '@tuwaio/sdk/nova-connect/satellite';
 import { SolanaConnectorsWatcher } from '@tuwaio/solana-sdk/nova-connect';
-import { satelliteSolanaAdapter } from '@tuwaio/solana-sdk/satellite';
+import { registerImpersonatedSolanaWallet, satelliteSolanaAdapter } from '@tuwaio/solana-sdk/satellite';
 import { type ReactNode } from 'react';
 
 import { appEVMChains, solanaRPCUrls, wagmiConfig } from '@/configs/appConfig';
 import { usePulsarStore } from '@/hooks/pulsarStoreHook';
 import { NovaTransactionsProvider } from '@/providers/NovaTransactionsProvider';
+
+const globalScope = globalThis as typeof globalThis & {
+  __tuwaImpersonatedSolanaWalletRegistered__?: boolean;
+};
+
+// Register the view-only impersonated Solana wallet once per browser window so HMR and StrictMode remounts
+// do not add duplicate Wallet Standard entries
+if (typeof window !== 'undefined' && !globalScope.__tuwaImpersonatedSolanaWalletRegistered__) {
+  registerImpersonatedSolanaWallet();
+  globalScope.__tuwaImpersonatedSolanaWalletRegistered__ = true;
+}
 
 // Created once: a new adapter array on every render would make the provider update its store each time
 const satelliteAdapters = [

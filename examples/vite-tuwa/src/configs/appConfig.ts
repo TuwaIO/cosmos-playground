@@ -17,7 +17,7 @@ import {
 } from 'viem/chains';
 
 export const appConfig = {
-  appName: 'Satellite EVM Test App',
+  appName: 'TUWA Vite Multi-Chain Demo',
 };
 
 const alchemyKey = import.meta.env.VITE_ALCHEMY_KEY;

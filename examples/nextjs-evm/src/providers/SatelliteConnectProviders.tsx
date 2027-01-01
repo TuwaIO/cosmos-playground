@@ -2,7 +2,7 @@
 
 import { EVMConnectorsWatcher } from '@tuwaio/evm-sdk/nova-connect';
 import { satelliteEVMAdapter } from '@tuwaio/evm-sdk/satellite';
-import { NovaConnectProvider, type NovaConnectProviderProps } from '@tuwaio/sdk/nova-connect';
+import { NovaConnectProvider, type NovaConnectProviderProps, NovaSiwxServiceError } from '@tuwaio/sdk/nova-connect';
 import { SatelliteConnectProvider } from '@tuwaio/sdk/nova-connect/satellite';
 import { type ReactNode } from 'react';
 
@@ -13,15 +13,23 @@ import { NovaTransactionsProvider } from '@/providers/NovaTransactionsProvider';
 // Created once: a new adapter on every render would make the provider update its store each time
 const satelliteAdapter = satelliteEVMAdapter(wagmiConfig, appEVMChains);
 
+// An outage of the server says nothing of the wallet: with this error Nova Connect keeps a connected wallet and tries
+// again. After `null` or any other error it takes the sign-in for failed and disconnects the wallet
+async function askServer(path: string, init?: RequestInit) {
+  const res = await fetch(path, init).catch(() => null);
+  if (!res || res.status >= 500) throw new NovaSiwxServiceError(`${path} did not answer`);
+  return res;
+}
+
 // Sign-in against the routes of src/app/api/siwx/[...siwx]/route.ts
 const siwx: NovaConnectProviderProps['siwx'] = {
   expirationSeconds: 1800,
   getNonce: async () => {
-    const res = await fetch('/api/siwx/nonce');
+    const res = await askServer('/api/siwx/nonce');
     return ((await res.json()) as { nonce: string }).nonce;
   },
   verifier: async (payload) => {
-    const res = await fetch('/api/siwx/verify', {
+    const res = await askServer('/api/siwx/verify', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),

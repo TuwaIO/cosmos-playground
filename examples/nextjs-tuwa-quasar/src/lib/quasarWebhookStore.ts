@@ -1,84 +1,70 @@
-// Body of a Quasar webhook delivery, see https://docs.tuwa.io/quasar/webhooks
-export type QuasarWebhookPayload = {
-  txKey: string;
-  hash?: string;
-  status: 'Success' | 'Failed' | 'Replaced';
-  action: string;
-  txType: string;
-  chainId: string;
-  timestamp: number;
-  // The `payload` of the Pulsar transaction
-  metadata: Record<string, unknown>;
-};
+import type { TransactionWebhookEvent } from '@tuwaio/quasar-sdk';
 
 export type QuasarWebhookEvent = {
   id: string;
   event: string;
-  payload: QuasarWebhookPayload;
+  payload: TransactionWebhookEvent;
   receivedAt: string;
   processedAt: string;
   status: 'processed';
 };
 
+// `senders`: the wallet of each transaction by its key, as its session proved when the transaction was synced
+type WebhookStore = { events: QuasarWebhookEvent[]; senders: Map<string, string> };
+
 const MAX_EVENTS = 50;
-const events: QuasarWebhookEvent[] = [];
+const MAX_SENDERS = 500;
+
+// In the memory of the server process. It is on `globalThis`, as the Server Actions and the routes of Next.js may each
+// have a copy of this module. A real app keeps both in its database
+const store: WebhookStore = ((globalThis as { __quasarWebhooks?: WebhookStore }).__quasarWebhooks ??= {
+  events: [],
+  senders: new Map(),
+});
 
 /**
- * Saves a validated Quasar webhook delivery into the in-memory store.
+ * Remembers who sent a transaction: its webhook does not say.
  */
-export function saveQuasarWebhook(event: string, payload: QuasarWebhookPayload): QuasarWebhookEvent {
+export function rememberSender(txKey: string, sender: string): void {
+  store.senders.set(txKey, sender);
+  const [oldest] = store.senders.keys();
+  if (store.senders.size > MAX_SENDERS && oldest) store.senders.delete(oldest);
+}
+
+/**
+ * Saves a transaction webhook that `verifyWebhook` has verified.
+ */
+export function saveQuasarWebhook(payload: TransactionWebhookEvent): QuasarWebhookEvent {
   const now = new Date().toISOString();
-  const txKey = payload.txKey;
-  const hash = payload.hash;
 
   const savedEvent: QuasarWebhookEvent = {
-    id: `${txKey ?? hash ?? 'webhook'}:${payload.action ?? event}:${payload.timestamp ?? now}`,
-    event,
+    id: `${payload.txKey}:${payload.action}:${payload.timestamp}`,
+    event: payload.action,
     payload,
     receivedAt: now,
     processedAt: now,
     status: 'processed',
   };
 
-  const existingIndex = events.findIndex((item) => item.id === savedEvent.id);
+  const existingIndex = store.events.findIndex((item) => item.id === savedEvent.id);
   if (existingIndex >= 0) {
-    events[existingIndex] = savedEvent;
+    store.events[existingIndex] = savedEvent;
   } else {
-    events.unshift(savedEvent);
-    events.splice(MAX_EVENTS);
+    store.events.unshift(savedEvent);
+    store.events.splice(MAX_EVENTS);
   }
 
   return savedEvent;
 }
 
 /**
- * Retrieves stored webhook events, optionally filtered by a specific transaction key or transaction hash.
+ * Returns the saved webhooks of the senders that `isMine` lets through, the newest first; with a `txKey`, those of this
+ * transaction only. A webhook whose sender is not known is shown to nobody.
  */
-export function getQuasarWebhooks(filter?: { txKey?: string | null; hash?: string | null }) {
-  const txKey = filter?.txKey?.trim();
-  const hash = filter?.hash?.trim();
-
-  let matchedEvents = [...events];
-  if (txKey || hash) {
-    matchedEvents = events.filter((item) => {
-      if (txKey && item.payload.txKey === txKey) return true;
-      if (hash && item.payload.hash === hash) return true;
-      return false;
-    });
-  }
-
-  // Create a fast lookup map by txKey
-  const byTxKey: Record<string, QuasarWebhookEvent> = {};
-  for (const item of events) {
-    if (item.payload.txKey && !byTxKey[item.payload.txKey]) {
-      byTxKey[item.payload.txKey] = item;
-    }
-  }
-
-  return {
-    latest: matchedEvents[0] ?? (filter ? null : (events[0] ?? null)),
-    events: matchedEvents,
-    allEventsCount: events.length,
-    byTxKey,
-  };
+export function getQuasarWebhooks(isMine: (sender: string) => boolean, txKey?: string | null): QuasarWebhookEvent[] {
+  return store.events.filter(({ payload }) => {
+    if (txKey && payload.txKey !== txKey) return false;
+    const sender = store.senders.get(payload.txKey);
+    return sender !== undefined && isMine(sender);
+  });
 }

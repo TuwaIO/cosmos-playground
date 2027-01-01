@@ -16,6 +16,7 @@ import {
 } from '@tuwaio/sdk/nova-icons/24/outline';
 import { shortAddress } from '@tuwaio/sdk/orbit';
 import { TransactionStatus, useTxFinished } from '@tuwaio/sdk/pulsar';
+import { useSiwxSessionStore } from '@tuwaio/sdk/siwx';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { chipClassName, labelClassName } from '@/components/classNames';
@@ -32,23 +33,26 @@ function formatWebhookChain(chainId: string | number): string {
   return name === 'Unknown' ? shortId : `${name} (${shortId})`;
 }
 
-type WebhookResponse = {
-  latest: QuasarWebhookEvent | null;
-  events: QuasarWebhookEvent[];
-  allEventsCount: number;
-  byTxKey: Record<string, QuasarWebhookEvent>;
-};
+type WebhookInbox = { events: QuasarWebhookEvent[]; isSignedOut: boolean };
+
+// The webhook of one transaction, or without a key all those of the signed-in wallet
+async function readInbox(txKey?: string | null): Promise<WebhookInbox> {
+  const query = txKey ? `?txKey=${encodeURIComponent(txKey)}` : '';
+  const response = await fetch(`/api/webhooks/quasar${query}`, { cache: 'no-store' });
+  // The server knows no session of the wallet: it has ended, or the sign-in is not over yet
+  if (response.status === 401) return { events: [], isSignedOut: true };
+  if (!response.ok) throw new Error('Webhook status request failed');
+
+  const { events } = (await response.json()) as { events: QuasarWebhookEvent[] };
+  return { events, isSignedOut: false };
+}
 
 export function QuasarWebhookMonitor() {
   const transactionsPool = usePulsarStore((state) => state.transactionsPool);
   const subscribeTxFinished = usePulsarStore((state) => state.subscribeTxFinished);
+  const signedInAddress = useSiwxSessionStore((state) => state.session?.address);
 
-  const [webhookData, setWebhookData] = useState<WebhookResponse>({
-    latest: null,
-    events: [],
-    allEventsCount: 0,
-    byTxKey: {},
-  });
+  const [inbox, setInbox] = useState<WebhookInbox>({ events: [], isSignedOut: false });
   const [isLoading, setIsLoading] = useState(false);
   const [hasError, setHasError] = useState(false);
   const [isCopied, setIsCopied] = useState(false);
@@ -68,12 +72,7 @@ export function QuasarWebhookMonitor() {
   const fetchWebhooks = useCallback(async (key?: string | null) => {
     try {
       setIsLoading(true);
-      const query = key ? `?txKey=${encodeURIComponent(key)}` : '';
-      const response = await fetch(`/api/webhooks/quasar${query}`, { cache: 'no-store' });
-      if (!response.ok) throw new Error('Webhook status request failed');
-
-      const data = (await response.json()) as WebhookResponse;
-      setWebhookData(data);
+      setInbox(await readInbox(key));
       setHasError(false);
     } catch (error) {
       console.error('[Webhook Monitor] Failed to fetch status:', error);
@@ -83,19 +82,15 @@ export function QuasarWebhookMonitor() {
     }
   }, []);
 
-  // Periodic polling for webhook arrivals
+  // Periodic polling for webhook arrivals, and at once when the wallet signs in
   useEffect(() => {
     let isCancelled = false;
 
     const load = async () => {
       try {
-        const query = targetTxKey ? `?txKey=${encodeURIComponent(targetTxKey)}` : '';
-        const response = await fetch(`/api/webhooks/quasar${query}`, { cache: 'no-store' });
-        if (!response.ok) throw new Error('Webhook status request failed');
-
-        const data = (await response.json()) as WebhookResponse;
+        const data = await readInbox(targetTxKey);
         if (!isCancelled) {
-          setWebhookData(data);
+          setInbox(data);
           setHasError(false);
         }
       } catch (error) {
@@ -115,7 +110,7 @@ export function QuasarWebhookMonitor() {
       isCancelled = true;
       clearInterval(interval);
     };
-  }, [targetTxKey]);
+  }, [targetTxKey, signedInAddress]);
 
   // Quasar delivers the webhook a moment after a transaction succeeds, so it is fetched a few times after the store
   // reports the success, also for a transaction restored after a page reload
@@ -129,13 +124,11 @@ export function QuasarWebhookMonitor() {
     },
   });
 
-  // Resolve webhook for the latest transaction, falling back to latest stored webhook
-  const activeWebhook = useMemo(() => {
-    if (targetTxKey && webhookData.byTxKey[targetTxKey]) {
-      return webhookData.byTxKey[targetTxKey];
-    }
-    return webhookData.latest;
-  }, [targetTxKey, webhookData]);
+  // The webhook of the latest transaction, or the latest webhook while the page knows no transaction
+  const activeWebhook = useMemo(
+    () => inbox.events.find(({ payload }) => !targetTxKey || payload.txKey === targetTxKey) ?? null,
+    [targetTxKey, inbox],
+  );
 
   // Copy JSON payload to clipboard
   const handleCopyPayload = () => {
@@ -199,7 +192,9 @@ export function QuasarWebhookMonitor() {
               ? 'Checking the webhook inbox...'
               : hasError
                 ? 'Could not read the webhook inbox'
-                : 'Awaiting the webhook of a transaction'}
+                : inbox.isSignedOut
+                  ? 'You are not signed in'
+                  : 'Awaiting the webhook of a transaction'}
         </p>
       </div>
 
@@ -321,11 +316,16 @@ export function QuasarWebhookMonitor() {
           </span>
           <div>
             <p className="font-mono text-sm font-bold text-[var(--tuwa-text-primary)]">
-              {targetTxKey ? 'Waiting for the webhook of this transaction' : 'No transaction yet'}
+              {inbox.isSignedOut
+                ? 'Sign in to see your webhooks'
+                : targetTxKey
+                  ? 'Waiting for the webhook of this transaction'
+                  : 'No transaction yet'}
             </p>
             <p className="mt-1.5 text-xs leading-5 text-[var(--tuwa-text-secondary)]">
-              Run an EVM or Solana action above. Quasar Cloud indexes the on-chain event and delivers a signed webhook
-              to this server.
+              {inbox.isSignedOut
+                ? 'The server shows a wallet only the webhooks of its own transactions. Disconnect the wallet and connect it again to sign in.'
+                : 'Run an EVM or Solana action above. Quasar Cloud indexes the on-chain event and delivers a signed webhook to this server.'}
             </p>
           </div>
           <p className="border border-[var(--tuwa-border-primary)] px-2.5 py-1.5 font-mono text-[11px] break-all text-[var(--tuwa-text-secondary)]">
