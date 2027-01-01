@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.2.0](https://github.com/TuwaIO/cosmos-playground/compare/create-tuwa-app-v0.1.0...create-tuwa-app-v0.2.0) (2027-01-01)
+
+
+### Features
+
+* **create-tuwa-app:** create an app with npm create @tuwaio/tuwa-app ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+* **create-tuwa-app:** offer TUWA Store, a shop on Quasar Payments ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+* **create-tuwa-app:** put the templates on version 1 of the TUWA SDK ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+* **create-tuwa-app:** show an app as any Solana address sees it ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+
+
+### Bug Fixes
+
+* **create-tuwa-app:** keep the errors of the server out of the browser ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+* **create-tuwa-app:** send Solana transactions through the RPC endpoint of the config ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+* **create-tuwa-app:** take the name of a project for the name of a folder, never for a path ([741f611](https://github.com/TuwaIO/cosmos-playground/commit/741f6118b78e7c8867d6e44669bc52ac772bd534))
+
 ## [0.1.0](https://github.com/TuwaIO/cosmos-playground/compare/create-cosmos-playground-v0.0.33...create-cosmos-playground-v0.1.0) (2026-11-12)
 
 
